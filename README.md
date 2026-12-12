@@ -6,7 +6,7 @@
 
 1. Датасет: https://www.kaggle.com/c/avito-duplicate-ads-detection
 2. `pip install -r requirements.txt`
-3. Открыть `01_dataset.ipynb` и сделать **Run All**.
+3. Открыть `01_moderation_baselines.ipynb` и сделать **Run All**.
 
 Зерно везде 42. Ключей и платных API нет.
 

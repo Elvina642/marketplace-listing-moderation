@@ -1,0 +1,33 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+~$*
+
+# исходники и сгенерированные данные
+data/raw/*
+!data/raw/.gitkeep
+data/interim/*
+!data/interim/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+data/photos/*
+!data/photos/.gitkeep
+
+# локальный кэш фото для Vision (в git только URL/манифесты)
+data/etalon_violations_500/photos_local/*
+!data/etalon_violations_500/photos_local/.gitkeep
+data/etalon_violations_500/**/*.jpg
+data/etalon_violations_500/**/*.jpeg
+data/etalon_violations_500/**/*.png
+data/etalon_violations_500/**/*.webp
+
+avito-duplicate-ads-detection/
+outputs/*
+!outputs/.gitkeep
+split/
+
+# материалы курса, не часть репозитория
+лекции и семинары/
+задания/

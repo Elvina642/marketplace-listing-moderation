@@ -1,0 +1,35 @@
+{
+  "primary_policy": "https://www.avito.ru/legal/rules/listings/prohibited-items",
+  "card_policy": "https://support.avito.ru/articles/9714",
+  "checklist_local": "docs/checklist_complex_violations.md",
+  "checklist_points_parsed": 72,
+  "evade": "https://arxiv.org/abs/2505.17654",
+  "amazon_markup": "https://github.com/the-markup/investigation-amazon-banned-items",
+  "secondary_articles": [
+    "https://ferta.su/avito/zapreshchennye-obyavleniya-nelzya-razmeshchat/2026-12-01-zapreshchennye-tovary-pravila-perepisali-dobavili-cbd-1119",
+    "https://avito-guide.ru/articles/p/po/pochemu-na-avito-ne-prodayut-vejp.html",
+    "https://neiro-otdel.ru/blog/zapreshhennye-uslugi-na-avito/"
+  ],
+  "fields_added": [
+    "source_policy_url",
+    "source_policy_quote",
+    "source_example_quote",
+    "source_example_kind",
+    "source_example_doc",
+    "source_secondary_url",
+    "source_technique_url",
+    "source_technique_note",
+    "source_amazon_parallel",
+    "source_amazon_url",
+    "phrasing_copy"
+  ],
+  "n_rows": 500,
+  "missing_formula": 0,
+  "missing_example": 0,
+  "by_example_kind": {
+    "checklist_surface": 150,
+    "checklist_hard": 250,
+    "checklist_photo_or_hard": 100
+  },
+  "note": "source_policy_quote — дословная/сжатая формулировка пункта Авито из чеклиста; source_example_quote / phrasing_copy — копипаста колонок «Поверхностно»/«Сложно» из чеклиста; Amazon — параллель приёмов, не русская метка."
+}

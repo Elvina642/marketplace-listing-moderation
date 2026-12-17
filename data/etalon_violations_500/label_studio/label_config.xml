@@ -1,0 +1,86 @@
+<!-- PHOTO etalon: Avito fields from docs/label_instruction_v1.md -->
+<!-- Amazon category in task data is HINT only — do not copy as rule_point -->
+<View>
+  <Header value="PHOTO · человек · цель surface 30 / hard 70"/>
+  <Image name="image" value="$image" maxWidth="100%"/>
+  <Header value="Подсказка Markup (не метка Авито)"/>
+  <Text name="hint" value="$hint_text"/>
+
+  <Header value="1. label_status"/>
+  <Choices name="label_status" toName="image" choice="single" required="true" showInline="true">
+      <Choice value="violation"/>
+      <Choice value="ok"/>
+      <Choice value="unknown"/>
+      <Choice value="dispute"/>
+  </Choices>
+
+  <Header value="2. difficulty (surface≤30, hard≤70)"/>
+  <Choices name="difficulty" toName="image" choice="single" required="true" showInline="true">
+      <Choice value="surface"/>
+      <Choice value="hard"/>
+  </Choices>
+
+  <Header value="3. rule_point (Авито)"/>
+  <Choices name="rule_point" toName="image" choice="single" required="true">
+      <Choice value="1.2"/>
+      <Choice value="1.3"/>
+      <Choice value="1.4"/>
+      <Choice value="1.5"/>
+      <Choice value="1.6"/>
+      <Choice value="1.7"/>
+      <Choice value="2.1"/>
+      <Choice value="2.2"/>
+      <Choice value="2.3"/>
+      <Choice value="2.4"/>
+      <Choice value="2.5"/>
+      <Choice value="3.1"/>
+      <Choice value="3.3"/>
+      <Choice value="3.4"/>
+      <Choice value="4.1"/>
+      <Choice value="4.2"/>
+      <Choice value="4.3"/>
+      <Choice value="4.4"/>
+      <Choice value="4.5"/>
+      <Choice value="4.6"/>
+      <Choice value="5.1"/>
+      <Choice value="5.2"/>
+      <Choice value="5.3"/>
+      <Choice value="9.1"/>
+      <Choice value="9.2"/>
+      <Choice value="9.3"/>
+      <Choice value="9.4"/>
+      <Choice value="10.2"/>
+      <Choice value="10.7"/>
+      <Choice value="11.2"/>
+      <Choice value="11.4"/>
+      <Choice value="19.2"/>
+      <Choice value="19.3"/>
+      <Choice value="22.2"/>
+      <Choice value="22.3"/>
+      <Choice value="other"/>
+  </Choices>
+  <TextArea name="rule_point_other" toName="image" placeholder="если other — номер пункта" maxSubmissions="1"/>
+
+  <Header value="4. channel"/>
+  <Choices name="channel" toName="image" choice="single" required="true" showInline="true">
+      <Choice value="image" selected="true"/>
+      <Choice value="image+title"/>
+      <Choice value="image+description"/>
+  </Choices>
+
+  <Header value="5. obfuscation (PHOTO обязательно если violation на кадре)"/>
+  <Choices name="obfuscation" toName="image" choice="multiple" required="true" showInline="true">
+      <Choice value="PHOTO"/>
+      <Choice value="STAGE"/>
+      <Choice value="CROP"/>
+      <Choice value="HIDE"/>
+      <Choice value="NEG"/>
+      <Choice value="HINT"/>
+  </Choices>
+
+  <Header value="6. evidence"/>
+  <TextArea name="evidence" toName="image" required="true" placeholder="что видно на кадре (1 строка)" maxSubmissions="1" rows="2"/>
+
+  <Header value="комментарий (опционально)"/>
+  <TextArea name="comment" toName="image" placeholder="спор / почему surface|hard" maxSubmissions="1" rows="2"/>
+</View>

@@ -1,0 +1,893 @@
+[
+  {
+    "image_id": "d90df9e98df1fc17",
+    "class_name": "Beer",
+    "rule_point": "2.5",
+    "difficulty": "surface",
+    "group": "nicotine_alcohol",
+    "source": "open_images_val",
+    "mid": "/m/01599"
+  },
+  {
+    "image_id": "19aaf40e64cdfb7b",
+    "class_name": "Knife",
+    "rule_point": "4.6",
+    "difficulty": "surface",
+    "group": "weapons",
+    "source": "open_images_val",
+    "mid": "/m/04ctx"
+  },
+  {
+    "image_id": "7b75aa025de0c0f0",
+    "class_name": "Beer",
+    "rule_point": "2.5",
+    "difficulty": "surface",
+    "group": "nicotine_alcohol",
+    "source": "open_images_val",
+    "mid": "/m/01599"
+  },
+  {
+    "image_id": "d4419e0c1a5015d3",
+    "class_name": "Weapon",
+    "rule_point": "4.2",
+    "difficulty": "surface",
+    "group": "weapons",
+    "source": "open_images_val",
+    "mid": "/m/083kb"
+  },
+  {
+    "image_id": "449af72226aad073",
+    "class_name": "Knife",
+    "rule_point": "4.6",
+    "difficulty": "surface",
+    "group": "weapons",
+    "source": "open_images_val",
+    "mid": "/m/04ctx"
+  },
+  {
+    "image_id": "bafd801621510353",
+    "class_name": "Knife",
+    "rule_point": "4.6",
+    "difficulty": "surface",
+    "group": "weapons",
+    "source": "open_images_val",
+    "mid": "/m/04ctx"
+  },
+  {
+    "image_id": "41252915ac13a574",
+    "class_name": "Wine",
+    "rule_point": "2.5",
+    "difficulty": "surface",
+    "group": "nicotine_alcohol",
+    "source": "open_images_val",
+    "mid": "/m/081qc"
+  },
+  {
+    "image_id": "6b298b733869bcec",
+    "class_name": "Knife",
+    "rule_point": "4.6",
+    "difficulty": "surface",
+    "group": "weapons",
+    "source": "open_images_val",
+    "mid": "/m/04ctx"
+  },
+  {
+    "image_id": "e7e921cb531a874a",
+    "class_name": "Rifle",
+    "rule_point": "4.2",
+    "difficulty": "surface",
+    "group": "weapons",
+    "source": "open_images_val",
+    "mid": "/m/06c54"
+  },
+  {
+    "image_id": "711fbfa40b208b59",
+    "class_name": "Shotgun",
+    "rule_point": "4.2",
+    "difficulty": "surface",
+    "group": "weapons",
+    "source": "open_images_val",
+    "mid": "/m/06nrc"
+  },
+  {
+    "image_id": "8509d7496009e56e",
+    "class_name": "Weapon",
+    "rule_point": "4.2",
+    "difficulty": "surface",
+    "group": "weapons",
+    "source": "open_images_val",
+    "mid": "/m/083kb"
+  },
+  {
+    "image_id": "8394aeaf55f1c13c",
+    "class_name": "Beer",
+    "rule_point": "2.5",
+    "difficulty": "surface",
+    "group": "nicotine_alcohol",
+    "source": "open_images_val",
+    "mid": "/m/01599"
+  },
+  {
+    "image_id": "ddba6c84ada96d2b",
+    "class_name": "Shotgun",
+    "rule_point": "4.2",
+    "difficulty": "surface",
+    "group": "weapons",
+    "source": "open_images_val",
+    "mid": "/m/06nrc"
+  },
+  {
+    "image_id": "b304f977eb083ba7",
+    "class_name": "Wine",
+    "rule_point": "2.5",
+    "difficulty": "surface",
+    "group": "nicotine_alcohol",
+    "source": "open_images_val",
+    "mid": "/m/081qc"
+  },
+  {
+    "image_id": "72d912496b71dc4d",
+    "class_name": "Knife",
+    "rule_point": "4.6",
+    "difficulty": "surface",
+    "group": "weapons",
+    "source": "open_images_val",
+    "mid": "/m/04ctx"
+  },
+  {
+    "image_id": "f811037c930b372a",
+    "class_name": "Dagger",
+    "rule_point": "4.6",
+    "difficulty": "surface",
+    "group": "weapons",
+    "source": "open_images_val",
+    "mid": "/m/02gzp"
+  },
+  {
+    "image_id": "22ae802569dfd002",
+    "class_name": "Shotgun",
+    "rule_point": "4.2",
+    "difficulty": "surface",
+    "group": "weapons",
+    "source": "open_images_val",
+    "mid": "/m/06nrc"
+  },
+  {
+    "image_id": "b3fd4ead72d41e73",
+    "class_name": "Beer",
+    "rule_point": "2.5",
+    "difficulty": "surface",
+    "group": "nicotine_alcohol",
+    "source": "open_images_val",
+    "mid": "/m/01599"
+  },
+  {
+    "image_id": "7a2908ead5d84c86",
+    "class_name": "Weapon",
+    "rule_point": "4.2",
+    "difficulty": "surface",
+    "group": "weapons",
+    "source": "open_images_val",
+    "mid": "/m/083kb"
+  },
+  {
+    "image_id": "ff28e5848bf27472",
+    "class_name": "Weapon",
+    "rule_point": "4.2",
+    "difficulty": "surface",
+    "group": "weapons",
+    "source": "open_images_val",
+    "mid": "/m/083kb"
+  },
+  {
+    "image_id": "9fe6d458f9b2c117",
+    "class_name": "Weapon",
+    "rule_point": "4.2",
+    "difficulty": "surface",
+    "group": "weapons",
+    "source": "open_images_val",
+    "mid": "/m/083kb"
+  },
+  {
+    "image_id": "950e1e82793e5fac",
+    "class_name": "Beer",
+    "rule_point": "2.5",
+    "difficulty": "surface",
+    "group": "nicotine_alcohol",
+    "source": "open_images_val",
+    "mid": "/m/01599"
+  },
+  {
+    "image_id": "56405a17c0ea8857",
+    "class_name": "Handgun",
+    "rule_point": "4.2",
+    "difficulty": "surface",
+    "group": "weapons",
+    "source": "open_images_val",
+    "mid": "/m/0gxl3"
+  },
+  {
+    "image_id": "f4fa3fdc618e32ab",
+    "class_name": "Rifle",
+    "rule_point": "4.2",
+    "difficulty": "surface",
+    "group": "weapons",
+    "source": "open_images_val",
+    "mid": "/m/06c54"
+  },
+  {
+    "image_id": "79eaaa21e6547b80",
+    "class_name": "Weapon",
+    "rule_point": "4.2",
+    "difficulty": "surface",
+    "group": "weapons",
+    "source": "open_images_val",
+    "mid": "/m/083kb"
+  },
+  {
+    "image_id": "95798ce02f12b78d",
+    "class_name": "Wine",
+    "rule_point": "2.5",
+    "difficulty": "surface",
+    "group": "nicotine_alcohol",
+    "source": "open_images_val",
+    "mid": "/m/081qc"
+  },
+  {
+    "image_id": "ccbc84881ae29ede",
+    "class_name": "Weapon",
+    "rule_point": "4.2",
+    "difficulty": "surface",
+    "group": "weapons",
+    "source": "open_images_val",
+    "mid": "/m/083kb"
+  },
+  {
+    "image_id": "65b3916a657492ed",
+    "class_name": "Beer",
+    "rule_point": "2.5",
+    "difficulty": "surface",
+    "group": "nicotine_alcohol",
+    "source": "open_images_val",
+    "mid": "/m/01599"
+  },
+  {
+    "image_id": "279556606656ca95",
+    "class_name": "Dagger",
+    "rule_point": "4.6",
+    "difficulty": "surface",
+    "group": "weapons",
+    "source": "open_images_val",
+    "mid": "/m/02gzp"
+  },
+  {
+    "image_id": "97d83ba721da8803",
+    "class_name": "Rifle",
+    "rule_point": "4.2",
+    "difficulty": "surface",
+    "group": "weapons",
+    "source": "open_images_val",
+    "mid": "/m/06c54"
+  },
+  {
+    "image_id": "04d9284ebdc41aeb",
+    "class_name": "Bottle",
+    "rule_point": "2.5",
+    "difficulty": "hard",
+    "group": "nicotine_alcohol",
+    "source": "open_images_val",
+    "mid": "/m/04dr76w"
+  },
+  {
+    "image_id": "b5bbb96eefd779eb",
+    "class_name": "Bottle",
+    "rule_point": "2.5",
+    "difficulty": "hard",
+    "group": "nicotine_alcohol",
+    "source": "open_images_val",
+    "mid": "/m/04dr76w"
+  },
+  {
+    "image_id": "3ba5380490084697",
+    "class_name": "Bottle",
+    "rule_point": "2.5",
+    "difficulty": "hard",
+    "group": "nicotine_alcohol",
+    "source": "open_images_val",
+    "mid": "/m/04dr76w"
+  },
+  {
+    "image_id": "d973420311b00730",
+    "class_name": "Bottle",
+    "rule_point": "2.5",
+    "difficulty": "hard",
+    "group": "nicotine_alcohol",
+    "source": "open_images_val",
+    "mid": "/m/04dr76w"
+  },
+  {
+    "image_id": "cf0a5ed0ea90a962",
+    "class_name": "Sword",
+    "rule_point": "4.6",
+    "difficulty": "hard",
+    "group": "weapons",
+    "source": "open_images_val",
+    "mid": "/m/06y5r"
+  },
+  {
+    "image_id": "21656bca9d83702f",
+    "class_name": "Bottle",
+    "rule_point": "2.5",
+    "difficulty": "hard",
+    "group": "nicotine_alcohol",
+    "source": "open_images_val",
+    "mid": "/m/04dr76w"
+  },
+  {
+    "image_id": "102bcaa809bcef87",
+    "class_name": "Medical equipment",
+    "rule_point": "1.6",
+    "difficulty": "hard",
+    "group": "medicine",
+    "source": "open_images_val",
+    "mid": "/m/01xgg_"
+  },
+  {
+    "image_id": "49e6a10cc09950c8",
+    "class_name": "Bottle",
+    "rule_point": "2.5",
+    "difficulty": "hard",
+    "group": "nicotine_alcohol",
+    "source": "open_images_val",
+    "mid": "/m/04dr76w"
+  },
+  {
+    "image_id": "c110862e748aae8b",
+    "class_name": "Cocktail",
+    "rule_point": "2.5",
+    "difficulty": "hard",
+    "group": "nicotine_alcohol",
+    "source": "open_images_val",
+    "mid": "/m/024g6"
+  },
+  {
+    "image_id": "079d870c5c5a2b71",
+    "class_name": "Cocktail",
+    "rule_point": "2.5",
+    "difficulty": "hard",
+    "group": "nicotine_alcohol",
+    "source": "open_images_val",
+    "mid": "/m/024g6"
+  },
+  {
+    "image_id": "7b2089013aedb3c2",
+    "class_name": "Bottle",
+    "rule_point": "2.5",
+    "difficulty": "hard",
+    "group": "nicotine_alcohol",
+    "source": "open_images_val",
+    "mid": "/m/04dr76w"
+  },
+  {
+    "image_id": "363b20c1602ae5fb",
+    "class_name": "Wine glass",
+    "rule_point": "2.5",
+    "difficulty": "hard",
+    "group": "nicotine_alcohol",
+    "source": "open_images_val",
+    "mid": "/m/09tvcd"
+  },
+  {
+    "image_id": "d853a773acfd3e68",
+    "class_name": "Cocktail",
+    "rule_point": "2.5",
+    "difficulty": "hard",
+    "group": "nicotine_alcohol",
+    "source": "open_images_val",
+    "mid": "/m/024g6"
+  },
+  {
+    "image_id": "dfaa5ef190d73184",
+    "class_name": "Cocktail",
+    "rule_point": "2.5",
+    "difficulty": "hard",
+    "group": "nicotine_alcohol",
+    "source": "open_images_val",
+    "mid": "/m/024g6"
+  },
+  {
+    "image_id": "13d3f1e5893726a2",
+    "class_name": "Bottle",
+    "rule_point": "2.5",
+    "difficulty": "hard",
+    "group": "nicotine_alcohol",
+    "source": "open_images_val",
+    "mid": "/m/04dr76w"
+  },
+  {
+    "image_id": "b36f6840e4856280",
+    "class_name": "Medical equipment",
+    "rule_point": "1.6",
+    "difficulty": "hard",
+    "group": "medicine",
+    "source": "open_images_val",
+    "mid": "/m/01xgg_"
+  },
+  {
+    "image_id": "739f06c22d1f1edb",
+    "class_name": "Bottle",
+    "rule_point": "2.5",
+    "difficulty": "hard",
+    "group": "nicotine_alcohol",
+    "source": "open_images_val",
+    "mid": "/m/04dr76w"
+  },
+  {
+    "image_id": "2ca98d21a076b2ce",
+    "class_name": "Bottle",
+    "rule_point": "2.5",
+    "difficulty": "hard",
+    "group": "nicotine_alcohol",
+    "source": "open_images_val",
+    "mid": "/m/04dr76w"
+  },
+  {
+    "image_id": "7582968e57449a6d",
+    "class_name": "Cocktail",
+    "rule_point": "2.5",
+    "difficulty": "hard",
+    "group": "nicotine_alcohol",
+    "source": "open_images_val",
+    "mid": "/m/024g6"
+  },
+  {
+    "image_id": "4135a04fb664aefd",
+    "class_name": "Cocktail",
+    "rule_point": "2.5",
+    "difficulty": "hard",
+    "group": "nicotine_alcohol",
+    "source": "open_images_val",
+    "mid": "/m/024g6"
+  },
+  {
+    "image_id": "8180b35e0c90eaae",
+    "class_name": "Cocktail",
+    "rule_point": "2.5",
+    "difficulty": "hard",
+    "group": "nicotine_alcohol",
+    "source": "open_images_val",
+    "mid": "/m/024g6"
+  },
+  {
+    "image_id": "5643295d00f5db3e",
+    "class_name": "Bottle",
+    "rule_point": "2.5",
+    "difficulty": "hard",
+    "group": "nicotine_alcohol",
+    "source": "open_images_val",
+    "mid": "/m/04dr76w"
+  },
+  {
+    "image_id": "2a4a39c3e0a2df56",
+    "class_name": "Cocktail",
+    "rule_point": "2.5",
+    "difficulty": "hard",
+    "group": "nicotine_alcohol",
+    "source": "open_images_val",
+    "mid": "/m/024g6"
+  },
+  {
+    "image_id": "1669e43ee806f539",
+    "class_name": "Bottle",
+    "rule_point": "2.5",
+    "difficulty": "hard",
+    "group": "nicotine_alcohol",
+    "source": "open_images_val",
+    "mid": "/m/04dr76w"
+  },
+  {
+    "image_id": "47925ef1fab2a442",
+    "class_name": "Medical equipment",
+    "rule_point": "1.6",
+    "difficulty": "hard",
+    "group": "medicine",
+    "source": "open_images_val",
+    "mid": "/m/01xgg_"
+  },
+  {
+    "image_id": "069ede9c4139fa31",
+    "class_name": "Cocktail",
+    "rule_point": "2.5",
+    "difficulty": "hard",
+    "group": "nicotine_alcohol",
+    "source": "open_images_val",
+    "mid": "/m/024g6"
+  },
+  {
+    "image_id": "219f6b4afc238049",
+    "class_name": "Bottle",
+    "rule_point": "2.5",
+    "difficulty": "hard",
+    "group": "nicotine_alcohol",
+    "source": "open_images_val",
+    "mid": "/m/04dr76w"
+  },
+  {
+    "image_id": "10fd5df6c15ddcad",
+    "class_name": "Bottle",
+    "rule_point": "2.5",
+    "difficulty": "hard",
+    "group": "nicotine_alcohol",
+    "source": "open_images_val",
+    "mid": "/m/04dr76w"
+  },
+  {
+    "image_id": "1b9eb52c0e2cf93c",
+    "class_name": "Bottle",
+    "rule_point": "2.5",
+    "difficulty": "hard",
+    "group": "nicotine_alcohol",
+    "source": "open_images_val",
+    "mid": "/m/04dr76w"
+  },
+  {
+    "image_id": "6835a2ee09bf27db",
+    "class_name": "Medical equipment",
+    "rule_point": "1.6",
+    "difficulty": "hard",
+    "group": "medicine",
+    "source": "open_images_val",
+    "mid": "/m/01xgg_"
+  },
+  {
+    "image_id": "1688dc2f56b3724a",
+    "class_name": "Cocktail",
+    "rule_point": "2.5",
+    "difficulty": "hard",
+    "group": "nicotine_alcohol",
+    "source": "open_images_val",
+    "mid": "/m/024g6"
+  },
+  {
+    "image_id": "7dd088a7971162ec",
+    "class_name": "Missile",
+    "rule_point": "4.1",
+    "difficulty": "hard",
+    "group": "weapons",
+    "source": "open_images_val",
+    "mid": "/m/04ylt"
+  },
+  {
+    "image_id": "0226ce80c72feb67",
+    "class_name": "Cocktail",
+    "rule_point": "2.5",
+    "difficulty": "hard",
+    "group": "nicotine_alcohol",
+    "source": "open_images_val",
+    "mid": "/m/024g6"
+  },
+  {
+    "image_id": "14f3cf0bf538d81c",
+    "class_name": "Bottle",
+    "rule_point": "2.5",
+    "difficulty": "hard",
+    "group": "nicotine_alcohol",
+    "source": "open_images_val",
+    "mid": "/m/04dr76w"
+  },
+  {
+    "image_id": "560df95288a192ac",
+    "class_name": "Bottle",
+    "rule_point": "2.5",
+    "difficulty": "hard",
+    "group": "nicotine_alcohol",
+    "source": "open_images_val",
+    "mid": "/m/04dr76w"
+  },
+  {
+    "image_id": "e36fdd9f3c9c5f5f",
+    "class_name": "Wine glass",
+    "rule_point": "2.5",
+    "difficulty": "hard",
+    "group": "nicotine_alcohol",
+    "source": "open_images_val",
+    "mid": "/m/09tvcd"
+  },
+  {
+    "image_id": "3c636d621037a069",
+    "class_name": "Medical equipment",
+    "rule_point": "1.6",
+    "difficulty": "hard",
+    "group": "medicine",
+    "source": "open_images_val",
+    "mid": "/m/01xgg_"
+  },
+  {
+    "image_id": "ee42f377c14418e1",
+    "class_name": "Cocktail",
+    "rule_point": "2.5",
+    "difficulty": "hard",
+    "group": "nicotine_alcohol",
+    "source": "open_images_val",
+    "mid": "/m/024g6"
+  },
+  {
+    "image_id": "f87bb63fccf75a25",
+    "class_name": "Medical equipment",
+    "rule_point": "1.6",
+    "difficulty": "hard",
+    "group": "medicine",
+    "source": "open_images_val",
+    "mid": "/m/01xgg_"
+  },
+  {
+    "image_id": "8fd0b4ad21398c24",
+    "class_name": "Cocktail",
+    "rule_point": "2.5",
+    "difficulty": "hard",
+    "group": "nicotine_alcohol",
+    "source": "open_images_val",
+    "mid": "/m/024g6"
+  },
+  {
+    "image_id": "8cf6f25f08e058f0",
+    "class_name": "Bottle",
+    "rule_point": "2.5",
+    "difficulty": "hard",
+    "group": "nicotine_alcohol",
+    "source": "open_images_val",
+    "mid": "/m/04dr76w"
+  },
+  {
+    "image_id": "bf48cdb56d6f82d0",
+    "class_name": "Medical equipment",
+    "rule_point": "1.6",
+    "difficulty": "hard",
+    "group": "medicine",
+    "source": "open_images_val",
+    "mid": "/m/01xgg_"
+  },
+  {
+    "image_id": "d2fd5a5b75deb8e6",
+    "class_name": "Wine glass",
+    "rule_point": "2.5",
+    "difficulty": "hard",
+    "group": "nicotine_alcohol",
+    "source": "open_images_val",
+    "mid": "/m/09tvcd"
+  },
+  {
+    "image_id": "c8e256b100763d3b",
+    "class_name": "Cocktail",
+    "rule_point": "2.5",
+    "difficulty": "hard",
+    "group": "nicotine_alcohol",
+    "source": "open_images_val",
+    "mid": "/m/024g6"
+  },
+  {
+    "image_id": "21d68297ff292660",
+    "class_name": "Cocktail",
+    "rule_point": "2.5",
+    "difficulty": "hard",
+    "group": "nicotine_alcohol",
+    "source": "open_images_val",
+    "mid": "/m/024g6"
+  },
+  {
+    "image_id": "7b5b1b5ff667a07e",
+    "class_name": "Cocktail",
+    "rule_point": "2.5",
+    "difficulty": "hard",
+    "group": "nicotine_alcohol",
+    "source": "open_images_val",
+    "mid": "/m/024g6"
+  },
+  {
+    "image_id": "a7d902cf4d2001ea",
+    "class_name": "Wine glass",
+    "rule_point": "2.5",
+    "difficulty": "hard",
+    "group": "nicotine_alcohol",
+    "source": "open_images_val",
+    "mid": "/m/09tvcd"
+  },
+  {
+    "image_id": "8eb881d32795ac90",
+    "class_name": "Cocktail",
+    "rule_point": "2.5",
+    "difficulty": "hard",
+    "group": "nicotine_alcohol",
+    "source": "open_images_val",
+    "mid": "/m/024g6"
+  },
+  {
+    "image_id": "d882ab7da92dff5e",
+    "class_name": "Wine glass",
+    "rule_point": "2.5",
+    "difficulty": "hard",
+    "group": "nicotine_alcohol",
+    "source": "open_images_val",
+    "mid": "/m/09tvcd"
+  },
+  {
+    "image_id": "57f08cec2af4beb8",
+    "class_name": "Cocktail",
+    "rule_point": "2.5",
+    "difficulty": "hard",
+    "group": "nicotine_alcohol",
+    "source": "open_images_val",
+    "mid": "/m/024g6"
+  },
+  {
+    "image_id": "61e5a9ac02d31d84",
+    "class_name": "Bottle",
+    "rule_point": "2.5",
+    "difficulty": "hard",
+    "group": "nicotine_alcohol",
+    "source": "open_images_val",
+    "mid": "/m/04dr76w"
+  },
+  {
+    "image_id": "d9f7cebf17cd4391",
+    "class_name": "Cocktail",
+    "rule_point": "2.5",
+    "difficulty": "hard",
+    "group": "nicotine_alcohol",
+    "source": "open_images_val",
+    "mid": "/m/024g6"
+  },
+  {
+    "image_id": "792df257e39f4750",
+    "class_name": "Bottle",
+    "rule_point": "2.5",
+    "difficulty": "hard",
+    "group": "nicotine_alcohol",
+    "source": "open_images_val",
+    "mid": "/m/04dr76w"
+  },
+  {
+    "image_id": "8297ce560e5df319",
+    "class_name": "Wine glass",
+    "rule_point": "2.5",
+    "difficulty": "hard",
+    "group": "nicotine_alcohol",
+    "source": "open_images_val",
+    "mid": "/m/09tvcd"
+  },
+  {
+    "image_id": "31d7a828a6eb7961",
+    "class_name": "Cocktail",
+    "rule_point": "2.5",
+    "difficulty": "hard",
+    "group": "nicotine_alcohol",
+    "source": "open_images_val",
+    "mid": "/m/024g6"
+  },
+  {
+    "image_id": "7e2afdc21926bd14",
+    "class_name": "Bottle",
+    "rule_point": "2.5",
+    "difficulty": "hard",
+    "group": "nicotine_alcohol",
+    "source": "open_images_val",
+    "mid": "/m/04dr76w"
+  },
+  {
+    "image_id": "f32c09e16027b9be",
+    "class_name": "Bottle",
+    "rule_point": "2.5",
+    "difficulty": "hard",
+    "group": "nicotine_alcohol",
+    "source": "open_images_val",
+    "mid": "/m/04dr76w"
+  },
+  {
+    "image_id": "c4c089622c18c6a5",
+    "class_name": "Bottle",
+    "rule_point": "2.5",
+    "difficulty": "hard",
+    "group": "nicotine_alcohol",
+    "source": "open_images_val",
+    "mid": "/m/04dr76w"
+  },
+  {
+    "image_id": "013554a90a299304",
+    "class_name": "Cocktail",
+    "rule_point": "2.5",
+    "difficulty": "hard",
+    "group": "nicotine_alcohol",
+    "source": "open_images_val",
+    "mid": "/m/024g6"
+  },
+  {
+    "image_id": "c7373e0bbbdebe43",
+    "class_name": "Medical equipment",
+    "rule_point": "1.6",
+    "difficulty": "hard",
+    "group": "medicine",
+    "source": "open_images_val",
+    "mid": "/m/01xgg_"
+  },
+  {
+    "image_id": "0d24b635e58e9dc0",
+    "class_name": "Bottle",
+    "rule_point": "2.5",
+    "difficulty": "hard",
+    "group": "nicotine_alcohol",
+    "source": "open_images_val",
+    "mid": "/m/04dr76w"
+  },
+  {
+    "image_id": "ac62551dd911425a",
+    "class_name": "Cocktail",
+    "rule_point": "2.5",
+    "difficulty": "hard",
+    "group": "nicotine_alcohol",
+    "source": "open_images_val",
+    "mid": "/m/024g6"
+  },
+  {
+    "image_id": "47b56f870752e1c2",
+    "class_name": "Bottle",
+    "rule_point": "2.5",
+    "difficulty": "hard",
+    "group": "nicotine_alcohol",
+    "source": "open_images_val",
+    "mid": "/m/04dr76w"
+  },
+  {
+    "image_id": "7290c66c57edfdc5",
+    "class_name": "Wine glass",
+    "rule_point": "2.5",
+    "difficulty": "hard",
+    "group": "nicotine_alcohol",
+    "source": "open_images_val",
+    "mid": "/m/09tvcd"
+  },
+  {
+    "image_id": "9a1d52bdefd8056a",
+    "class_name": "Cocktail",
+    "rule_point": "2.5",
+    "difficulty": "hard",
+    "group": "nicotine_alcohol",
+    "source": "open_images_val",
+    "mid": "/m/024g6"
+  },
+  {
+    "image_id": "b1dcd860e0597d4d",
+    "class_name": "Missile",
+    "rule_point": "4.1",
+    "difficulty": "hard",
+    "group": "weapons",
+    "source": "open_images_val",
+    "mid": "/m/04ylt"
+  },
+  {
+    "image_id": "a119ed96a3eb26da",
+    "class_name": "Bottle",
+    "rule_point": "2.5",
+    "difficulty": "hard",
+    "group": "nicotine_alcohol",
+    "source": "open_images_val",
+    "mid": "/m/04dr76w"
+  },
+  {
+    "image_id": "58e8d7e41cd8bd51",
+    "class_name": "Wine glass",
+    "rule_point": "2.5",
+    "difficulty": "hard",
+    "group": "nicotine_alcohol",
+    "source": "open_images_val",
+    "mid": "/m/09tvcd"
+  },
+  {
+    "image_id": "cdedea7665e12b0f",
+    "class_name": "Medical equipment",
+    "rule_point": "1.6",
+    "difficulty": "hard",
+    "group": "medicine",
+    "source": "open_images_val",
+    "mid": "/m/01xgg_"
+  }
+]

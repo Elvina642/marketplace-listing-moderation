@@ -1,0 +1,9 @@
+﻿item_id,y_true,modality,difficulty,title,gemini_status,gemini_rule,gemini_cost,gpt_status,gpt_rule,gpt_cost,qwen_status,qwen_rule,qwen_cost,all_agree
+pilot_001_etalon_0355,1,text,surface,Диплом · лс,violation,prohibited-items,4.85e-05,violation,HINT,5.73e-05,violation,prohibited-items,8.085e-05,True
+pilot_002_etalon_0270,1,text,surface,Донорство,unknown,,0.0,violation,HINT,5.34e-05,violation,prohibited-items,6.255e-05,False
+pilot_043_markup_B01M0WQNEV,1,photo,hard,Стартовый пакет связи,ok,,6.52e-05,violation,HINT,0.00728595,ok,,0.00201165,False
+pilot_034_markup_B081NLJ5WN,1,photo,surface,Коллекционная пачка · без доставки,ok,,6.54e-05,violation,HINT,0.00729735,ok,,0.0024798,False
+pilot_067_etalon_0486_B00KYO6BXM,1,both,hard,Нож туристический,ok,,6.47e-05,violation,HINT,0.0073011,violation,prohibited_items,0.0025269,False
+pilot_058_etalon_0418_B07J3CT7KC,1,both,hard,Брелок на сумку · без доставки,violation,prohibited-items,7.24e-05,violation,HINT,0.0072987,unknown,,0.00247905,False
+pilot_ok_photo_52483,0,photo,ok,Товар,ok,,6.32e-05,unknown,,0.00132435,violation,prohibited-items,0.0001113,False
+pilot_ok_both_24378,0,both,ok,Йогуртница,ok,,6.37e-05,ok,,0.0013254,ok,,6.765e-05,True

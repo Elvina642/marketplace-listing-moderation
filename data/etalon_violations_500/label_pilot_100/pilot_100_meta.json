@@ -1,0 +1,22 @@
+{
+  "n": 100,
+  "seed": 42,
+  "by_y_true": {
+    "1": 70,
+    "0": 30
+  },
+  "by_modality": {
+    "text": 40,
+    "both": 30,
+    "photo": 30
+  },
+  "by_difficulty_all": {
+    "hard": 49,
+    "ok": 30,
+    "surface": 21
+  },
+  "viol_surface": 21,
+  "viol_hard": 49,
+  "viol_surface_share": 0.3,
+  "spec": "docs/label_spec_v1.md"
+}

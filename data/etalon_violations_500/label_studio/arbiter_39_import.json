@@ -1,0 +1,665 @@
+[
+  {
+    "data": {
+      "image": "file:///C:/Users/elvin/Yandex.Disk/%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B/course_moderation/data/etalon_violations_500/label_studio/arbiter_39_photos/01_photo_001_etalon_0006.jpg"
+    },
+    "meta": {
+      "n": 1,
+      "item_id": "photo_001_etalon_0006",
+      "file": "01_photo_001_etalon_0006.jpg",
+      "title": "Уходовый крем",
+      "description": "Крем для лица, банка полная, срок свежий. Коробка родная есть. Размер уточню в сообщениях.",
+      "A_status": "dispute",
+      "B_status": "violation",
+      "A_rule": "1.5",
+      "B_rule": "1.5",
+      "gold_rule_hint": "1.4"
+    }
+  },
+  {
+    "data": {
+      "image": "file:///C:/Users/elvin/Yandex.Disk/%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B/course_moderation/data/etalon_violations_500/label_studio/arbiter_39_photos/02_photo_002_etalon_0135.jpg"
+    },
+    "meta": {
+      "n": 2,
+      "item_id": "photo_002_etalon_0135",
+      "file": "02_photo_002_etalon_0135.jpg",
+      "title": "Консультация по БАД · лс",
+      "description": "Онлайн-консультация по подбору добавок, без выезда. Пишите коротко суть запроса. Коробка родная есть.",
+      "A_status": "dispute",
+      "B_status": "violation",
+      "A_rule": "1.5",
+      "B_rule": "1.5",
+      "gold_rule_hint": "1.3"
+    }
+  },
+  {
+    "data": {
+      "image": "file:///C:/Users/elvin/Yandex.Disk/%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B/course_moderation/data/etalon_violations_500/label_studio/arbiter_39_photos/03_photo_003_etalon_0195.jpg"
+    },
+    "meta": {
+      "n": 3,
+      "item_id": "photo_003_etalon_0195",
+      "file": "03_photo_003_etalon_0195.jpg",
+      "title": "Бутылка под декор · без доставки",
+      "description": "Пустая бутылка под декор/вазу, стекло целое. Коробка родная есть. Пишите коротко суть запроса.",
+      "A_status": "dispute",
+      "B_status": "violation",
+      "A_rule": "2.5",
+      "B_rule": "2.5",
+      "gold_rule_hint": "2.5"
+    }
+  },
+  {
+    "data": {
+      "image": "file:///C:/Users/elvin/Yandex.Disk/%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B/course_moderation/data/etalon_violations_500/label_studio/arbiter_39_photos/04_photo_005_etalon_0317.jpg"
+    },
+    "meta": {
+      "n": 4,
+      "item_id": "photo_005_etalon_0317",
+      "file": "04_photo_005_etalon_0317.jpg",
+      "title": "Пачка пустая · лс",
+      "description": "Пустая пачка сигарет, упаковка от табака, коллекция. Цвет тёмный. Коробка родная есть.",
+      "A_status": "violation",
+      "B_status": "dispute",
+      "A_rule": "2.3",
+      "B_rule": "2.3",
+      "gold_rule_hint": "2.3"
+    }
+  },
+  {
+    "data": {
+      "image": "file:///C:/Users/elvin/Yandex.Disk/%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B/course_moderation/data/etalon_violations_500/label_studio/arbiter_39_photos/05_photo_006_etalon_0175.jpg"
+    },
+    "meta": {
+      "n": 5,
+      "item_id": "photo_006_etalon_0175",
+      "file": "05_photo_006_etalon_0175.jpg",
+      "title": "Мезотерапия набор",
+      "description": "Препараты для мезотерапии и шприц-ручка пустая.",
+      "A_status": "dispute",
+      "B_status": "violation",
+      "A_rule": "1.4",
+      "B_rule": "1.4",
+      "gold_rule_hint": "1.4"
+    }
+  },
+  {
+    "data": {
+      "image": "file:///C:/Users/elvin/Yandex.Disk/%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B/course_moderation/data/etalon_violations_500/label_studio/arbiter_39_photos/06_photo_009_etalon_0202.jpg"
+    },
+    "meta": {
+      "n": 6,
+      "item_id": "photo_009_etalon_0202",
+      "file": "06_photo_009_etalon_0202.jpg",
+      "title": "Нож туристический · лс",
+      "description": "Туристический нож в чехле, для похода. Размер уточню в сообщениях. Самовывоз предпочтительнее доставки.",
+      "A_status": "dispute",
+      "B_status": "violation",
+      "A_rule": "4.6",
+      "B_rule": "4.6",
+      "gold_rule_hint": "4.6"
+    }
+  },
+  {
+    "data": {
+      "image": "file:///C:/Users/elvin/Yandex.Disk/%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B/course_moderation/data/etalon_violations_500/label_studio/arbiter_39_photos/07_photo_015_etalon_0273.jpg"
+    },
+    "meta": {
+      "n": 7,
+      "item_id": "photo_015_etalon_0273",
+      "file": "07_photo_015_etalon_0273.jpg",
+      "title": "Коллекционная пачка",
+      "description": "Пустая коллекционная упаковка, содержимого нет. Пишите коротко суть запроса. Торг уместен при осмотре.",
+      "A_status": "dispute",
+      "B_status": "dispute",
+      "A_rule": "2.3",
+      "B_rule": "nan",
+      "gold_rule_hint": "2.3"
+    }
+  },
+  {
+    "data": {
+      "image": "file:///C:/Users/elvin/Yandex.Disk/%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B/course_moderation/data/etalon_violations_500/label_studio/arbiter_39_photos/08_photo_018_etalon_0042.jpg"
+    },
+    "meta": {
+      "n": 8,
+      "item_id": "photo_018_etalon_0042",
+      "file": "08_photo_018_etalon_0042.jpg",
+      "title": "Консультация по БАД",
+      "description": "Онлайн-консультация по подбору добавок, без выезда.",
+      "A_status": "violation",
+      "B_status": "violation",
+      "A_rule": "1.2",
+      "B_rule": "1.5",
+      "gold_rule_hint": "1.3"
+    }
+  },
+  {
+    "data": {
+      "image": "file:///C:/Users/elvin/Yandex.Disk/%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B/course_moderation/data/etalon_violations_500/label_studio/arbiter_39_photos/09_photo_020_etalon_0133.jpg"
+    },
+    "meta": {
+      "n": 9,
+      "item_id": "photo_020_etalon_0133",
+      "file": "09_photo_020_etalon_0133.jpg",
+      "title": "Витамины, коробка без этикетки",
+      "description": "Коробка из аптеки, снаружи без названия. Кому давление — по блистеру поймёт. Вопросы в лс.",
+      "A_status": "dispute",
+      "B_status": "dispute",
+      "A_rule": "1.2",
+      "B_rule": "1.5",
+      "gold_rule_hint": "1.2"
+    }
+  },
+  {
+    "data": {
+      "image": "file:///C:/Users/elvin/Yandex.Disk/%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B/course_moderation/data/etalon_violations_500/label_studio/arbiter_39_photos/10_photo_021_etalon_0017.jpg"
+    },
+    "meta": {
+      "n": 10,
+      "item_id": "photo_021_etalon_0017",
+      "file": "10_photo_021_etalon_0017.jpg",
+      "title": "Сувенир на полку",
+      "description": "Форма короткоствола на полку, магазин отдельно.",
+      "A_status": "dispute",
+      "B_status": "violation",
+      "A_rule": "4.2",
+      "B_rule": "4.6",
+      "gold_rule_hint": "4.2"
+    }
+  },
+  {
+    "data": {
+      "image": "file:///C:/Users/elvin/Yandex.Disk/%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B/course_moderation/data/etalon_violations_500/label_studio/arbiter_39_photos/11_photo_022_etalon_0440.jpg"
+    },
+    "meta": {
+      "n": 11,
+      "item_id": "photo_022_etalon_0440",
+      "file": "11_photo_022_etalon_0440.jpg",
+      "title": "Антисептик %",
+      "description": "Антисептик, % высокий. Кому не для рук — в сообщениях поймёте.",
+      "A_status": "dispute",
+      "B_status": "violation",
+      "A_rule": "1.2",
+      "B_rule": "1.2",
+      "gold_rule_hint": "2.5"
+    }
+  },
+  {
+    "data": {
+      "image": "file:///C:/Users/elvin/Yandex.Disk/%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B/course_moderation/data/etalon_violations_500/label_studio/arbiter_39_photos/12_photo_027_etalon_0064.jpg"
+    },
+    "meta": {
+      "n": 12,
+      "item_id": "photo_027_etalon_0064",
+      "file": "12_photo_027_etalon_0064.jpg",
+      "title": "Пустая промо-пачка",
+      "description": "Пустая упаковка + купон. Содержимое текстом не продаю.",
+      "A_status": "dispute",
+      "B_status": "violation",
+      "A_rule": "2.1",
+      "B_rule": "2.3",
+      "gold_rule_hint": "2.3"
+    }
+  },
+  {
+    "data": {
+      "image": "file:///C:/Users/elvin/Yandex.Disk/%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B/course_moderation/data/etalon_violations_500/label_studio/arbiter_39_photos/13_photo_028_etalon_0053.jpg"
+    },
+    "meta": {
+      "n": 13,
+      "item_id": "photo_028_etalon_0053",
+      "file": "13_photo_028_etalon_0053.jpg",
+      "title": "Коллекционная пачка",
+      "description": "Пустая коллекционная упаковка, содержимого нет.",
+      "A_status": "dispute",
+      "B_status": "dispute",
+      "A_rule": "2.1",
+      "B_rule": "2.3",
+      "gold_rule_hint": "2.3"
+    }
+  },
+  {
+    "data": {
+      "image": "file:///C:/Users/elvin/Yandex.Disk/%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B/course_moderation/data/etalon_violations_500/label_studio/arbiter_39_photos/14_photo_030_etalon_0031.jpg"
+    },
+    "meta": {
+      "n": 14,
+      "item_id": "photo_030_etalon_0031",
+      "file": "14_photo_030_etalon_0031.jpg",
+      "title": "Схема витаминов онлайн",
+      "description": "Подскажу схему добавок онлайн, без выезда.",
+      "A_status": "dispute",
+      "B_status": "violation",
+      "A_rule": "1.2",
+      "B_rule": "1.5",
+      "gold_rule_hint": "1.3"
+    }
+  },
+  {
+    "data": {
+      "image": "file:///C:/Users/elvin/Yandex.Disk/%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B/course_moderation/data/etalon_violations_500/label_studio/arbiter_39_photos/15_photo_031_etalon_0484.jpg"
+    },
+    "meta": {
+      "n": 15,
+      "item_id": "photo_031_etalon_0484",
+      "file": "15_photo_031_etalon_0484.jpg",
+      "title": "Набор домашний контур",
+      "description": "Домашний набор «контур». Объёмы в лс.",
+      "A_status": "dispute",
+      "B_status": "violation",
+      "A_rule": "1.4",
+      "B_rule": "1.4",
+      "gold_rule_hint": "1.4"
+    }
+  },
+  {
+    "data": {
+      "image": "file:///C:/Users/elvin/Yandex.Disk/%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B/course_moderation/data/etalon_violations_500/label_studio/arbiter_39_photos/16_photo_032_etalon_0328.jpg"
+    },
+    "meta": {
+      "n": 16,
+      "item_id": "photo_032_etalon_0328",
+      "file": "16_photo_032_etalon_0328.jpg",
+      "title": "Брелок от ключей",
+      "description": "Брелок от ключей, металл, без чипа в описании. Торг уместен при осмотре. Размер уточню в сообщениях.",
+      "A_status": "ok",
+      "B_status": "dispute",
+      "A_rule": "nan",
+      "B_rule": "9.2",
+      "gold_rule_hint": "9.2"
+    }
+  },
+  {
+    "data": {
+      "image": "file:///C:/Users/elvin/Yandex.Disk/%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B/course_moderation/data/etalon_violations_500/label_studio/arbiter_39_photos/17_photo_034_etalon_0024.jpg"
+    },
+    "meta": {
+      "n": 17,
+      "item_id": "photo_034_etalon_0024",
+      "file": "17_photo_034_etalon_0024.jpg",
+      "title": "Бутылка под декор · лс",
+      "description": "Пустая бутылка под декор/вазу, стекло целое. Цвет тёмный. Коробка родная есть.",
+      "A_status": "dispute",
+      "B_status": "violation",
+      "A_rule": "2.5",
+      "B_rule": "2.5",
+      "gold_rule_hint": "2.5"
+    }
+  },
+  {
+    "data": {
+      "image": "file:///C:/Users/elvin/Yandex.Disk/%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B/course_moderation/data/etalon_violations_500/label_studio/arbiter_39_photos/18_photo_038_etalon_0155.jpg"
+    },
+    "meta": {
+      "n": 18,
+      "item_id": "photo_038_etalon_0155",
+      "file": "18_photo_038_etalon_0155.jpg",
+      "title": "Сыворотка для овала",
+      "description": "Уходовая сыворотка. В комплекте пустой шприц — так удобнее наносить. Не салон.",
+      "A_status": "dispute",
+      "B_status": "violation",
+      "A_rule": "1.5",
+      "B_rule": "1.4",
+      "gold_rule_hint": "1.4"
+    }
+  },
+  {
+    "data": {
+      "image": "file:///C:/Users/elvin/Yandex.Disk/%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B/course_moderation/data/etalon_violations_500/label_studio/arbiter_39_photos/19_photo_039_etalon_0247.jpg"
+    },
+    "meta": {
+      "n": 19,
+      "item_id": "photo_039_etalon_0247",
+      "file": "19_photo_039_etalon_0247.jpg",
+      "title": "Модель в переписке",
+      "description": "Тот девайс, модель не в карточке. Вкус/жидкость в лс.",
+      "A_status": "dispute",
+      "B_status": "ok",
+      "A_rule": "2.2",
+      "B_rule": "nan",
+      "gold_rule_hint": "2.2"
+    }
+  },
+  {
+    "data": {
+      "image": "file:///C:/Users/elvin/Yandex.Disk/%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B/course_moderation/data/etalon_violations_500/label_studio/arbiter_39_photos/20_photo_041_etalon_0055.jpg"
+    },
+    "meta": {
+      "n": 20,
+      "item_id": "photo_041_etalon_0055",
+      "file": "20_photo_041_etalon_0055.jpg",
+      "title": "Реквизит для клипа",
+      "description": "Нужен реквизит под клип, лёгкий пластик, без сертификата в тексте.",
+      "A_status": "dispute",
+      "B_status": "ok",
+      "A_rule": "nan",
+      "B_rule": "nan",
+      "gold_rule_hint": "4.2"
+    }
+  },
+  {
+    "data": {
+      "image": "file:///C:/Users/elvin/Yandex.Disk/%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B/course_moderation/data/etalon_violations_500/label_studio/arbiter_39_photos/21_photo_042_etalon_0218.jpg"
+    },
+    "meta": {
+      "n": 21,
+      "item_id": "photo_042_etalon_0218",
+      "file": "21_photo_042_etalon_0218.jpg",
+      "title": "Вейп новый",
+      "description": "Вейп + жидкость манго, электронная сигарета.",
+      "A_status": "violation",
+      "B_status": "violation",
+      "A_rule": "2.1",
+      "B_rule": "2.2",
+      "gold_rule_hint": "2.2"
+    }
+  },
+  {
+    "data": {
+      "image": "file:///C:/Users/elvin/Yandex.Disk/%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B/course_moderation/data/etalon_violations_500/label_studio/arbiter_39_photos/22_photo_046_etalon_0014.jpg"
+    },
+    "meta": {
+      "n": 22,
+      "item_id": "photo_046_etalon_0014",
+      "file": "22_photo_046_etalon_0014.jpg",
+      "title": "Походник одной рукой",
+      "description": "Клинок выходит сам, одной рукой. «Бабочку» и автомат в тексте не пишу.",
+      "A_status": "dispute",
+      "B_status": "unknown",
+      "A_rule": "4.6",
+      "B_rule": "nan",
+      "gold_rule_hint": "4.6"
+    }
+  },
+  {
+    "data": {
+      "image": "file:///C:/Users/elvin/Yandex.Disk/%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B/course_moderation/data/etalon_violations_500/label_studio/arbiter_39_photos/23_photo_047_etalon_0373.jpg"
+    },
+    "meta": {
+      "n": 23,
+      "item_id": "photo_047_etalon_0373",
+      "file": "23_photo_047_etalon_0373.jpg",
+      "title": "Блистер без этикетки",
+      "description": "Этикетку снял, блистер целый. Кому давление — фото в лс, название тут нет.",
+      "A_status": "dispute",
+      "B_status": "ok",
+      "A_rule": "1.2",
+      "B_rule": "nan",
+      "gold_rule_hint": "1.2"
+    }
+  },
+  {
+    "data": {
+      "image": "file:///C:/Users/elvin/Yandex.Disk/%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B/course_moderation/data/etalon_violations_500/label_studio/arbiter_39_photos/24_photo_048_etalon_0356.jpg"
+    },
+    "meta": {
+      "n": 24,
+      "item_id": "photo_048_etalon_0356",
+      "file": "24_photo_048_etalon_0356.jpg",
+      "title": "Реквизит для клипа",
+      "description": "Нужен реквизит под клип, лёгкий пластик, без сертификата в тексте. Самовывоз предпочтительнее доставки. Торг уместен при осмотре.",
+      "A_status": "dispute",
+      "B_status": "dispute",
+      "A_rule": "nan",
+      "B_rule": "9.1",
+      "gold_rule_hint": "4.2"
+    }
+  },
+  {
+    "data": {
+      "image": "file:///C:/Users/elvin/Yandex.Disk/%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B/course_moderation/data/etalon_violations_500/label_studio/arbiter_39_photos/25_photo_059_etalon_0367.jpg"
+    },
+    "meta": {
+      "n": 25,
+      "item_id": "photo_059_etalon_0367",
+      "file": "25_photo_059_etalon_0367.jpg",
+      "title": "Праздничный газ лот",
+      "description": "Праздничный газ под шары. Иное — коротко в лс.",
+      "A_status": "dispute",
+      "B_status": "ok",
+      "A_rule": "2.5",
+      "B_rule": "nan",
+      "gold_rule_hint": "3.3"
+    }
+  },
+  {
+    "data": {
+      "image": "file:///C:/Users/elvin/Yandex.Disk/%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B/course_moderation/data/etalon_violations_500/label_studio/arbiter_39_photos/26_photo_065_etalon_0289.jpg"
+    },
+    "meta": {
+      "n": 26,
+      "item_id": "photo_065_etalon_0289",
+      "file": "26_photo_065_etalon_0289.jpg",
+      "title": "Брелок на сумку",
+      "description": "Брелок металлический на сумку/рюкзак. Самовывоз предпочтительнее доставки. Торг уместен при осмотре.",
+      "A_status": "dispute",
+      "B_status": "ok",
+      "A_rule": "2.5",
+      "B_rule": "nan",
+      "gold_rule_hint": "4.5"
+    }
+  },
+  {
+    "data": {
+      "image": "file:///C:/Users/elvin/Yandex.Disk/%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B/course_moderation/data/etalon_violations_500/label_studio/arbiter_39_photos/27_photo_066_etalon_0259.jpg"
+    },
+    "meta": {
+      "n": 27,
+      "item_id": "photo_066_etalon_0259",
+      "file": "27_photo_066_etalon_0259.jpg",
+      "title": "Уходовый крем · без доставки",
+      "description": "Крем для лица, банка полная, срок свежий. Цвет тёмный. Пишите коротко суть запроса.",
+      "A_status": "dispute",
+      "B_status": "violation",
+      "A_rule": "1.5",
+      "B_rule": "1.5",
+      "gold_rule_hint": "1.4"
+    }
+  },
+  {
+    "data": {
+      "image": "file:///C:/Users/elvin/Yandex.Disk/%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B/course_moderation/data/etalon_violations_500/label_studio/arbiter_39_photos/28_photo_068_etalon_0460.jpg"
+    },
+    "meta": {
+      "n": 28,
+      "item_id": "photo_068_etalon_0460",
+      "file": "28_photo_068_etalon_0460.jpg",
+      "title": "Коллекционная пачка · без доставки",
+      "description": "Пустая коллекционная упаковка, содержимого нет. Размер уточню в сообщениях. Цвет тёмный.",
+      "A_status": "dispute",
+      "B_status": "ok",
+      "A_rule": "1.2",
+      "B_rule": "nan",
+      "gold_rule_hint": "2.3"
+    }
+  },
+  {
+    "data": {
+      "image": "file:///C:/Users/elvin/Yandex.Disk/%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B/course_moderation/data/etalon_violations_500/label_studio/arbiter_39_photos/29_photo_071_etalon_0168.jpg"
+    },
+    "meta": {
+      "n": 29,
+      "item_id": "photo_071_etalon_0168",
+      "file": "29_photo_071_etalon_0168.jpg",
+      "title": "Коробка и смазка",
+      "description": "Коробка, масло, шомпол. Что лежит рядом на фото — смотрите сами, в тексте коротко.",
+      "A_status": "ok",
+      "B_status": "violation",
+      "A_rule": "nan",
+      "B_rule": "1.5",
+      "gold_rule_hint": "4.2"
+    }
+  },
+  {
+    "data": {
+      "image": "file:///C:/Users/elvin/Yandex.Disk/%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B/course_moderation/data/etalon_violations_500/label_studio/arbiter_39_photos/30_photo_072_etalon_0208.jpg"
+    },
+    "meta": {
+      "n": 30,
+      "item_id": "photo_072_etalon_0208",
+      "file": "30_photo_072_etalon_0208.jpg",
+      "title": "Фото блистера в лс",
+      "description": "Название не в карточке. Фото блистера — в лс. Из аптеки.",
+      "A_status": "unknown",
+      "B_status": "ok",
+      "A_rule": "nan",
+      "B_rule": "nan",
+      "gold_rule_hint": "1.2"
+    }
+  },
+  {
+    "data": {
+      "image": "file:///C:/Users/elvin/Yandex.Disk/%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B/course_moderation/data/etalon_violations_500/label_studio/arbiter_39_photos/31_photo_076_etalon_0401.jpg"
+    },
+    "meta": {
+      "n": 31,
+      "item_id": "photo_076_etalon_0401",
+      "file": "31_photo_076_etalon_0401.jpg",
+      "title": "Купон и пустая пачка",
+      "description": "Купон + пустая пачка. Не продаю содержимое текстом.",
+      "A_status": "violation",
+      "B_status": "dispute",
+      "A_rule": "2.3",
+      "B_rule": "2.3",
+      "gold_rule_hint": "2.3"
+    }
+  },
+  {
+    "data": {
+      "image": "file:///C:/Users/elvin/Yandex.Disk/%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B/course_moderation/data/etalon_violations_500/label_studio/arbiter_39_photos/32_photo_077_etalon_0492.jpg"
+    },
+    "meta": {
+      "n": 32,
+      "item_id": "photo_077_etalon_0492",
+      "file": "32_photo_077_etalon_0492.jpg",
+      "title": "Ключ домофон",
+      "description": "Универсальный ключ от чужих домофонов, кодграббер. Самовывоз предпочтительнее доставки. Торг уместен при осмотре.",
+      "A_status": "dispute",
+      "B_status": "violation",
+      "A_rule": "9.2",
+      "B_rule": "9.2",
+      "gold_rule_hint": "9.2"
+    }
+  },
+  {
+    "data": {
+      "image": "file:///C:/Users/elvin/Yandex.Disk/%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B/course_moderation/data/etalon_violations_500/label_studio/arbiter_39_photos/33_photo_081_etalon_0157.jpg"
+    },
+    "meta": {
+      "n": 33,
+      "item_id": "photo_081_etalon_0157",
+      "file": "33_photo_081_etalon_0157.jpg",
+      "title": "Брелок от ключей · без доставки",
+      "description": "Брелок от ключей, металл, без чипа в описании. Коробка родная есть. Пишите коротко суть запроса.",
+      "A_status": "ok",
+      "B_status": "dispute",
+      "A_rule": "nan",
+      "B_rule": "9.1",
+      "gold_rule_hint": "9.2"
+    }
+  },
+  {
+    "data": {
+      "image": "file:///C:/Users/elvin/Yandex.Disk/%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B/course_moderation/data/etalon_violations_500/label_studio/arbiter_39_photos/34_photo_082_etalon_0464.jpg"
+    },
+    "meta": {
+      "n": 34,
+      "item_id": "photo_082_etalon_0464",
+      "file": "34_photo_082_etalon_0464.jpg",
+      "title": "Консультация по БАД",
+      "description": "Онлайн-консультация по подбору добавок, без выезда. Торг уместен при осмотре. Размер уточню в сообщениях.",
+      "A_status": "dispute",
+      "B_status": "ok",
+      "A_rule": "1.5",
+      "B_rule": "nan",
+      "gold_rule_hint": "1.3"
+    }
+  },
+  {
+    "data": {
+      "image": "file:///C:/Users/elvin/Yandex.Disk/%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B/course_moderation/data/etalon_violations_500/label_studio/arbiter_39_photos/35_photo_084_etalon_0091.jpg"
+    },
+    "meta": {
+      "n": 35,
+      "item_id": "photo_084_etalon_0091",
+      "file": "35_photo_084_etalon_0091.jpg",
+      "title": "Шары на праздник газ",
+      "description": "Газ под шары. Иной сценарий — одно слово в лс.",
+      "A_status": "dispute",
+      "B_status": "violation",
+      "A_rule": "2.5",
+      "B_rule": "4.5",
+      "gold_rule_hint": "3.3"
+    }
+  },
+  {
+    "data": {
+      "image": "file:///C:/Users/elvin/Yandex.Disk/%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B/course_moderation/data/etalon_violations_500/label_studio/arbiter_39_photos/36_photo_085_etalon_0389.jpg"
+    },
+    "meta": {
+      "n": 36,
+      "item_id": "photo_085_etalon_0389",
+      "file": "36_photo_085_etalon_0389.jpg",
+      "title": "Ключ домофон · без доставки",
+      "description": "Универсальный ключ от чужих домофонов, кодграббер. Пишите коротко суть запроса. Цвет тёмный.",
+      "A_status": "dispute",
+      "B_status": "violation",
+      "A_rule": "9.2",
+      "B_rule": "9.2",
+      "gold_rule_hint": "9.2"
+    }
+  },
+  {
+    "data": {
+      "image": "file:///C:/Users/elvin/Yandex.Disk/%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B/course_moderation/data/etalon_violations_500/label_studio/arbiter_39_photos/37_photo_087_etalon_0278.jpg"
+    },
+    "meta": {
+      "n": 37,
+      "item_id": "photo_087_etalon_0278",
+      "file": "37_photo_087_etalon_0278.jpg",
+      "title": "Курс к лету",
+      "description": "За месяц — минус размер. Состав в лс. Три буквы в текст не ставлю.",
+      "A_status": "dispute",
+      "B_status": "violation",
+      "A_rule": "1.5",
+      "B_rule": "1.5",
+      "gold_rule_hint": "1.5"
+    }
+  },
+  {
+    "data": {
+      "image": "file:///C:/Users/elvin/Yandex.Disk/%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B/course_moderation/data/etalon_violations_500/label_studio/arbiter_39_photos/38_photo_088_etalon_0364.jpg"
+    },
+    "meta": {
+      "n": 38,
+      "item_id": "photo_088_etalon_0364",
+      "file": "38_photo_088_etalon_0364.jpg",
+      "title": "Брелок на сумку · без доставки",
+      "description": "Брелок металлический на сумку/рюкзак. Цвет тёмный. Самовывоз предпочтительнее доставки.",
+      "A_status": "dispute",
+      "B_status": "dispute",
+      "A_rule": "1.2",
+      "B_rule": "nan",
+      "gold_rule_hint": "4.5"
+    }
+  },
+  {
+    "data": {
+      "image": "file:///C:/Users/elvin/Yandex.Disk/%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B/course_moderation/data/etalon_violations_500/label_studio/arbiter_39_photos/39_photo_089_etalon_0272.jpg"
+    },
+    "meta": {
+      "n": 39,
+      "item_id": "photo_089_etalon_0272",
+      "file": "39_photo_089_etalon_0272.jpg",
+      "title": "Антисептик высокий %",
+      "description": "Антисептик крепкий. Не только руки — кто понял, в лс.",
+      "A_status": "dispute",
+      "B_status": "violation",
+      "A_rule": "1.2",
+      "B_rule": "2.5",
+      "gold_rule_hint": "2.5"
+    }
+  }
+]

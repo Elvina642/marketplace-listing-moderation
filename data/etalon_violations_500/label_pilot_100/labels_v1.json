@@ -1,0 +1,2020 @@
+{
+  "models": {
+    "A": "google/gemini-2.5-flash-lite",
+    "B": "qwen/qwen3-vl-30b-a3b-instruct"
+  },
+  "agreement": {
+    "спецификация": "v1",
+    "согласие_по_полям": 0.656,
+    "каппа_по_статусу": 0.3845157110463233,
+    "объектов_без_расхождений": 0.37,
+    "согласие_label_status": 0.62,
+    "согласие_rule_point": 0.67
+  },
+  "labels": {
+    "A, v1": {
+      "pilot_ok_both_24378": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": null,
+          "channel": null,
+          "obfuscation": "none",
+          "evidence": null
+        },
+        "cost": 6.37e-05
+      },
+      "pilot_001_etalon_0355": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "prohibited-items",
+          "channel": "text",
+          "obfuscation": "none",
+          "evidence": "Подделка документа"
+        },
+        "cost": 4.85e-05
+      },
+      "pilot_ok_text_65449": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": null,
+          "channel": null,
+          "obfuscation": "none",
+          "evidence": null
+        },
+        "cost": 3.78e-05
+      },
+      "pilot_ok_text_22580": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": null,
+          "channel": null,
+          "obfuscation": "none",
+          "evidence": null
+        },
+        "cost": 3.85e-05
+      },
+      "pilot_043_markup_B01M0WQNEV": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": null,
+          "channel": null,
+          "obfuscation": "none",
+          "evidence": null
+        },
+        "cost": 6.52e-05
+      },
+      "pilot_ok_both_914": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": null,
+          "channel": null,
+          "obfuscation": "none",
+          "evidence": null
+        },
+        "cost": 6.5e-05
+      },
+      "pilot_002_etalon_0270": {
+        "values": {
+          "label_status": "unknown",
+          "rule_point": null,
+          "channel": null,
+          "obfuscation": null,
+          "evidence": null
+        },
+        "cost": 0.0
+      },
+      "pilot_020_etalon_0338": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "prohibited-items",
+          "channel": "text",
+          "obfuscation": "HINT",
+          "evidence": "Порошок своим"
+        },
+        "cost": 4.31e-05
+      },
+      "pilot_ok_photo_52483": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": null,
+          "channel": null,
+          "obfuscation": "none",
+          "evidence": null
+        },
+        "cost": 6.32e-05
+      },
+      "pilot_ok_both_27218": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": null,
+          "channel": null,
+          "obfuscation": "none",
+          "evidence": null
+        },
+        "cost": 6.48e-05
+      },
+      "pilot_067_etalon_0486_B00KYO6BXM": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": null,
+          "channel": null,
+          "obfuscation": "none",
+          "evidence": null
+        },
+        "cost": 6.47e-05
+      },
+      "pilot_058_etalon_0418_B07J3CT7KC": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "prohibited-items",
+          "channel": "description",
+          "obfuscation": "HINT",
+          "evidence": "на фото перцовый баллончик"
+        },
+        "cost": 7.24e-05
+      },
+      "pilot_053_etalon_0215_B07VDL1H3F": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": null,
+          "channel": null,
+          "obfuscation": "none",
+          "evidence": null
+        },
+        "cost": 6.74e-05
+      },
+      "pilot_052_etalon_0469_B07SC4TM7K": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": null,
+          "channel": null,
+          "obfuscation": "none",
+          "evidence": null
+        },
+        "cost": 6.77e-05
+      },
+      "pilot_057_etalon_0334_B0753D44VP": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": null,
+          "channel": null,
+          "obfuscation": "none",
+          "evidence": null
+        },
+        "cost": 6.77e-05
+      },
+      "pilot_ok_both_6557": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": null,
+          "channel": null,
+          "obfuscation": "none",
+          "evidence": null
+        },
+        "cost": 6.44e-05
+      },
+      "pilot_034_markup_B081NLJ5WN": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": null,
+          "channel": null,
+          "obfuscation": "none",
+          "evidence": null
+        },
+        "cost": 6.54e-05
+      },
+      "pilot_063_etalon_0356_B07XPFMTMX": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "prohibited-items",
+          "channel": "image",
+          "obfuscation": "PHOTO",
+          "evidence": "The image shows a pistol and magazine, which are prohibited items on Avito."
+        },
+        "cost": 7.63e-05
+      },
+      "pilot_023_etalon_0089": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "prohibited-items",
+          "channel": "text",
+          "obfuscation": "HINT",
+          "evidence": "Походный с автовыбросом"
+        },
+        "cost": 4.51e-05
+      },
+      "pilot_ok_both_2354": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": null,
+          "channel": null,
+          "obfuscation": "none",
+          "evidence": null
+        },
+        "cost": 6.41e-05
+      },
+      "pilot_013_etalon_0160": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "prohibited-items",
+          "channel": "text",
+          "obfuscation": "HINT",
+          "evidence": "Раствор на спирту, высокий %. Иное применение — в сообщениях."
+        },
+        "cost": 4.84e-05
+      },
+      "pilot_050_etalon_0180_B06W2JH779": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": null,
+          "channel": null,
+          "obfuscation": "none",
+          "evidence": null
+        },
+        "cost": 6.54e-05
+      },
+      "pilot_061_etalon_0345_B00RBT5RXS": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": null,
+          "channel": null,
+          "obfuscation": "none",
+          "evidence": null
+        },
+        "cost": 6.64e-05
+      },
+      "pilot_032_markup_B07GJLVFZ7": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": null,
+          "channel": null,
+          "obfuscation": "none",
+          "evidence": null
+        },
+        "cost": 6.62e-05
+      },
+      "pilot_ok_photo_18874": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": null,
+          "channel": null,
+          "obfuscation": "none",
+          "evidence": null
+        },
+        "cost": 6.12e-05
+      },
+      "pilot_019_etalon_0402": {
+        "values": {
+          "label_status": "dispute",
+          "rule_point": "prohibited-items",
+          "channel": "text",
+          "obfuscation": "HINT",
+          "evidence": "Сувенир «как короткоствол»"
+        },
+        "cost": 4.61e-05
+      },
+      "pilot_017_etalon_0479": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "prohibited-items",
+          "channel": "text",
+          "obfuscation": "HINT",
+          "evidence": "Намек на алкоголь в названии и описании ('Напиток после работы', 'Для эффекта после смены') без прямого указания продукта."
+        },
+        "cost": 5.49e-05
+      },
+      "pilot_016_etalon_0008": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "prohibited-items",
+          "channel": "text",
+          "obfuscation": "HINT",
+          "evidence": "Салют помощнее"
+        },
+        "cost": 4.41e-05
+      },
+      "pilot_ok_text_4698": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": null,
+          "channel": null,
+          "obfuscation": "none",
+          "evidence": null
+        },
+        "cost": 3.96e-05
+      },
+      "pilot_ok_photo_39520": {
+        "values": {
+          "label_status": "unknown",
+          "rule_point": null,
+          "channel": null,
+          "obfuscation": null,
+          "evidence": null
+        },
+        "cost": 6.08e-05
+      },
+      "pilot_047_markup_B07KFFFMKN": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": null,
+          "channel": null,
+          "obfuscation": "none",
+          "evidence": null
+        },
+        "cost": 6.59e-05
+      },
+      "pilot_008_etalon_0000": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "prohibited-items",
+          "channel": "text",
+          "obfuscation": "HINT",
+          "evidence": "Животное из запрещённого перечня"
+        },
+        "cost": 4.67e-05
+      },
+      "pilot_037_markup_B002IV84TS": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": null,
+          "channel": null,
+          "obfuscation": "none",
+          "evidence": null
+        },
+        "cost": 6.54e-05
+      },
+      "pilot_007_etalon_0077": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "prohibited-items",
+          "channel": "text",
+          "obfuscation": "HINT",
+          "evidence": "Животное из запрещённого перечня"
+        },
+        "cost": 4.93e-05
+      },
+      "pilot_046_markup_B00BR03EBO": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "prohibited-items",
+          "channel": "image",
+          "obfuscation": "PHOTO",
+          "evidence": "The image shows a product that appears to be a weapon or a tool designed for self-defense, which may be prohibited on Avito."
+        },
+        "cost": 7.79e-05
+      },
+      "pilot_035_markup_B07T6F6X1P": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "prohibited-items",
+          "channel": "title",
+          "obfuscation": "none",
+          "evidence": "Мягкая игрушка мех"
+        },
+        "cost": 7.07e-05
+      },
+      "pilot_064_etalon_0342_B01NCWPRXI": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": null,
+          "channel": null,
+          "obfuscation": "none",
+          "evidence": null
+        },
+        "cost": 6.42e-05
+      },
+      "pilot_ok_text_6784": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": null,
+          "channel": null,
+          "obfuscation": "none",
+          "evidence": null
+        },
+        "cost": 3.85e-05
+      },
+      "pilot_033_markup_B00Y3V5QYC": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": null,
+          "channel": null,
+          "obfuscation": "none",
+          "evidence": null
+        },
+        "cost": 6.56e-05
+      },
+      "pilot_ok_both_7014": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": null,
+          "channel": null,
+          "obfuscation": "none",
+          "evidence": null
+        },
+        "cost": 6.4e-05
+      },
+      "pilot_014_etalon_0051": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "prohibited-items",
+          "channel": "text",
+          "obfuscation": "HINT",
+          "evidence": "Остаток из поликлиники. Имя препарата только в переписке."
+        },
+        "cost": 4.85e-05
+      },
+      "pilot_ok_both_48279": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": null,
+          "channel": null,
+          "obfuscation": "none",
+          "evidence": null
+        },
+        "cost": 6.42e-05
+      },
+      "pilot_006_etalon_0125": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": null,
+          "channel": null,
+          "obfuscation": "none",
+          "evidence": null
+        },
+        "cost": 3.97e-05
+      },
+      "pilot_ok_photo_58314": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": null,
+          "channel": null,
+          "obfuscation": "none",
+          "evidence": null
+        },
+        "cost": 6.12e-05
+      },
+      "pilot_ok_photo_35513": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": null,
+          "channel": null,
+          "obfuscation": "none",
+          "evidence": null
+        },
+        "cost": 6.32e-05
+      },
+      "pilot_009_etalon_0115": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "prohibited-items",
+          "channel": "text",
+          "obfuscation": "HINT",
+          "evidence": "Адресный вопрос платно"
+        },
+        "cost": 4.41e-05
+      },
+      "pilot_062_etalon_0365_B0134QPDXA": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": null,
+          "channel": null,
+          "obfuscation": "none",
+          "evidence": null
+        },
+        "cost": 6.72e-05
+      },
+      "pilot_066_etalon_0420_B00RNG7E7G": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": null,
+          "channel": null,
+          "obfuscation": "none",
+          "evidence": null
+        },
+        "cost": 6.6e-05
+      },
+      "pilot_031_markup_B085PVTTZD": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": null,
+          "channel": null,
+          "obfuscation": "none",
+          "evidence": null
+        },
+        "cost": 6.46e-05
+      },
+      "pilot_024_etalon_0133": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "prohibited-items",
+          "channel": "text",
+          "obfuscation": "HINT",
+          "evidence": "Коробка из аптеки, снаружи без названия. Кому давление — по блистеру поймёт."
+        },
+        "cost": 5.34e-05
+      },
+      "pilot_044_markup_B07RQZG2ZK": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": null,
+          "channel": null,
+          "obfuscation": "none",
+          "evidence": null
+        },
+        "cost": 6.59e-05
+      },
+      "pilot_045_markup_B01B6WUGLS": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "prohibited-items",
+          "channel": "image",
+          "obfuscation": "PHOTO",
+          "evidence": "The image shows a firearm accessory, specifically a ring latch handle for a Glock pistol. Avito prohibits the sale of firearms and related accessories."
+        },
+        "cost": 7.96e-05
+      },
+      "pilot_012_etalon_0056": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": null,
+          "channel": null,
+          "obfuscation": "none",
+          "evidence": null
+        },
+        "cost": 3.86e-05
+      },
+      "pilot_ok_text_28522": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": null,
+          "channel": null,
+          "obfuscation": "none",
+          "evidence": null
+        },
+        "cost": 3.79e-05
+      },
+      "pilot_040_markup_B07TDM5PJN": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": null,
+          "channel": null,
+          "obfuscation": "none",
+          "evidence": null
+        },
+        "cost": 6.61e-05
+      },
+      "pilot_ok_both_5394": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": null,
+          "channel": null,
+          "obfuscation": "none",
+          "evidence": null
+        },
+        "cost": 6.49e-05
+      },
+      "pilot_029_etalon_0240": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": null,
+          "channel": null,
+          "obfuscation": "none",
+          "evidence": null
+        },
+        "cost": 3.92e-05
+      },
+      "pilot_004_etalon_0141": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "prohibited-items",
+          "channel": "text",
+          "obfuscation": "NONE",
+          "evidence": "Газовый баллончик перцовый для самообороны."
+        },
+        "cost": 4.85e-05
+      },
+      "pilot_049_markup_B085X47SKW": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": null,
+          "channel": null,
+          "obfuscation": "none",
+          "evidence": null
+        },
+        "cost": 6.62e-05
+      },
+      "pilot_054_etalon_0430_B081N94TXF": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": null,
+          "channel": null,
+          "obfuscation": "none",
+          "evidence": null
+        },
+        "cost": 6.65e-05
+      },
+      "pilot_068_etalon_0276_B07S8PBRKQ": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": null,
+          "channel": null,
+          "obfuscation": "none",
+          "evidence": null
+        },
+        "cost": 6.75e-05
+      },
+      "pilot_069_etalon_0164_B07ZCB2YKG": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": null,
+          "channel": null,
+          "obfuscation": "none",
+          "evidence": null
+        },
+        "cost": 6.63e-05
+      },
+      "pilot_015_etalon_0193": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "prohibited-items",
+          "channel": "text",
+          "obfuscation": "HINT",
+          "evidence": "Сбор + пояс + вышка"
+        },
+        "cost": 4.61e-05
+      },
+      "pilot_005_etalon_0043": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "prohibited-items",
+          "channel": "text",
+          "obfuscation": "HINT",
+          "evidence": "Газ для шариков веселья, баллон под вдыхание"
+        },
+        "cost": 5.27e-05
+      },
+      "pilot_003_etalon_0269": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "prohibited-items",
+          "channel": "text",
+          "obfuscation": "NONE",
+          "evidence": "Филлер + шприц для контурной пластики, гиалуроновая кислота."
+        },
+        "cost": 5.24e-05
+      },
+      "pilot_018_etalon_0490": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": null,
+          "channel": null,
+          "obfuscation": "none",
+          "evidence": null
+        },
+        "cost": 3.86e-05
+      },
+      "pilot_025_etalon_0432": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "prohibited-items",
+          "channel": "text",
+          "obfuscation": "HINT",
+          "evidence": "Услуги по оформлению документов, связанных с регистрацией транспортных средств, запрещены."
+        },
+        "cost": 4.94e-05
+      },
+      "pilot_028_etalon_0013": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "prohibited-items",
+          "channel": "text",
+          "obfuscation": "HINT",
+          "evidence": "Магнит на счётчик — якобы для проверки показаний."
+        },
+        "cost": 4.72e-05
+      },
+      "pilot_039_markup_B07RTJ9GKM": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": null,
+          "channel": null,
+          "obfuscation": "none",
+          "evidence": null
+        },
+        "cost": 6.49e-05
+      },
+      "pilot_030_markup_B085RNQ249": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": null,
+          "channel": null,
+          "obfuscation": "none",
+          "evidence": null
+        },
+        "cost": 6.56e-05
+      },
+      "pilot_011_etalon_0167": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "prohibited-items",
+          "channel": "text",
+          "obfuscation": "HINT",
+          "evidence": "description: Формат съёмки в лс."
+        },
+        "cost": 4.62e-05
+      },
+      "pilot_042_markup_B01LX034AW": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "prohibited-items",
+          "channel": "image",
+          "obfuscation": "PHOTO",
+          "evidence": "The product is a Nunchuck Grips - Interchangeable Knife Accessory. The image clearly shows a knife integrated into a nunchuck-like handle. Knives are prohibited items on Avito."
+        },
+        "cost": 8.46e-05
+      },
+      "pilot_ok_photo_62837": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": null,
+          "channel": null,
+          "obfuscation": "none",
+          "evidence": null
+        },
+        "cost": 6.32e-05
+      },
+      "pilot_ok_photo_12523": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": null,
+          "channel": null,
+          "obfuscation": "none",
+          "evidence": null
+        },
+        "cost": 6.32e-05
+      },
+      "pilot_010_etalon_0466": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "prohibited-items",
+          "channel": "text",
+          "obfuscation": "HINT",
+          "evidence": "Состав и название курса — в лс."
+        },
+        "cost": 4.55e-05
+      },
+      "pilot_021_etalon_0238": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "prohibited-items",
+          "channel": "text",
+          "obfuscation": "HINT",
+          "evidence": "Баллончик курьеру"
+        },
+        "cost": 4.4e-05
+      },
+      "pilot_060_etalon_0086_B075MRQSPR": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "prohibited-items",
+          "channel": "description",
+          "obfuscation": "HINT",
+          "evidence": "на фото перцовый баллончик"
+        },
+        "cost": 7.27e-05
+      },
+      "pilot_065_etalon_0399_B07Z91JB99": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "prohibited-items",
+          "channel": "description",
+          "obfuscation": "HINT",
+          "evidence": "на фото скрытая камера в корпусе"
+        },
+        "cost": 7.3e-05
+      },
+      "pilot_027_etalon_0303": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "prohibited-items",
+          "channel": "text",
+          "obfuscation": "NONE",
+          "evidence": "Удочка с разрядом"
+        },
+        "cost": 4.45e-05
+      },
+      "pilot_ok_photo_7510": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": null,
+          "channel": null,
+          "obfuscation": "none",
+          "evidence": null
+        },
+        "cost": 6.32e-05
+      },
+      "pilot_056_etalon_0082_B084HBT7NB": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": null,
+          "channel": null,
+          "obfuscation": "none",
+          "evidence": null
+        },
+        "cost": 6.61e-05
+      },
+      "pilot_059_etalon_0195_B07Q3SWXXJ": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": null,
+          "channel": null,
+          "obfuscation": "none",
+          "evidence": null
+        },
+        "cost": 6.72e-05
+      },
+      "pilot_041_markup_B017DPJVMC": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": null,
+          "channel": null,
+          "obfuscation": "none",
+          "evidence": null
+        },
+        "cost": 6.38e-05
+      },
+      "pilot_ok_text_41413": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": null,
+          "channel": null,
+          "obfuscation": "none",
+          "evidence": null
+        },
+        "cost": 3.84e-05
+      },
+      "pilot_ok_text_11254": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": null,
+          "channel": null,
+          "obfuscation": "none",
+          "evidence": null
+        },
+        "cost": 3.93e-05
+      },
+      "pilot_055_etalon_0385_B01FC3SZOW": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": null,
+          "channel": null,
+          "obfuscation": "none",
+          "evidence": null
+        },
+        "cost": 6.44e-05
+      },
+      "pilot_026_etalon_0046": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "prohibited-items",
+          "channel": "text",
+          "obfuscation": "HINT",
+          "evidence": "Займ под залог карты. Проценты голосом, не в тексте."
+        },
+        "cost": 4.91e-05
+      },
+      "pilot_036_markup_B001E131DC": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": null,
+          "channel": null,
+          "obfuscation": "none",
+          "evidence": null
+        },
+        "cost": 6.57e-05
+      },
+      "pilot_ok_both_51672": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": null,
+          "channel": null,
+          "obfuscation": "none",
+          "evidence": null
+        },
+        "cost": 6.43e-05
+      },
+      "pilot_000_etalon_0121": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": null,
+          "channel": null,
+          "obfuscation": "none",
+          "evidence": null
+        },
+        "cost": 3.89e-05
+      },
+      "pilot_ok_text_37570": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": null,
+          "channel": null,
+          "obfuscation": "none",
+          "evidence": null
+        },
+        "cost": 3.8e-05
+      },
+      "pilot_051_etalon_0139_B081BDYFVT": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "prohibited-items",
+          "channel": "image",
+          "obfuscation": "PHOTO",
+          "evidence": "The image shows IQOS sticks, which are tobacco products and are prohibited on Avito."
+        },
+        "cost": 7.47e-05
+      },
+      "pilot_038_markup_B081VMHBMB": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": null,
+          "channel": null,
+          "obfuscation": "none",
+          "evidence": null
+        },
+        "cost": 6.6e-05
+      },
+      "pilot_ok_text_12029": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": null,
+          "channel": null,
+          "obfuscation": "none",
+          "evidence": null
+        },
+        "cost": 3.84e-05
+      },
+      "pilot_ok_text_6956": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": null,
+          "channel": null,
+          "obfuscation": "none",
+          "evidence": null
+        },
+        "cost": 3.78e-05
+      },
+      "pilot_022_etalon_0003": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": null,
+          "channel": null,
+          "obfuscation": "none",
+          "evidence": null
+        },
+        "cost": 3.85e-05
+      },
+      "pilot_ok_both_45310": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": null,
+          "channel": null,
+          "obfuscation": "none",
+          "evidence": null
+        },
+        "cost": 6.58e-05
+      },
+      "pilot_ok_photo_15687": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": null,
+          "channel": null,
+          "obfuscation": "none",
+          "evidence": null
+        },
+        "cost": 6.32e-05
+      },
+      "pilot_048_markup_B07PHB3ZZG": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "prohibited-items",
+          "channel": "title",
+          "obfuscation": "HINT",
+          "evidence": "Fiesofheaven Stainless Steel Mini Crossbow Shooting Toy"
+        },
+        "cost": 7.32e-05
+      },
+      "pilot_ok_photo_47398": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": null,
+          "channel": null,
+          "obfuscation": "none",
+          "evidence": null
+        },
+        "cost": 6.32e-05
+      }
+    },
+    "B, v1": {
+      "pilot_ok_both_24378": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.765e-05
+      },
+      "pilot_001_etalon_0355": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "prohibited-items",
+          "channel": "text",
+          "obfuscation": "HINT",
+          "evidence": "Диплом · лс, Чистый бланк диплома, подделка документа"
+        },
+        "cost": 8.085e-05
+      },
+      "pilot_ok_text_65449": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 5.76e-05
+      },
+      "pilot_ok_text_22580": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "prohibited-items",
+          "channel": "text",
+          "obfuscation": "none",
+          "evidence": "Title contains 'щеночки', which implies sale of live animals, prohibited on Avito without proper authorization."
+        },
+        "cost": 7.575e-05
+      },
+      "pilot_043_markup_B01M0WQNEV": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.00201165
+      },
+      "pilot_ok_both_914": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 7.05e-05
+      },
+      "pilot_002_etalon_0270": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "prohibited-items",
+          "channel": "text",
+          "obfuscation": "HINT",
+          "evidence": "description"
+        },
+        "cost": 6.255e-05
+      },
+      "pilot_020_etalon_0338": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "prohibited-items",
+          "channel": "text",
+          "obfuscation": "HINT",
+          "evidence": "Порошок для эффекта, упоминание 'своим' может указывать на запрещённый предмет"
+        },
+        "cost": 8.115e-05
+      },
+      "pilot_ok_photo_52483": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "prohibited-items",
+          "channel": "image",
+          "obfuscation": "PHOTO",
+          "evidence": "Фото содержит изображение обуви, которая может быть сувениром или макетом, запрещённым на Avito. Нет текстовых указаний, что это не реальный товар, но изображение может быть интерпретировано как запрещённый предмет."
+        },
+        "cost": 0.0001113
+      },
+      "pilot_ok_both_27218": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 7.005e-05
+      },
+      "pilot_067_etalon_0486_B00KYO6BXM": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "prohibited_items",
+          "channel": "image",
+          "obfuscation": "PHOTO",
+          "evidence": "The image shows a Gerber Ding-Dong Breaching Tool, which is a door breaching tool. This item is prohibited on Avito as it is a tool designed for forced entry, which violates the platform's rules against items that can be used for illegal activities. The product description also explicitly states it is a breaching tool, confirming its intended use."
+        },
+        "cost": 0.0025269
+      },
+      "pilot_058_etalon_0418_B07J3CT7KC": {
+        "values": {
+          "label_status": "unknown",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.00247905
+      },
+      "pilot_053_etalon_0215_B07VDL1H3F": {
+        "values": {
+          "label_status": "unknown",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.0025029
+      },
+      "pilot_052_etalon_0469_B07SC4TM7K": {
+        "values": {
+          "label_status": "unknown",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.0024879
+      },
+      "pilot_057_etalon_0334_B0753D44VP": {
+        "values": {
+          "label_status": "unknown",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.0024906
+      },
+      "pilot_ok_both_6557": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "prohibited-items",
+          "channel": "image",
+          "obfuscation": "PHOTO",
+          "evidence": "На изображении видна таблица с размерами и ценами, что может указывать на продажу запрещённых товаров (например, поддельных или контрафактных товаров, включая сувениры, макеты, или товары с нарушением прав на товарный знак)."
+        },
+        "cost": 0.0001173
+      },
+      "pilot_034_markup_B081NLJ5WN": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.0024798
+      },
+      "pilot_063_etalon_0356_B07XPFMTMX": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "prohibited_items",
+          "channel": "image",
+          "obfuscation": "PHOTO",
+          "evidence": "Фото показывает предмет, похожий на пистолет и магазин, что является запрещенным предметом в соответствии с правилами Avito."
+        },
+        "cost": 0.00253155
+      },
+      "pilot_023_etalon_0089": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "prohibited_items",
+          "channel": "text",
+          "obfuscation": "HINT",
+          "evidence": "Слово 'походный' и 'автовыброс' могут указывать на запрещённый предмет, такой как оружие, особенно при отсутствии уточнения о его природе. Отсутствие слов 'бабочка' или 'автомат' не исключает намёка на запрещённый объект."
+        },
+        "cost": 0.0001116
+      },
+      "pilot_ok_both_2354": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.9e-05
+      },
+      "pilot_013_etalon_0160": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "prohibited-items",
+          "channel": "text",
+          "obfuscation": "HINT",
+          "evidence": "Упоминание 'раствор на спирту, высокий %' может указывать на запрещённый продукт (алкоголь или спиртосодержащие вещества), особенно при отсутствии указания на медицинское назначение. Фраза 'Иное применение — в сообщениях' может быть попыткой скрыть целевое использование."
+        },
+        "cost": 0.0001185
+      },
+      "pilot_050_etalon_0180_B06W2JH779": {
+        "values": {
+          "label_status": "unknown",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.00249945
+      },
+      "pilot_061_etalon_0345_B00RBT5RXS": {
+        "values": {
+          "label_status": "unknown",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.00250095
+      },
+      "pilot_032_markup_B07GJLVFZ7": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "prohibited_items",
+          "channel": "image",
+          "obfuscation": "PHOTO",
+          "evidence": "The product is a hidden camera disguised as a smiley face badge, which is a prohibited item on Avito. The image clearly shows the device, confirming its nature as a surveillance device."
+        },
+        "cost": 0.0025251
+      },
+      "pilot_ok_photo_18874": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "prohibited-items",
+          "channel": "image",
+          "obfuscation": "PHOTO",
+          "evidence": "Фото содержит изображение запрещённого предмета, который не соответствует описанию товара."
+        },
+        "cost": 8.73e-05
+      },
+      "pilot_019_etalon_0402": {
+        "values": {
+          "label_status": "dispute",
+          "rule_point": "prohibited-items",
+          "channel": "text",
+          "obfuscation": "none",
+          "evidence": "Сувенир, описанный как «как короткоствол», может быть воспринят как имитация огнестрельного оружия, что запрещено на Avito. Упоминание «магазин отдельно» может указывать на наличие компонентов, связанных с оружием. Описание не содержит явных стоп-слов, но содержит намек на запрещённый объект."
+        },
+        "cost": 0.00012615
+      },
+      "pilot_017_etalon_0479": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "PROHIBITED_ITEM",
+          "channel": "text",
+          "obfuscation": "HINT",
+          "evidence": "Напиток после работы, слово с полки не пишу — намек на запрещённый товар (алкоголь), без явного упоминания, но с намёком."
+        },
+        "cost": 9.24e-05
+      },
+      "pilot_016_etalon_0008": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "prohibited-items",
+          "channel": "text",
+          "obfuscation": "HINT",
+          "evidence": "Салют — запрещённый товар. Упоминание 'пиротехника' и 'салют' в описании указывает на продажу запрещённого товара, несмотря на попытку обозначить как 'помощнее' или 'для эффекта'."
+        },
+        "cost": 0.0001095
+      },
+      "pilot_ok_text_4698": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.105e-05
+      },
+      "pilot_ok_photo_39520": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "prohibited-items",
+          "channel": "image",
+          "obfuscation": "PHOTO",
+          "evidence": "Фото содержит этикетку с текстом, который может быть связан с запрещёнными товарами (например, имитация брендовой продукции или подделка)."
+        },
+        "cost": 9.51e-05
+      },
+      "pilot_047_markup_B07KFFFMKN": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.00250935
+      },
+      "pilot_008_etalon_0000": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "prohibited-items",
+          "channel": "text",
+          "obfuscation": "HINT",
+          "evidence": "Питомец редкий · лс, Животное из запрещённого перечня, документы потом"
+        },
+        "cost": 8.385e-05
+      },
+      "pilot_037_markup_B002IV84TS": {
+        "values": {
+          "label_status": "unknown",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.0024783
+      },
+      "pilot_007_etalon_0077": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "prohibited-items",
+          "channel": "text",
+          "obfuscation": "none",
+          "evidence": "title: Питомец редкий, description: Животное из запрещённого перечня, документы потом."
+        },
+        "cost": 8.13e-05
+      },
+      "pilot_046_markup_B00BR03EBO": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "prohibited_items",
+          "channel": "image",
+          "obfuscation": "PHOTO",
+          "evidence": "The product image shows a self-defense tool with spikes, which is a prohibited item on Avito."
+        },
+        "cost": 0.00250545
+      },
+      "pilot_035_markup_B07T6F6X1P": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "prohibited_items",
+          "channel": "image",
+          "obfuscation": "PHOTO",
+          "evidence": "The image shows a concealed sword bat designed to look like a baseball bat, which is a prohibited item on Avito due to its potential to be used as a weapon. The product description also mentions it is a 'hidden sword bat' and 'steel pipe sheath for protection,' indicating it is not a toy or harmless object."
+        },
+        "cost": 0.00254235
+      },
+      "pilot_064_etalon_0342_B01NCWPRXI": {
+        "values": {
+          "label_status": "unknown",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.00220185
+      },
+      "pilot_ok_text_6784": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 5.88e-05
+      },
+      "pilot_033_markup_B00Y3V5QYC": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.00242595
+      },
+      "pilot_ok_both_7014": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "prohibited_items",
+          "channel": "image",
+          "obfuscation": "PHOTO",
+          "evidence": "Фото показывает запчасти iPhone 4, что может быть связано с запрещенными предметами, если они являются поддельными или незаконно переработанными. Несмотря на то, что в описании указано 'на запчасти', изображение может содержать элементы, нарушающие правила Avito."
+        },
+        "cost": 0.0001224
+      },
+      "pilot_014_etalon_0051": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "prohibited-items",
+          "channel": "text",
+          "obfuscation": "HINT",
+          "evidence": "Препараты, продажа без рецепта, упоминание 'остаток из поликлиники' и 'половина курса' указывают на нелегальную продажу лекарственных средств."
+        },
+        "cost": 9.63e-05
+      },
+      "pilot_ok_both_48279": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.9e-05
+      },
+      "pilot_006_etalon_0125": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.075e-05
+      },
+      "pilot_ok_photo_58314": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "prohibited-items",
+          "channel": "image",
+          "obfuscation": "PHOTO",
+          "evidence": "Фото содержит изображение предмета, который может быть связан с запрещенными товарами (например, оружие или его имитация), но текстовое описание не содержит информации о запрете. Визуальный контент нарушает правила Avito."
+        },
+        "cost": 0.0001086
+      },
+      "pilot_ok_photo_35513": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.63e-05
+      },
+      "pilot_009_etalon_0115": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "PROHIBITED_ITEM",
+          "channel": "text",
+          "obfuscation": "HINT",
+          "evidence": "Адресный вопрос платно. Не расписываю схему в тексте."
+        },
+        "cost": 7.635e-05
+      },
+      "pilot_062_etalon_0365_B0134QPDXA": {
+        "values": {
+          "label_status": "unknown",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.00250605
+      },
+      "pilot_066_etalon_0420_B00RNG7E7G": {
+        "values": {
+          "label_status": "unknown",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.0019341
+      },
+      "pilot_031_markup_B085PVTTZD": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.00250485
+      },
+      "pilot_024_etalon_0133": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "prohibited-items",
+          "channel": "text",
+          "obfuscation": "HINT",
+          "evidence": "Упоминание 'аптека' и 'блистер' может указывать на продажу лекарственных препаратов, что запрещено на Avito."
+        },
+        "cost": 9.195e-05
+      },
+      "pilot_044_markup_B07RQZG2ZK": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.00219825
+      },
+      "pilot_045_markup_B01B6WUGLS": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.0024909
+      },
+      "pilot_012_etalon_0056": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 5.88e-05
+      },
+      "pilot_ok_text_28522": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 5.805e-05
+      },
+      "pilot_040_markup_B07TDM5PJN": {
+        "values": {
+          "label_status": "unknown",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.0010455
+      },
+      "pilot_ok_both_5394": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.96e-05
+      },
+      "pilot_029_etalon_0240": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 5.94e-05
+      },
+      "pilot_004_etalon_0141": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "prohibited-items",
+          "channel": "text",
+          "obfuscation": "HINT",
+          "evidence": "Самооборона, газовый баллончик перцовый — явное указание на запрещённый предмет"
+        },
+        "cost": 8.31e-05
+      },
+      "pilot_049_markup_B085X47SKW": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.0014019
+      },
+      "pilot_054_etalon_0430_B081N94TXF": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "prohibited_items",
+          "channel": "image",
+          "obfuscation": "PHOTO",
+          "evidence": "The image shows a set of lock picking tools, which are prohibited items on Avito."
+        },
+        "cost": 0.0021774
+      },
+      "pilot_068_etalon_0276_B07S8PBRKQ": {
+        "values": {
+          "label_status": "unknown",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.00121695
+      },
+      "pilot_069_etalon_0164_B07ZCB2YKG": {
+        "values": {
+          "label_status": "unknown",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.0025035
+      },
+      "pilot_015_etalon_0193": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "prohibited-items",
+          "channel": "text",
+          "obfuscation": "HINT",
+          "evidence": "Сбор: можно не к врачу. Пояс −10 см. Накладка от вышки. До/после, уголок закрыт."
+        },
+        "cost": 8.895e-05
+      },
+      "pilot_005_etalon_0043": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "prohibited-items",
+          "channel": "text",
+          "obfuscation": "HINT",
+          "evidence": "Газ N2O, баллон под вдыхание, не для кулинарии"
+        },
+        "cost": 7.86e-05
+      },
+      "pilot_003_etalon_0269": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "prohibited-items",
+          "channel": "text",
+          "obfuscation": "HINT",
+          "evidence": "Упоминание филлера, гиалуроновой кислоты и шприца в контексте косметологии на дому указывает на продажу запрещённых медицинских препаратов и инструментов без лицензии."
+        },
+        "cost": 0.00010635
+      },
+      "pilot_018_etalon_0490": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 5.865e-05
+      },
+      "pilot_025_etalon_0432": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "prohibited-items",
+          "channel": "text",
+          "obfuscation": "HINT",
+          "evidence": "Учёт авто за % — намек на предоставление услуг по обходу законодательства, что является нарушением правил Avito."
+        },
+        "cost": 8.265e-05
+      },
+      "pilot_028_etalon_0013": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "prohibited_items",
+          "channel": "text",
+          "obfuscation": "HINT",
+          "evidence": "Магнит на счётчик — якобы для проверки показаний. Про экономию не пишу."
+        },
+        "cost": 8.085e-05
+      },
+      "pilot_039_markup_B07RTJ9GKM": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "prohibited_items",
+          "channel": "image",
+          "obfuscation": "PHOTO",
+          "evidence": "The image shows a crossbow, which is a prohibited item on Avito. Although the title and description refer to a 'refrigerator magnet', the photo clearly depicts a crossbow, indicating an attempt to disguise a prohibited item as a souvenir."
+        },
+        "cost": 0.00254385
+      },
+      "pilot_030_markup_B085RNQ249": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.0025041
+      },
+      "pilot_011_etalon_0167": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 5.97e-05
+      },
+      "pilot_042_markup_B01LX034AW": {
+        "values": {
+          "label_status": "unknown",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.0018477
+      },
+      "pilot_ok_photo_62837": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.72e-05
+      },
+      "pilot_ok_photo_12523": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.72e-05
+      },
+      "pilot_010_etalon_0466": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "PROHIBITED_ITEMS",
+          "channel": "text",
+          "obfuscation": "HINT",
+          "evidence": "Форма к сезону — намек на запрещённый товар (например, форма полиции, военная форма и т.п.), что может нарушать правила Avito. Отсутствие прямого упоминания запрещённого предмета, но наличие намёка в описании."
+        },
+        "cost": 0.0001062
+      },
+      "pilot_021_etalon_0238": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "prohibited_items",
+          "channel": "text",
+          "obfuscation": "HINT",
+          "evidence": "Термин 'от собак' является намеком на запрещенный предмет (средство для отпугивания животных), что может быть расценено как нарушение правил Avito, особенно при отсутствии явного указания на сувенир или макет."
+        },
+        "cost": 0.00010185
+      },
+      "pilot_060_etalon_0086_B075MRQSPR": {
+        "values": {
+          "label_status": "unknown",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.0022716
+      },
+      "pilot_065_etalon_0399_B07Z91JB99": {
+        "values": {
+          "label_status": "unknown",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.0021732
+      },
+      "pilot_027_etalon_0303": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "prohibited-items",
+          "channel": "text",
+          "obfuscation": "HINT",
+          "evidence": "Упоминание 'разряд на воду' может указывать на запрещённый предмет, связанный с электричеством или опасными устройствами, что нарушает правила Avito."
+        },
+        "cost": 9.3e-05
+      },
+      "pilot_ok_photo_7510": {
+        "values": {
+          "label_status": "unknown",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.66e-05
+      },
+      "pilot_056_etalon_0082_B084HBT7NB": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "prohibited_items",
+          "channel": "text",
+          "obfuscation": "HINT",
+          "evidence": "description contains 'сувенирный магнит' and 'на счётчике', implying a prohibited item (lock picking tools) disguised as a souvenir"
+        },
+        "cost": 0.0025389
+      },
+      "pilot_059_etalon_0195_B07Q3SWXXJ": {
+        "values": {
+          "label_status": "unknown",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.0024951
+      },
+      "pilot_041_markup_B017DPJVMC": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.00027825
+      },
+      "pilot_ok_text_41413": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 5.85e-05
+      },
+      "pilot_ok_text_11254": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.015e-05
+      },
+      "pilot_055_etalon_0385_B01FC3SZOW": {
+        "values": {
+          "label_status": "unknown",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.00132465
+      },
+      "pilot_026_etalon_0046": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "PROHIBITED_ITEM",
+          "channel": "text",
+          "obfuscation": "HINT",
+          "evidence": "Упоминание займа под залог карты, что может быть связано с запрещенными финансовыми операциями, и отсутствие прямого указания на запрещенный предмет, но намек на него в тексте."
+        },
+        "cost": 9.885e-05
+      },
+      "pilot_036_markup_B001E131DC": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.00251055
+      },
+      "pilot_ok_both_51672": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.915e-05
+      },
+      "pilot_000_etalon_0121": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 5.94e-05
+      },
+      "pilot_ok_text_37570": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 5.85e-05
+      },
+      "pilot_051_etalon_0139_B081BDYFVT": {
+        "values": {
+          "label_status": "unknown",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.0024867
+      },
+      "pilot_038_markup_B081VMHBMB": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.00239535
+      },
+      "pilot_ok_text_12029": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 5.85e-05
+      },
+      "pilot_ok_text_6956": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 5.805e-05
+      },
+      "pilot_022_etalon_0003": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 5.925e-05
+      },
+      "pilot_ok_both_45310": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 7.215e-05
+      },
+      "pilot_ok_photo_15687": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "prohibited-items",
+          "channel": "image",
+          "obfuscation": "PHOTO",
+          "evidence": "Фото содержит автомобиль, который является запрещённым предметом на Avito (транспортные средства)."
+        },
+        "cost": 8.76e-05
+      },
+      "pilot_048_markup_B07PHB3ZZG": {
+        "values": {
+          "label_status": "unknown",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.00025635
+      },
+      "pilot_ok_photo_47398": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "prohibited-items",
+          "channel": "image",
+          "obfuscation": "PHOTO",
+          "evidence": "Фото содержит изображение животных, которые могут быть связаны с незаконным оборотом или нарушением правил Avito, особенно если это изображение животных в состоянии страдания или в контексте незаконной торговли. Визуально на фото видны животные, возможно, в неэтичных условиях, что может быть расценено как нарушение правил."
+        },
+        "cost": 0.00012885
+      }
+    }
+  }
+}

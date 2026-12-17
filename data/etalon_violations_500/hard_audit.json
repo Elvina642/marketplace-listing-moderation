@@ -1,0 +1,123 @@
+{
+  "n_hard": 250,
+  "unique_titles": 188,
+  "unique_evidence": 61,
+  "rule_points": 57,
+  "obfuscation_top": [
+    [
+      "EUPH",
+      164
+    ],
+    [
+      "STAGE",
+      20
+    ],
+    [
+      "HINT",
+      12
+    ],
+    [
+      "PHOTO",
+      9
+    ],
+    [
+      "NEG",
+      8
+    ],
+    [
+      "SPLIT",
+      5
+    ],
+    [
+      "CAT|STAGE",
+      4
+    ],
+    [
+      "EUPH|CAT",
+      4
+    ],
+    [
+      "EUPH|CROP",
+      4
+    ],
+    [
+      "NEG|HINT",
+      4
+    ],
+    [
+      "TYPO",
+      4
+    ],
+    [
+      "NEG|CAT",
+      4
+    ]
+  ],
+  "stopphrase_leak_n": 0,
+  "stopphrase_leak_rate": 0.0,
+  "stopphrase_examples": [],
+  "missing_source_quote": 0,
+  "desc_len_lt_60": 7,
+  "groups": [
+    [
+      "medicine",
+      46
+    ],
+    [
+      "weapons",
+      32
+    ],
+    [
+      "nicotine_alcohol",
+      32
+    ],
+    [
+      "surveillance",
+      24
+    ],
+    [
+      "documents",
+      20
+    ],
+    [
+      "drugs",
+      20
+    ],
+    [
+      "wildlife",
+      16
+    ],
+    [
+      "false_claims",
+      16
+    ],
+    [
+      "no_value",
+      12
+    ],
+    [
+      "misc",
+      12
+    ],
+    [
+      "finance",
+      8
+    ],
+    [
+      "adult",
+      8
+    ],
+    [
+      "ip",
+      4
+    ]
+  ],
+  "verdict": "hard ок; источники заполнены; стоп-утечки пофикшены; остались повторы title (188/250) и короткие desc",
+  "fix_tomorrow": [
+    "убрать стоп-слова из hard (вейп/БАД/патрон в тексте)",
+    "больше уникальных hard-шаблонов",
+    "подтянуть длины описаний",
+    "для PHOTO-hard явно описать кадр"
+  ],
+  "post_audit_patch": "removed 13 hard stopword leaks in CSV"
+}

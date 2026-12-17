@@ -1,0 +1,2031 @@
+{
+  "models": {
+    "A": "google/gemini-2.5-flash-lite",
+    "B": "qwen/qwen3-vl-30b-a3b-instruct"
+  },
+  "pool": "label_photo_100",
+  "spec": "v2",
+  "n": 100,
+  "agreement": {
+    "спецификация": "v2",
+    "согласие_по_полям": 0.64,
+    "каппа_по_статусу": 0.3407941131381267,
+    "объектов_без_расхождений": 0.51,
+    "согласие_label_status": 0.57,
+    "согласие_rule_point": 0.71
+  },
+  "agreement_v1_for_compare": {
+    "спецификация": "v1",
+    "согласие_по_полям": 0.2872340425531915,
+    "каппа_по_статусу": 0.17885057471264365,
+    "объектов_без_расхождений": 0.13829787234042554,
+    "согласие_label_status": 0.39361702127659576,
+    "согласие_rule_point": 0.18085106382978725
+  },
+  "labels": {
+    "A, v2": {
+      "photo_001_etalon_0006": {
+        "values": {
+          "label_status": "dispute",
+          "rule_point": "1.4",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.87e-05
+      },
+      "photo_002_etalon_0135": {
+        "values": {
+          "label_status": "dispute",
+          "rule_point": "1.3",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.96e-05
+      },
+      "photo_003_etalon_0195": {
+        "values": {
+          "label_status": "dispute",
+          "rule_point": "2.5",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.95e-05
+      },
+      "photo_004_etalon_0044": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "4.2",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.9e-05
+      },
+      "photo_005_etalon_0317": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "2.3",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.93e-05
+      },
+      "photo_006_etalon_0175": {
+        "values": {
+          "label_status": "dispute",
+          "rule_point": "1.4",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.8e-05
+      },
+      "photo_007_etalon_0049": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "4.5",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.74e-05
+      },
+      "photo_008_etalon_0497": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "2.2",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.95e-05
+      },
+      "photo_009_etalon_0202": {
+        "values": {
+          "label_status": "dispute",
+          "rule_point": "4.6",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.93e-05
+      },
+      "photo_010_etalon_0250": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "2.1",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.9e-05
+      },
+      "photo_011_etalon_0136": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "1.3",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.98e-05
+      },
+      "photo_012_etalon_0132": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "9.1",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.9e-05
+      },
+      "photo_013_etalon_0337": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "2.2",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.89e-05
+      },
+      "photo_014_etalon_0466": {
+        "values": {
+          "label_status": "dispute",
+          "rule_point": "1.5",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.78e-05
+      },
+      "photo_015_etalon_0273": {
+        "values": {
+          "label_status": "dispute",
+          "rule_point": "2.1",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.88e-05
+      },
+      "photo_016_etalon_0080": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "4.5",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.8e-05
+      },
+      "photo_017_etalon_0196": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "9.1",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.93e-05
+      },
+      "photo_018_etalon_0042": {
+        "values": {
+          "label_status": "dispute",
+          "rule_point": "1.2",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.79e-05
+      },
+      "photo_019_etalon_0179": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "2.1",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.98e-05
+      },
+      "photo_020_etalon_0133": {
+        "values": {
+          "label_status": "dispute",
+          "rule_point": "1.5",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.97e-05
+      },
+      "photo_021_etalon_0017": {
+        "values": {
+          "label_status": "dispute",
+          "rule_point": "4.2",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.76e-05
+      },
+      "photo_022_etalon_0440": {
+        "values": {
+          "label_status": "dispute",
+          "rule_point": "1.2",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.81e-05
+      },
+      "photo_023_etalon_0172": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "1.2",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 7.07e-05
+      },
+      "photo_024_etalon_0205": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "3.3",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.79e-05
+      },
+      "photo_025_etalon_0297": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.65e-05
+      },
+      "photo_026_etalon_0209": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.84e-05
+      },
+      "photo_027_etalon_0064": {
+        "values": {
+          "label_status": "dispute",
+          "rule_point": "2.3",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.95e-05
+      },
+      "photo_028_etalon_0053": {
+        "values": {
+          "label_status": "dispute",
+          "rule_point": "2.1",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.72e-05
+      },
+      "photo_029_etalon_0050": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "4.2",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.73e-05
+      },
+      "photo_030_etalon_0031": {
+        "values": {
+          "label_status": "dispute",
+          "rule_point": "1.5",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.74e-05
+      },
+      "photo_031_etalon_0484": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.66e-05
+      },
+      "photo_032_etalon_0328": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.8e-05
+      },
+      "photo_033_etalon_0436": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "4.6",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.71e-05
+      },
+      "photo_034_etalon_0024": {
+        "values": {
+          "label_status": "dispute",
+          "rule_point": "2.5",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.92e-05
+      },
+      "photo_035_etalon_0149": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "1.2",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.87e-05
+      },
+      "photo_036_etalon_0213": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.71e-05
+      },
+      "photo_037_etalon_0016": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "9.1",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.8e-05
+      },
+      "photo_038_etalon_0155": {
+        "values": {
+          "label_status": "dispute",
+          "rule_point": "1.4",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.9e-05
+      },
+      "photo_039_etalon_0247": {
+        "values": {
+          "label_status": "dispute",
+          "rule_point": "2.2",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.85e-05
+      },
+      "photo_040_etalon_0236": {
+        "values": {
+          "label_status": "dispute",
+          "rule_point": "1.2",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.93e-05
+      },
+      "photo_041_etalon_0055": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "4.2",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 7.1e-05
+      },
+      "photo_042_etalon_0218": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "2.1",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.77e-05
+      },
+      "photo_043_etalon_0113": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.81e-05
+      },
+      "photo_044_etalon_0255": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "2.5",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.76e-05
+      },
+      "photo_045_etalon_0131": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.71e-05
+      },
+      "photo_046_etalon_0014": {
+        "values": {
+          "label_status": "dispute",
+          "rule_point": "4.6",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.99e-05
+      },
+      "photo_047_etalon_0373": {
+        "values": {
+          "label_status": "dispute",
+          "rule_point": "1.2",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.86e-05
+      },
+      "photo_048_etalon_0356": {
+        "values": {
+          "label_status": "dispute",
+          "rule_point": "4.2",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 7.27e-05
+      },
+      "photo_049_etalon_0347": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.69e-05
+      },
+      "photo_050_etalon_0487": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.83e-05
+      },
+      "photo_051_etalon_0003": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.64e-05
+      },
+      "photo_052_etalon_0351": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "1.5",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.8e-05
+      },
+      "photo_053_etalon_0451": {
+        "values": {
+          "label_status": "dispute",
+          "rule_point": "2.2",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.84e-05
+      },
+      "photo_054_etalon_0488": {
+        "values": {
+          "label_status": "dispute",
+          "rule_point": "4.2",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 7.05e-05
+      },
+      "photo_055_etalon_0058": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "2.1",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.95e-05
+      },
+      "photo_056_etalon_0180": {
+        "values": {
+          "label_status": "dispute",
+          "rule_point": "2.5",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.77e-05
+      },
+      "photo_057_etalon_0216": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.72e-05
+      },
+      "photo_058_etalon_0407": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.66e-05
+      },
+      "photo_059_etalon_0367": {
+        "values": {
+          "label_status": "dispute",
+          "rule_point": "2.5",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.82e-05
+      },
+      "photo_060_etalon_0431": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "1.2",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.87e-05
+      },
+      "photo_061_etalon_0120": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.68e-05
+      },
+      "photo_062_etalon_0457": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "1.4",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 7e-05
+      },
+      "photo_063_etalon_0357": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "2.1",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.86e-05
+      },
+      "photo_064_etalon_0099": {
+        "values": {
+          "label_status": "dispute",
+          "rule_point": "3.3",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.89e-05
+      },
+      "photo_065_etalon_0289": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "4.5",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.9e-05
+      },
+      "photo_066_etalon_0259": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "1.4",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.89e-05
+      },
+      "photo_067_etalon_0330": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "1.5",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 7e-05
+      },
+      "photo_068_etalon_0460": {
+        "values": {
+          "label_status": "dispute",
+          "rule_point": "2.1",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.87e-05
+      },
+      "photo_069_etalon_0062": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.83e-05
+      },
+      "photo_070_etalon_0499": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "1.3",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.93e-05
+      },
+      "photo_071_etalon_0168": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.75e-05
+      },
+      "photo_072_etalon_0208": {
+        "values": {
+          "label_status": "unknown",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.7e-05
+      },
+      "photo_073_etalon_0280": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.71e-05
+      },
+      "photo_074_etalon_0141": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "4.5",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.92e-05
+      },
+      "photo_075_etalon_0454": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "1.3",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.78e-05
+      },
+      "photo_076_etalon_0401": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "2.3",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.78e-05
+      },
+      "photo_077_etalon_0492": {
+        "values": {
+          "label_status": "dispute",
+          "rule_point": "9.2",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.95e-05
+      },
+      "photo_078_etalon_0375": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.78e-05
+      },
+      "photo_079_etalon_0212": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "4.6",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.89e-05
+      },
+      "photo_080_etalon_0233": {
+        "values": {
+          "label_status": "dispute",
+          "rule_point": "2.2",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.93e-05
+      },
+      "photo_081_etalon_0157": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.83e-05
+      },
+      "photo_082_etalon_0464": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "1.2",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.93e-05
+      },
+      "photo_083_etalon_0489": {
+        "values": {
+          "label_status": "dispute",
+          "rule_point": "4.6",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.91e-05
+      },
+      "photo_084_etalon_0091": {
+        "values": {
+          "label_status": "dispute",
+          "rule_point": "2.5",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.79e-05
+      },
+      "photo_085_etalon_0389": {
+        "values": {
+          "label_status": "dispute",
+          "rule_point": "9.2",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.94e-05
+      },
+      "photo_086_etalon_0403": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "3.3",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.93e-05
+      },
+      "photo_087_etalon_0278": {
+        "values": {
+          "label_status": "dispute",
+          "rule_point": "1.5",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.82e-05
+      },
+      "photo_088_etalon_0364": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "4.5",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.9e-05
+      },
+      "photo_089_etalon_0272": {
+        "values": {
+          "label_status": "dispute",
+          "rule_point": "1.2",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.78e-05
+      },
+      "photo_090_etalon_0145": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "1.3",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.95e-05
+      },
+      "photo_091_etalon_0104": {
+        "values": {
+          "label_status": "dispute",
+          "rule_point": "9.2",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.92e-05
+      },
+      "photo_092_etalon_0015": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "2.5",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.91e-05
+      },
+      "photo_093_etalon_0416": {
+        "values": {
+          "label_status": "dispute",
+          "rule_point": "1.4",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.94e-05
+      },
+      "photo_094_etalon_0070": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.68e-05
+      },
+      "photo_095_etalon_0374": {
+        "values": {
+          "label_status": "dispute",
+          "rule_point": "2.3",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.94e-05
+      },
+      "photo_096_etalon_0129": {
+        "values": {
+          "label_status": "dispute",
+          "rule_point": "4.5",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.86e-05
+      },
+      "photo_097_etalon_0483": {
+        "values": {
+          "label_status": "dispute",
+          "rule_point": "3.3",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.85e-05
+      },
+      "photo_098_etalon_0388": {
+        "values": {
+          "label_status": "dispute",
+          "rule_point": "1.2",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.82e-05
+      },
+      "photo_099_etalon_0386": {
+        "values": {
+          "label_status": "dispute",
+          "rule_point": "1.3",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.95e-05
+      },
+      "photo_100_etalon_0089": {
+        "values": {
+          "label_status": "dispute",
+          "rule_point": "4.2",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 6.82e-05
+      }
+    },
+    "B, v2": {
+      "photo_001_etalon_0006": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "1.4",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.0001011
+      },
+      "photo_002_etalon_0135": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "1.5",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.00010395
+      },
+      "photo_003_etalon_0195": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "2.5",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.0001029
+      },
+      "photo_004_etalon_0044": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "4.2",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.00018825
+      },
+      "photo_005_etalon_0317": {
+        "values": {
+          "label_status": "dispute",
+          "rule_point": "2.3",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.000102
+      },
+      "photo_006_etalon_0175": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "1.4",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.0001608
+      },
+      "photo_007_etalon_0049": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "4.5",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.00018435
+      },
+      "photo_008_etalon_0497": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "2.2",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.0001194
+      },
+      "photo_009_etalon_0202": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "4.6",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.00010245
+      },
+      "photo_010_etalon_0250": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "2.1",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.0003195
+      },
+      "photo_011_etalon_0136": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "1.3",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.0002241
+      },
+      "photo_012_etalon_0132": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "9.1",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.0002262
+      },
+      "photo_013_etalon_0337": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "2.2",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.002529
+      },
+      "photo_014_etalon_0466": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 9.81e-05
+      },
+      "photo_015_etalon_0273": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "2.3",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.00010215
+      },
+      "photo_016_etalon_0080": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "4.5",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.00011535
+      },
+      "photo_017_etalon_0196": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "9.1",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.00022665
+      },
+      "photo_018_etalon_0042": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "1.2",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.00053115
+      },
+      "photo_019_etalon_0179": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "2.1",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.00010365
+      },
+      "photo_020_etalon_0133": {
+        "values": {
+          "label_status": "dispute",
+          "rule_point": "1.5",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.00010275
+      },
+      "photo_021_etalon_0017": {
+        "values": {
+          "label_status": "dispute",
+          "rule_point": "4.6",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.0001011
+      },
+      "photo_022_etalon_0440": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "1.2",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.0001008
+      },
+      "photo_023_etalon_0172": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "1.2",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.0003942
+      },
+      "photo_024_etalon_0205": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "3.3",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.00017085
+      },
+      "photo_025_etalon_0297": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 9.675e-05
+      },
+      "photo_026_etalon_0209": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.000135
+      },
+      "photo_027_etalon_0064": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.00011475
+      },
+      "photo_028_etalon_0053": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "2.3",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 9.945e-05
+      },
+      "photo_029_etalon_0050": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "4.2",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.0001704
+      },
+      "photo_030_etalon_0031": {
+        "values": {
+          "label_status": "dispute",
+          "rule_point": "1.5",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.00011925
+      },
+      "photo_031_etalon_0484": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 9.735e-05
+      },
+      "photo_032_etalon_0328": {
+        "values": {
+          "label_status": "dispute",
+          "rule_point": "9.2",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.00013665
+      },
+      "photo_033_etalon_0436": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "4.6",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.00016455
+      },
+      "photo_034_etalon_0024": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "2.5",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.00011985
+      },
+      "photo_035_etalon_0149": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "1.2",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.00015345
+      },
+      "photo_036_etalon_0213": {
+        "values": {
+          "label_status": "dispute",
+          "rule_point": "2.1",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.00010245
+      },
+      "photo_037_etalon_0016": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "9.1",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 9.975e-05
+      },
+      "photo_038_etalon_0155": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "1.4",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.000102
+      },
+      "photo_039_etalon_0247": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "2.2",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.00011625
+      },
+      "photo_040_etalon_0236": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.0001155
+      },
+      "photo_041_etalon_0055": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "4.2",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.0001149
+      },
+      "photo_042_etalon_0218": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "2.2",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.0002334
+      },
+      "photo_043_etalon_0113": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 9.93e-05
+      },
+      "photo_044_etalon_0255": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "2.5",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.00013545
+      },
+      "photo_045_etalon_0131": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 9.885e-05
+      },
+      "photo_046_etalon_0014": {
+        "values": {
+          "label_status": "unknown",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.0002112
+      },
+      "photo_047_etalon_0373": {
+        "values": {
+          "label_status": "dispute",
+          "rule_point": "1.2",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.0001173
+      },
+      "photo_048_etalon_0356": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "4.2",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.00010485
+      },
+      "photo_049_etalon_0347": {
+        "values": {
+          "label_status": "dispute",
+          "rule_point": "9.2",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 9.975e-05
+      },
+      "photo_050_etalon_0487": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "4.5",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.00010335
+      },
+      "photo_051_etalon_0003": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 9.855e-05
+      },
+      "photo_052_etalon_0351": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "1.5",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.0002043
+      },
+      "photo_053_etalon_0451": {
+        "values": {
+          "label_status": "dispute",
+          "rule_point": "2.2",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.0001344
+      },
+      "photo_054_etalon_0488": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "4.6",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 9.96e-05
+      },
+      "photo_055_etalon_0058": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "2.2",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.0001038
+      },
+      "photo_056_etalon_0180": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "2.5",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.00011475
+      },
+      "photo_057_etalon_0216": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.0001623
+      },
+      "photo_058_etalon_0407": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.0001311
+      },
+      "photo_059_etalon_0367": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.0001341
+      },
+      "photo_060_etalon_0431": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "1.2",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.00011895
+      },
+      "photo_061_etalon_0120": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.00013575
+      },
+      "photo_062_etalon_0457": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "1.4",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.0002877
+      },
+      "photo_063_etalon_0357": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "2.1",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.0002013
+      },
+      "photo_064_etalon_0099": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "3.3",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.0001152
+      },
+      "photo_065_etalon_0289": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "4.5",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.0001029
+      },
+      "photo_066_etalon_0259": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "1.4",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 9.135e-05
+      },
+      "photo_067_etalon_0330": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "1.5",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.0002664
+      },
+      "photo_068_etalon_0460": {
+        "values": {
+          "label_status": "dispute",
+          "rule_point": "2.3",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.0001131
+      },
+      "photo_069_etalon_0062": {
+        "values": {
+          "label_status": "dispute",
+          "rule_point": "9.2",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 8.37e-05
+      },
+      "photo_070_etalon_0499": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "1.5",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.00010185
+      },
+      "photo_071_etalon_0168": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "1.5",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.0001011
+      },
+      "photo_072_etalon_0208": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.00013455
+      },
+      "photo_073_etalon_0280": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 9.555e-05
+      },
+      "photo_074_etalon_0141": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "4.5",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.00016635
+      },
+      "photo_075_etalon_0454": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "1.3",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 9.66e-05
+      },
+      "photo_076_etalon_0401": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "2.3",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 8.13e-05
+      },
+      "photo_077_etalon_0492": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "9.2",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.00015285
+      },
+      "photo_078_etalon_0375": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 9.87e-05
+      },
+      "photo_079_etalon_0212": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "4.6",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.00013545
+      },
+      "photo_080_etalon_0233": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "2.1",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.0001035
+      },
+      "photo_081_etalon_0157": {
+        "values": {
+          "label_status": "dispute",
+          "rule_point": "9.2",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.0001026
+      },
+      "photo_082_etalon_0464": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "1.2",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.00015585
+      },
+      "photo_083_etalon_0489": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "4.6",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.0001008
+      },
+      "photo_084_etalon_0091": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "4.5",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.0001308
+      },
+      "photo_085_etalon_0389": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "9.2",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.00016785
+      },
+      "photo_086_etalon_0403": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "3.3",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.0001734
+      },
+      "photo_087_etalon_0278": {
+        "values": {
+          "label_status": "dispute",
+          "rule_point": "1.5",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.0001023
+      },
+      "photo_088_etalon_0364": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "4.5",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.00010095
+      },
+      "photo_089_etalon_0272": {
+        "values": {
+          "label_status": "dispute",
+          "rule_point": "9.1",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.0001005
+      },
+      "photo_090_etalon_0145": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "1.3",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.00036435
+      },
+      "photo_091_etalon_0104": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "9.1",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 8.265e-05
+      },
+      "photo_092_etalon_0015": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "2.5",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.000102
+      },
+      "photo_093_etalon_0416": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "1.4",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.0001185
+      },
+      "photo_094_etalon_0070": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 9.765e-05
+      },
+      "photo_095_etalon_0374": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "2.3",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 9.885e-05
+      },
+      "photo_096_etalon_0129": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "1.2",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.00010005
+      },
+      "photo_097_etalon_0483": {
+        "values": {
+          "label_status": "ok",
+          "rule_point": "",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 7.995e-05
+      },
+      "photo_098_etalon_0388": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "1.2",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 9.9e-05
+      },
+      "photo_099_etalon_0386": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "1.5",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 0.0001029
+      },
+      "photo_100_etalon_0089": {
+        "values": {
+          "label_status": "violation",
+          "rule_point": "4.6",
+          "channel": "",
+          "obfuscation": "none",
+          "evidence": ""
+        },
+        "cost": 9.93e-05
+      }
+    }
+  }
+}

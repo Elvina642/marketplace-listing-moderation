@@ -1,0 +1,27 @@
+{
+  "seed": 42,
+  "period_start_utc": "2025-01-01T00:00:00",
+  "period_days": 90,
+  "fields": {
+    "event_time": "дата публикации объявления",
+    "ingest_time": "дата поступления в систему модерации",
+    "label_ready_time": "когда метка считается созревшей"
+  },
+  "assumptions": {
+    "ingest_delay_median_minutes": 20,
+    "ingest_delay_max_hours": 12,
+    "label_delay_median_hours": 24,
+    "label_delay_max_days": 7,
+    "feature_window_hours": 0,
+    "split_gap_days_min": 7,
+    "note": "синтетика; параметры как допущение design, не лог Авито"
+  },
+  "realized": {
+    "n": 500,
+    "ingest_delay_minutes_median": 19.590970282885603,
+    "label_delay_hours_median": 23.931052138478634,
+    "label_delay_hours_p95": 72.91294617911237,
+    "event_min": "2025-01-01T03:44:00Z",
+    "event_max": "2025-04-01T07:58:00Z"
+  }
+}

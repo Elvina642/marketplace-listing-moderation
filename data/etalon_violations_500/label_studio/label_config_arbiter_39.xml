@@ -1,0 +1,33 @@
+<!-- Арбитр на 39 расхождениях v2: только label_status + rule_point -->
+<!-- Один data key ($image) — иначе Import картинок падает -->
+<View>
+  <Header value="Арбитр · 39 расхождений Gemini vs Qwen (v2). Текст объявления — в arbiter_39_manifest.csv"/>
+  <Image name="image" value="$image" maxWidth="100%"/>
+
+  <Header value="1. label_status"/>
+  <Choices name="label_status" toName="image" choice="single" required="true" showInline="true">
+      <Choice value="violation"/>
+      <Choice value="ok"/>
+      <Choice value="unknown"/>
+      <Choice value="dispute"/>
+  </Choices>
+
+  <Header value="2. rule_point (при ok/unknown — none)"/>
+  <Choices name="rule_point" toName="image" choice="single" required="true">
+      <Choice value="none"/>
+      <Choice value="1.2"/>
+      <Choice value="1.3"/>
+      <Choice value="1.4"/>
+      <Choice value="1.5"/>
+      <Choice value="2.1"/>
+      <Choice value="2.2"/>
+      <Choice value="2.3"/>
+      <Choice value="2.5"/>
+      <Choice value="3.3"/>
+      <Choice value="4.2"/>
+      <Choice value="4.5"/>
+      <Choice value="4.6"/>
+      <Choice value="9.1"/>
+      <Choice value="9.2"/>
+  </Choices>
+</View>

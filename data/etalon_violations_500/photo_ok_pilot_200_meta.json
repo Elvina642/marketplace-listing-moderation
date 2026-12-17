@@ -1,0 +1,26 @@
+{
+  "n": 200,
+  "seed": 42,
+  "source_zip_images": "data/raw/avito-duplicate-ads-detection/Images_0.zip",
+  "source_items": "ItemInfo_train.csv.zip",
+  "cost_policy": {
+    "images_per_item": 1,
+    "only_Images_0": true,
+    "reason": "one zip shard; one jpg per item; cheap Vision pilot"
+  },
+  "role": "ok_with_image background for photo pipeline pilot (NOT violation PHOTO)",
+  "files": {
+    "json": "data\\etalon_violations_500\\photo_ok_pilot_200.json",
+    "csv": "data\\etalon_violations_500\\photo_ok_pilot_200.csv",
+    "item_ids": "data\\etalon_violations_500\\photo_ok_pilot_200_item_ids.txt"
+  },
+  "github_vs_local": {
+    "github": "commit item_ids + image_id + zip_member; Images_0.zip stays local/raw gitignored",
+    "local_extract": "unzip member from Images_0.zip into photos_local/ when needed",
+    "do_not_commit": [
+      "photos_local/",
+      "Images_*.zip",
+      "raw screenshots binaries if huge"
+    ]
+  }
+}

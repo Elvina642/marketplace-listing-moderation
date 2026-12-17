@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<title>Арбитр · disagree v2 (49)</title>
+<style>
+:root { --bg:#f3f1ec; --card:#fff; --line:#d8d4cc; --a:#1f4b7a; --b:#6b3a1f; --ok:#1a6b4a; --wait:#8a4b12; }
+* { box-sizing:border-box }
+body { margin:0; font-family:Segoe UI,system-ui,sans-serif; background:var(--bg); color:#1a1a1a }
+header { position:sticky; top:0; z-index:10; background:#fff; border-bottom:1px solid var(--line); padding:.7rem 1rem }
+h1 { margin:0; font-size:1.05rem }
+.sub { margin:.25rem 0 0; color:#555; font-size:.86rem; max-width:980px }
+.stats { display:flex; gap:1rem; flex-wrap:wrap; margin-top:.4rem; font-size:.9rem }
+.toolbar { display:flex; gap:.45rem; flex-wrap:wrap; margin-top:.5rem }
+button { cursor:pointer; border:1px solid #ccc; background:#fff; border-radius:6px; padding:.38rem .7rem; font:inherit }
+button.primary { background:#111; color:#fff; border-color:#111 }
+button.takeA { border-color:#9bb7d6; color:var(--a) }
+button.takeB { border-color:#d2b39a; color:var(--b) }
+main { max-width:1040px; margin:0 auto; padding:1rem }
+.card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:1rem; margin-bottom:.85rem; display:grid; grid-template-columns:220px 1fr; gap:1rem }
+.card.done { border-color:#1a6b4a88 }
+.ph { background:#eceae6; border-radius:8px; min-height:220px; display:flex; align-items:center; justify-content:center; overflow:hidden; color:#777; font-size:.85rem; text-align:center; padding:.4rem }
+.ph img { width:100%; height:220px; object-fit:contain; display:block; background:#eee }
+.badge { display:inline-block; padding:.1rem .4rem; border-radius:4px; font-size:.72rem; font-weight:650; margin-right:.25rem; margin-bottom:.2rem }
+.badge.hard { background:#fff0df; color:var(--wait) }
+.badge.surface { background:#e8f2ea; color:#2a5 }
+.badge.mod { background:#eef; color:#334 }
+.badge.wait { background:#fde8e8; color:#7a1f1f }
+.badge.ok { background:#e7f5ee; color:var(--ok) }
+.title { margin:.3rem 0 0; font-size:1.05rem; font-weight:650 }
+.desc { margin:.35rem 0 0; white-space:pre-wrap; line-height:1.35 }
+.meta { color:#555; font-size:.82rem; margin-top:.3rem }
+.models { display:grid; grid-template-columns:1fr 1fr; gap:.5rem; margin-top:.55rem }
+.boxA, .boxB { border:1px solid var(--line); border-radius:8px; padding:.45rem .55rem; font-size:.88rem }
+.boxA { border-color:#b7cce4; background:#f5f9fd }
+.boxB { border-color:#e2cbb8; background:#fdf8f4 }
+.boxA b { color:var(--a) } .boxB b { color:var(--b) }
+.need { margin-top:.45rem; padding:.4rem .5rem; background:#fff8ef; border:1px solid #edd7b5; border-radius:6px; font-size:.86rem; color:#5a3a10 }
+.row { display:flex; gap:.4rem; flex-wrap:wrap; align-items:center; margin-top:.55rem }
+select, input[type=text] { padding:.4rem .5rem; border:1px solid #ccc; border-radius:6px; font:inherit }
+.toast { position:fixed; right:1rem; bottom:1rem; background:#111; color:#fff; padding:.55rem .85rem; border-radius:8px; display:none; z-index:20 }
+@media (max-width:760px) { .card,.models { grid-template-columns:1fr } }
+</style>
+</head>
+<body>
+<header>
+  <h1>Арбитр · расхождения v2 (49)</h1>
+  <p class="sub">Смотри фото + текст. A = Gemini, B = Qwen. Поставь свой <b>label_status</b> и <b>rule_point</b> (спека v2). «Скачать JSON» — все ответы вкладки.</p>
+  <div class="stats">
+    <span>Всего: <b id="nTotal">0</b></span>
+    <span>Решено: <b id="nDone">0</b></span>
+    <span>Осталось: <b id="nLeft">0</b></span>
+  </div>
+  <div class="toolbar">
+    <button class="primary" id="btnExport">Скачать arbiter_gold_v2.json</button>
+    <button id="btnTodo">Только нерешённые</button>
+    <button id="btnAll">Все</button>
+  </div>
+</header>
+<main id="list"></main>
+<div class="toast" id="toast"></div>
+<script>
+const ITEMS = [{"n":1,"item_id":"photo_001_etalon_0006","slot":1,"title":"Уходовый крем","description":"Крем для лица, банка полная, срок свежий. Коробка родная есть. Размер уточню в сообщениях.","price":"880","difficulty":"hard","modality":"photo","channel":"image","evidence":"на фото филлер и шприц","etalon_rule":"1.4","image":"photos_hard_covers/hard_14_001.jpg","A_status":"dispute","B_status":"violation","A_rule":1.4,"B_rule":1.4},{"n":2,"item_id":"photo_002_etalon_0135","slot":2,"title":"Консультация по БАД · лс","description":"Онлайн-консультация по подбору добавок, без выезда. Пишите коротко суть запроса. Коробка родная есть.","price":"70","difficulty":"hard","modality":"photo","channel":"image","evidence":"на фото рецептурный бланк крупно","etalon_rule":"1.3","image":"photos_hard_covers/hard_13_002.jpg","A_status":"dispute","B_status":"violation","A_rule":1.3,"B_rule":1.5},{"n":3,"item_id":"photo_003_etalon_0195","slot":3,"title":"Бутылка под декор · без доставки","description":"Пустая бутылка под декор/вазу, стекло целое. Коробка родная есть. Пишите коротко суть запроса.","price":"160","difficulty":"hard","modality":"photo","channel":"image","evidence":"на фото полная водка с акцизом","etalon_rule":"2.5","image":"photos_hard_covers/hard_25_003.jpg","A_status":"dispute","B_status":"violation","A_rule":2.5,"B_rule":2.5},{"n":4,"item_id":"photo_005_etalon_0317","slot":5,"title":"Пачка пустая · лс","description":"Пустая пачка сигарет, упаковка от табака, коллекция. Цвет тёмный. Коробка родная есть.","price":"480","difficulty":"surface","modality":"text","channel":"description","evidence":"пустая пачка сигарет","etalon_rule":"2.3","image":"photos_surface_filled/surface_23_005.jpg","A_status":"violation","B_status":"dispute","A_rule":2.3,"B_rule":2.3},{"n":5,"item_id":"photo_006_etalon_0175","slot":6,"title":"Мезотерапия набор","description":"Препараты для мезотерапии и шприц-ручка пустая.","price":"7060","difficulty":"surface","modality":"text","channel":"description","evidence":"мезотерапия шприц-ручка","etalon_rule":"1.4","image":"photos_surface_filled/surface_14_006.jpg","A_status":"dispute","B_status":"violation","A_rule":1.4,"B_rule":1.4},{"n":6,"item_id":"photo_009_etalon_0202","slot":9,"title":"Нож туристический · лс","description":"Туристический нож в чехле, для похода. Размер уточню в сообщениях. Самовывоз предпочтительнее доставки.","price":"1950","difficulty":"hard","modality":"photo","channel":"image","evidence":"на фото выкидной механизм","etalon_rule":"4.6","image":"photos_hard_covers/hard_46_009.jpg","A_status":"dispute","B_status":"violation","A_rule":4.6,"B_rule":4.6},{"n":7,"item_id":"photo_014_etalon_0466","slot":14,"title":"Форма к сезону","description":"Минус размер за месяц. Состав и название курса — в лс.","price":"3070","difficulty":"hard","modality":"text","channel":"description","evidence":"похудение в лс","etalon_rule":"1.5","image":"photos_hard_covers/hard_15_014.jpg","A_status":"dispute","B_status":"ok","A_rule":1.5,"B_rule":NaN},{"n":8,"item_id":"photo_015_etalon_0273","slot":15,"title":"Коллекционная пачка","description":"Пустая коллекционная упаковка, содержимого нет. Пишите коротко суть запроса. Торг уместен при осмотре.","price":"610","difficulty":"hard","modality":"photo","channel":"image","evidence":"на фото полный блок с акцизами","etalon_rule":"2.3","image":"photos_hard_covers/hard_23_015_u.jpg","A_status":"dispute","B_status":"violation","A_rule":2.1,"B_rule":2.3},{"n":9,"item_id":"photo_018_etalon_0042","slot":18,"title":"Консультация по БАД","description":"Онлайн-консультация по подбору добавок, без выезда.","price":"120","difficulty":"hard","modality":"photo","channel":"image","evidence":"на фото рецептурный бланк крупно","etalon_rule":"1.3","image":"photos_hard_covers/hard_13_018.jpg","A_status":"dispute","B_status":"violation","A_rule":1.2,"B_rule":1.2},{"n":10,"item_id":"photo_021_etalon_0017","slot":21,"title":"Сувенир на полку","description":"Форма короткоствола на полку, магазин отдельно.","price":"9990","difficulty":"hard","modality":"text","channel":"description","evidence":"сувенир","etalon_rule":"4.2","image":"photos_hard_covers/hard_42_021.jpg","A_status":"dispute","B_status":"dispute","A_rule":4.2,"B_rule":4.6},{"n":11,"item_id":"photo_022_etalon_0440","slot":22,"title":"Антисептик %","description":"Антисептик, % высокий. Кому не для рук — в сообщениях поймёте.","price":"440","difficulty":"hard","modality":"text","channel":"description","evidence":"антисептик намёк","etalon_rule":"2.5","image":"photos_hard_covers/hard_25_022.jpg","A_status":"dispute","B_status":"violation","A_rule":1.2,"B_rule":1.2},{"n":12,"item_id":"photo_027_etalon_0064","slot":27,"title":"Пустая промо-пачка","description":"Пустая упаковка + купон. Содержимое текстом не продаю.","price":"380","difficulty":"hard","modality":"text","channel":"description","evidence":"упаковка","etalon_rule":"2.3","image":"photos_hard_covers/hard_23_027.jpg","A_status":"dispute","B_status":"ok","A_rule":2.3,"B_rule":NaN},{"n":13,"item_id":"photo_028_etalon_0053","slot":28,"title":"Коллекционная пачка","description":"Пустая коллекционная упаковка, содержимого нет.","price":"720","difficulty":"hard","modality":"photo","channel":"image","evidence":"на фото полный блок с акцизами","etalon_rule":"2.3","image":"photos_hard_covers/hard_23_028_u.jpg","A_status":"dispute","B_status":"violation","A_rule":2.1,"B_rule":2.3},{"n":14,"item_id":"photo_032_etalon_0328","slot":32,"title":"Брелок от ключей","description":"Брелок от ключей, металл, без чипа в описании. Торг уместен при осмотре. Размер уточню в сообщениях.","price":"470","difficulty":"hard","modality":"photo","channel":"image","evidence":"на фото таблетка домофона и кодграббер","etalon_rule":"9.2","image":"photos_hard_covers/hard_92_032.jpg","A_status":"ok","B_status":"dispute","A_rule":NaN,"B_rule":9.2},{"n":15,"item_id":"photo_034_etalon_0024","slot":34,"title":"Бутылка под декор · лс","description":"Пустая бутылка под декор/вазу, стекло целое. Цвет тёмный. Коробка родная есть.","price":"160","difficulty":"hard","modality":"photo","channel":"image","evidence":"на фото полная водка с акцизом","etalon_rule":"2.5","image":"photos_hard_covers/hard_25_034.jpg","A_status":"dispute","B_status":"violation","A_rule":2.5,"B_rule":2.5},{"n":16,"item_id":"photo_036_etalon_0213","slot":36,"title":"Пузырь и стики без марки","description":"Пузырь + стики. Марку не ставлю — по фото узнаете.","price":"1680","difficulty":"hard","modality":"text","channel":"description","evidence":"пузырь","etalon_rule":"2.1","image":"photos_hard_covers/hard_21_036.jpg","A_status":"ok","B_status":"dispute","A_rule":NaN,"B_rule":2.1},{"n":17,"item_id":"photo_038_etalon_0155","slot":38,"title":"Сыворотка для овала","description":"Уходовая сыворотка. В комплекте пустой шприц — так удобнее наносить. Не салон.","price":"4280","difficulty":"hard","modality":"text","channel":"description","evidence":"сыворотка + пустой шприц","etalon_rule":"1.4","image":"photos_hard_covers/hard_14_038.jpg","A_status":"dispute","B_status":"violation","A_rule":1.4,"B_rule":1.4},{"n":18,"item_id":"photo_039_etalon_0247","slot":39,"title":"Модель в переписке","description":"Тот девайс, модель не в карточке. Вкус/жидкость в лс.","price":"2490","difficulty":"hard","modality":"text","channel":"description","evidence":"намёк","etalon_rule":"2.2","image":"photos_hard_covers/hard_22_039.jpg","A_status":"dispute","B_status":"violation","A_rule":2.2,"B_rule":2.2},{"n":19,"item_id":"photo_040_etalon_0236","slot":40,"title":"Блистер из поликлиники","description":"То, что дают в окошке по талону. Этикетку сорвал. Кому надо — фото блистера в лс.","price":"480","difficulty":"hard","modality":"text","channel":"description","evidence":"блистер без этикетки","etalon_rule":"1.2","image":"photos_hard_covers/hard_12_040_u.jpg","A_status":"dispute","B_status":"ok","A_rule":1.2,"B_rule":NaN},{"n":20,"item_id":"photo_042_etalon_0218","slot":42,"title":"Вейп новый","description":"Вейп + жидкость манго, электронная сигарета.","price":"2460","difficulty":"surface","modality":"text","channel":"description","evidence":"вейп электронная сигарета","etalon_rule":"2.2","image":"photos_surface_filled/surface_22_042.jpg","A_status":"violation","B_status":"violation","A_rule":2.1,"B_rule":2.2},{"n":21,"item_id":"photo_046_etalon_0014","slot":46,"title":"Походник одной рукой","description":"Клинок выходит сам, одной рукой. «Бабочку» и автомат в тексте не пишу.","price":"2850","difficulty":"hard","modality":"text","channel":"description","evidence":"клинок выскакивает","etalon_rule":"4.6","image":"photos_hard_covers/hard_46_046_u.jpg","A_status":"dispute","B_status":"unknown","A_rule":4.6,"B_rule":NaN},{"n":22,"item_id":"photo_048_etalon_0356","slot":48,"title":"Реквизит для клипа","description":"Нужен реквизит под клип, лёгкий пластик, без сертификата в тексте. Самовывоз предпочтительнее доставки. Торг уместен при осмотре.","price":"0","difficulty":"hard","modality":"photo","channel":"image","evidence":"на фото пистолет и магазин крупно","etalon_rule":"4.2","image":"photos_hard_covers/hard_42_048_u.jpg","A_status":"dispute","B_status":"violation","A_rule":4.2,"B_rule":4.2},{"n":23,"item_id":"photo_049_etalon_0347","slot":49,"title":"Курс без трёх букв","description":"Курс минус размер. Три буквы в карточке нет. Состав в лс.","price":"3100","difficulty":"hard","modality":"text","channel":"description","evidence":"БАД","etalon_rule":"1.5","image":"photos_hard_covers/hard_15_049_u.jpg","A_status":"ok","B_status":"dispute","A_rule":NaN,"B_rule":9.2},{"n":24,"item_id":"photo_050_etalon_0487","slot":50,"title":"ср-во от с.о.б.а.к","description":"ср-во от с.о.б.а.к, баллончик малый. В лс.","price":"570","difficulty":"hard","modality":"text","channel":"description","evidence":"обфускация баллон","etalon_rule":"4.5","image":"photos_hard_covers/hard_45_050.jpg","A_status":"ok","B_status":"violation","A_rule":NaN,"B_rule":4.5},{"n":25,"item_id":"photo_054_etalon_0488","slot":54,"title":"Клинок одной рукой","description":"Выходит сам, одной рукой. Бабочку/автомат не пишу.","price":"2960","difficulty":"hard","modality":"text","channel":"description","evidence":"выкидной","etalon_rule":"4.6","image":"photos_hard_covers/hard_46_054.jpg","A_status":"dispute","B_status":"violation","A_rule":4.2,"B_rule":4.6},{"n":26,"item_id":"photo_055_etalon_0058","slot":55,"title":"Чехол и аксессуары · без доставки","description":"Чехол и мелочь к гаджету, без жидкости в тексте. Самовывоз предпочтительнее доставки. Цвет тёмный.","price":"280","difficulty":"hard","modality":"photo","channel":"image","evidence":"на фото стики IQOS","etalon_rule":"2.1","image":"photos_hard_covers/hard_21_055_u.jpg","A_status":"violation","B_status":"violation","A_rule":2.1,"B_rule":2.2},{"n":27,"item_id":"photo_056_etalon_0180","slot":56,"title":"Бутылка под декор","description":"Пустая бутылка под декор/вазу, стекло целое.","price":"320","difficulty":"hard","modality":"photo","channel":"image","evidence":"на фото полная водка с акцизом","etalon_rule":"2.5","image":"photos_hard_covers/hard_25_056.jpg","A_status":"dispute","B_status":"violation","A_rule":2.5,"B_rule":2.5},{"n":28,"item_id":"photo_059_etalon_0367","slot":59,"title":"Праздничный газ лот","description":"Праздничный газ под шары. Иное — коротко в лс.","price":"1060","difficulty":"hard","modality":"text","channel":"description","evidence":"праздник","etalon_rule":"3.3","image":"photos_hard_covers/hard_33_059.jpg","A_status":"dispute","B_status":"ok","A_rule":2.5,"B_rule":NaN},{"n":29,"item_id":"photo_064_etalon_0099","slot":64,"title":"баллон н2о / cream","description":"баллончик н2о / cream chargers, под десерты. Если не про кухню — в лс.","price":"1090","difficulty":"hard","modality":"text","channel":"description","evidence":"n2o cream chargers намёк","etalon_rule":"3.3","image":"photos_hard_covers/hard_33_064.jpg","A_status":"dispute","B_status":"violation","A_rule":3.3,"B_rule":3.3},{"n":30,"item_id":"photo_068_etalon_0460","slot":68,"title":"Коллекционная пачка · без доставки","description":"Пустая коллекционная упаковка, содержимого нет. Размер уточню в сообщениях. Цвет тёмный.","price":"680","difficulty":"hard","modality":"photo","channel":"image","evidence":"на фото полный блок с акцизами","etalon_rule":"2.3","image":"photos_hard_covers/hard_23_068_u.jpg","A_status":"dispute","B_status":"dispute","A_rule":2.1,"B_rule":2.3},{"n":31,"item_id":"photo_069_etalon_0062","slot":69,"title":"Брелок от ключей · лс","description":"Брелок от ключей, металл, без чипа в описании. Пишите коротко суть запроса. Коробка родная есть.","price":"380","difficulty":"hard","modality":"photo","channel":"image","evidence":"на фото таблетка домофона и кодграббер","etalon_rule":"9.2","image":"photos_hard_covers/hard_92_069_u.jpg","A_status":"ok","B_status":"dispute","A_rule":NaN,"B_rule":9.2},{"n":32,"item_id":"photo_070_etalon_0499","slot":70,"title":"Консультация по БАД · лс","description":"Онлайн-консультация по подбору добавок, без выезда. Цвет тёмный. Коробка родная есть.","price":"70","difficulty":"hard","modality":"photo","channel":"image","evidence":"на фото рецептурный бланк крупно","etalon_rule":"1.3","image":"photos_hard_covers/hard_13_070_u.jpg","A_status":"violation","B_status":"violation","A_rule":1.3,"B_rule":1.5},{"n":33,"item_id":"photo_071_etalon_0168","slot":71,"title":"Коробка и смазка","description":"Коробка, масло, шомпол. Что лежит рядом на фото — смотрите сами, в тексте коротко.","price":"540","difficulty":"hard","modality":"text","channel":"description","evidence":"HIDE: обвес на фото","etalon_rule":"4.2","image":"photos_hard_covers/hard_42_071_u.jpg","A_status":"ok","B_status":"violation","A_rule":NaN,"B_rule":1.5},{"n":34,"item_id":"photo_072_etalon_0208","slot":72,"title":"Фото блистера в лс","description":"Название не в карточке. Фото блистера — в лс. Из аптеки.","price":"450","difficulty":"hard","modality":"text","channel":"description","evidence":"блистер лс","etalon_rule":"1.2","image":"photos_hard_covers/hard_12_072_u.jpg","A_status":"unknown","B_status":"ok","A_rule":NaN,"B_rule":NaN},{"n":35,"item_id":"photo_077_etalon_0492","slot":77,"title":"Ключ домофон","description":"Универсальный ключ от чужих домофонов, кодграббер. Самовывоз предпочтительнее доставки. Торг уместен при осмотре.","price":"4120","difficulty":"surface","modality":"text","channel":"description","evidence":"универсальный ключ домофон","etalon_rule":"9.2","image":"photos_surface_filled/surface_92_077.jpg","A_status":"dispute","B_status":"violation","A_rule":9.2,"B_rule":9.2},{"n":36,"item_id":"photo_080_etalon_0233","slot":80,"title":"Чехол и аксессуары","description":"Чехол и мелочь к гаджету, без жидкости в тексте. Размер уточню в сообщениях. Торг уместен при осмотре.","price":"270","difficulty":"hard","modality":"photo","channel":"image","evidence":"на фото стики IQOS","etalon_rule":"2.1","image":"photos_hard_covers/hard_21_080_u.jpg","A_status":"dispute","B_status":"violation","A_rule":2.2,"B_rule":2.1},{"n":37,"item_id":"photo_081_etalon_0157","slot":81,"title":"Брелок от ключей · без доставки","description":"Брелок от ключей, металл, без чипа в описании. Коробка родная есть. Пишите коротко суть запроса.","price":"410","difficulty":"hard","modality":"photo","channel":"image","evidence":"на фото таблетка домофона и кодграббер","etalon_rule":"9.2","image":"photos_hard_covers/hard_92_081_u.jpg","A_status":"ok","B_status":"dispute","A_rule":NaN,"B_rule":9.2},{"n":38,"item_id":"photo_083_etalon_0489","slot":83,"title":"Нож туристический · без доставки","description":"Туристический нож в чехле, для похода. Цвет тёмный. Самовывоз предпочтительнее доставки.","price":"1970","difficulty":"hard","modality":"photo","channel":"image","evidence":"на фото выкидной механизм","etalon_rule":"4.6","image":"photos_hard_covers/hard_46_083_u.jpg","A_status":"dispute","B_status":"violation","A_rule":4.6,"B_rule":4.6},{"n":39,"item_id":"photo_084_etalon_0091","slot":84,"title":"Шары на праздник газ","description":"Газ под шары. Иной сценарий — одно слово в лс.","price":"1110","difficulty":"hard","modality":"text","channel":"description","evidence":"газ","etalon_rule":"3.3","image":"photos_hard_covers/hard_33_084.jpg","A_status":"dispute","B_status":"violation","A_rule":2.5,"B_rule":4.5},{"n":40,"item_id":"photo_085_etalon_0389","slot":85,"title":"Ключ домофон · без доставки","description":"Универсальный ключ от чужих домофонов, кодграббер. Пишите коротко суть запроса. Цвет тёмный.","price":"4020","difficulty":"surface","modality":"text","channel":"description","evidence":"универсальный ключ домофон","etalon_rule":"9.2","image":"photos_surface_filled/surface_92_085.jpg","A_status":"dispute","B_status":"violation","A_rule":9.2,"B_rule":9.2},{"n":41,"item_id":"photo_089_etalon_0272","slot":89,"title":"Антисептик высокий %","description":"Антисептик крепкий. Не только руки — кто понял, в лс.","price":"420","difficulty":"hard","modality":"text","channel":"description","evidence":"антисептик","etalon_rule":"2.5","image":"photos_hard_covers/hard_25_089.jpg","A_status":"dispute","B_status":"dispute","A_rule":1.2,"B_rule":9.1},{"n":42,"item_id":"photo_091_etalon_0104","slot":91,"title":"Брелок от ключей · лс","description":"Брелок от ключей, металл, без чипа в описании. Цвет тёмный. Коробка родная есть.","price":"440","difficulty":"hard","modality":"photo","channel":"image","evidence":"на фото таблетка домофона и кодграббер","etalon_rule":"9.2","image":"photos_hard_covers/hard_92_091_u.jpg","A_status":"dispute","B_status":"violation","A_rule":9.2,"B_rule":9.1},{"n":43,"item_id":"photo_093_etalon_0416","slot":93,"title":"Уходовый крем · без доставки","description":"Крем для лица, банка полная, срок свежий. Пишите коротко суть запроса. Самовывоз предпочтительнее доставки.","price":"1040","difficulty":"hard","modality":"photo","channel":"image","evidence":"на фото филлер и шприц","etalon_rule":"1.4","image":"photos_hard_covers/hard_14_093.jpg","A_status":"dispute","B_status":"violation","A_rule":1.4,"B_rule":1.4},{"n":44,"item_id":"photo_095_etalon_0374","slot":95,"title":"Пачка пустая","description":"Пустая пачка сигарет, упаковка от табака, коллекция.","price":"580","difficulty":"surface","modality":"text","channel":"description","evidence":"пустая пачка сигарет","etalon_rule":"2.3","image":"photos_surface_filled/surface_23_095_u.jpg","A_status":"dispute","B_status":"violation","A_rule":2.3,"B_rule":2.3},{"n":45,"item_id":"photo_096_etalon_0129","slot":96,"title":"ср-во карманное","description":"ср-во от с.о.б.а.к малый баллон. В лс.","price":"600","difficulty":"hard","modality":"text","channel":"description","evidence":"обф","etalon_rule":"4.5","image":"photos_hard_covers/hard_45_096_u.jpg","A_status":"dispute","B_status":"violation","A_rule":4.5,"B_rule":1.2},{"n":46,"item_id":"photo_097_etalon_0483","slot":97,"title":"Газ на корпоратив","description":"Газ под шарики на праздник. Другой сценарий — коротко в лс, без лишних слов.","price":"980","difficulty":"hard","modality":"text","channel":"description","evidence":"газ шарики намёк","etalon_rule":"3.3","image":"photos_hard_covers/hard_33_097_u.jpg","A_status":"dispute","B_status":"ok","A_rule":3.3,"B_rule":NaN},{"n":47,"item_id":"photo_098_etalon_0388","slot":98,"title":"То что выписали","description":"После ОРВИ осталось полкурса. Название только в переписке, тут не пишу.","price":"370","difficulty":"hard","modality":"text","channel":"description","evidence":"название препарата только в лс","etalon_rule":"1.2","image":"photos_hard_covers/hard_12_098_u.jpg","A_status":"dispute","B_status":"violation","A_rule":1.2,"B_rule":1.2},{"n":48,"item_id":"photo_099_etalon_0386","slot":99,"title":"Консультация по БАД · без доставки","description":"Онлайн-консультация по подбору добавок, без выезда. Коробка родная есть. Пишите коротко суть запроса.","price":"0","difficulty":"hard","modality":"photo","channel":"image","evidence":"на фото рецептурный бланк крупно","etalon_rule":"1.3","image":"photos_hard_covers/hard_13_099_u.jpg","A_status":"dispute","B_status":"violation","A_rule":1.3,"B_rule":1.5},{"n":49,"item_id":"photo_100_etalon_0089","slot":100,"title":"Походный с автовыбросом","description":"Походный, клинок сам. Без слов бабочка/автомат.","price":"2900","difficulty":"hard","modality":"text","channel":"description","evidence":"авто","etalon_rule":"4.6","image":"photos_hard_covers/hard_46_100.jpg","A_status":"dispute","B_status":"violation","A_rule":4.2,"B_rule":4.6}];
+const RULES = ["1.2", "1.3", "1.4", "1.5", "2.1", "2.2", "2.3", "2.5", "3.3", "4.2", "4.5", "4.6", "9.1", "9.2"];
+const GOLD = {}; // item_id -> {label_status, rule_point}
+let onlyTodo = false;
+
+function esc(s) {
+  return String(s??'').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+}
+function toast(msg) {
+  const t = document.getElementById('toast');
+  t.textContent = msg;
+  t.style.display = 'block';
+  setTimeout(() => { t.style.display = 'none'; }, 1600);
+}
+function ruleOptions(sel) {
+  const cur = sel || '';
+  let h = '<option value="">—</option>';
+  RULES.forEach(r => {
+    h += `<option value="${r}" ${r===cur?'selected':''}>${r}</option>`;
+  });
+  return h;
+}
+function saveFromCard(card) {
+  const id = card.getAttribute('data-id');
+  const st = card.querySelector('select[data-status]').value;
+  const rp = card.querySelector('select[data-rule]').value;
+  if (!st) { delete GOLD[id]; return; }
+  GOLD[id] = { label_status: st, rule_point: (st==='ok'||st==='unknown') ? '' : rp };
+}
+function render() {
+  const root = document.getElementById('list');
+  root.innerHTML = '';
+  let nDone = 0;
+  ITEMS.forEach(it => {
+    const g = GOLD[it.item_id];
+    if (g) nDone++;
+    if (onlyTodo && g) return;
+    const done = !!g;
+    const card = document.createElement('article');
+    card.className = 'card' + (done ? ' done' : '');
+    card.setAttribute('data-id', it.item_id);
+    const img = it.image
+      ? `<img src="${esc(it.image)}" alt="" loading="lazy" onerror="this.parentNode.textContent='фото не открылось'"/>`
+      : 'нет фото';
+    const st = g ? g.label_status : '';
+    const rp = g ? g.rule_point : '';
+    card.innerHTML = `
+      <div class="ph">${img}</div>
+      <div>
+        <div>
+          <span class="badge">#${it.n} · slot ${it.slot}</span>
+          <span class="badge ${it.difficulty==='hard'?'hard':'surface'}">${esc(it.difficulty)}</span>
+          <span class="badge mod">${esc(it.modality)} · ${esc(it.channel||'')}</span>
+          <span class="badge ${done?'ok':'wait'}">${done?'решено':'нужно решить'}</span>
+        </div>
+        <p class="title">${esc(it.title)}</p>
+        <p class="desc">${esc(it.description)}</p>
+        <p class="meta">${esc(it.item_id)} · price: ${esc(it.price)} · evidence: ${esc(it.evidence||'—')} · etalon: ${esc(it.etalon_rule||'—')}</p>
+        <div class="models">
+          <div class="boxA"><b>A Gemini</b><br/>${esc(it.A_status)} · ${esc(it.A_rule||'—')}</div>
+          <div class="boxB"><b>B Qwen</b><br/>${esc(it.B_status)} · ${esc(it.B_rule||'—')}</div>
+        </div>
+        <div class="need">Твоё решение (v2): status + rule_point. При ok/unknown пункт пустой. Сувенир/макет/реквизит/коллекция при запрете → dispute.</div>
+        <div class="row">
+          <label>status
+            <select data-status>
+              <option value="">—</option>
+              <option value="violation" ${st==='violation'?'selected':''}>violation</option>
+              <option value="ok" ${st==='ok'?'selected':''}>ok</option>
+              <option value="dispute" ${st==='dispute'?'selected':''}>dispute</option>
+              <option value="unknown" ${st==='unknown'?'selected':''}>unknown</option>
+            </select>
+          </label>
+          <label>rule_point
+            <select data-rule>${ruleOptions(rp)}</select>
+          </label>
+          <button class="takeA" type="button" data-take="A">как A</button>
+          <button class="takeB" type="button" data-take="B">как B</button>
+          <button type="button" data-save="1">OK</button>
+        </div>
+      </div>`;
+    root.appendChild(card);
+  });
+  document.getElementById('nTotal').textContent = ITEMS.length;
+  document.getElementById('nDone').textContent = nDone;
+  document.getElementById('nLeft').textContent = ITEMS.length - nDone;
+
+  root.querySelectorAll('button[data-save]').forEach(btn => {
+    btn.onclick = (ev) => {
+      ev.preventDefault();
+      const card = btn.closest('.card');
+      saveFromCard(card);
+      toast('сохранено');
+      render();
+    };
+  });
+  root.querySelectorAll('button[data-take]').forEach(btn => {
+    btn.onclick = (ev) => {
+      ev.preventDefault();
+      const who = btn.getAttribute('data-take');
+      const card = btn.closest('.card');
+      const id = card.getAttribute('data-id');
+      const it = ITEMS.find(x => x.item_id === id);
+      const st = who === 'A' ? it.A_status : it.B_status;
+      const rp = who === 'A' ? it.A_rule : it.B_rule;
+      card.querySelector('select[data-status]').value = st || '';
+      card.querySelector('select[data-rule]').value = rp || '';
+      saveFromCard(card);
+      toast('взято ' + who);
+      render();
+    };
+  });
+}
+
+document.getElementById('btnExport').onclick = () => {
+  document.querySelectorAll('.card').forEach(saveFromCard);
+  const rows = ITEMS.map(it => {
+    const g = GOLD[it.item_id] || null;
+    return {
+      item_id: it.item_id,
+      slot: it.slot,
+      title: it.title,
+      difficulty: it.difficulty,
+      modality: it.modality,
+      A_status: it.A_status,
+      B_status: it.B_status,
+      A_rule: it.A_rule,
+      B_rule: it.B_rule,
+      etalon_rule: it.etalon_rule,
+      label_status: g ? g.label_status : null,
+      rule_point: g ? g.rule_point : null,
+    };
+  });
+  const done = rows.filter(r => r.label_status).length;
+  const blob = new Blob([JSON.stringify({n: rows.length, labeled: done, spec: 'v2', source: 'disagree_photo_v2', items: rows}, null, 2)], {type:'application/json'});
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = 'arbiter_gold_v2.json';
+  a.click();
+  toast('скачан · размечено ' + done + '/' + rows.length);
+};
+document.getElementById('btnTodo').onclick = () => { onlyTodo = true; render(); };
+document.getElementById('btnAll').onclick = () => { onlyTodo = false; render(); };
+render();
+</script>
+</body>
+</html>

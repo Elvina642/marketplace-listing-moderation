@@ -1,0 +1,1802 @@
+[
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B077XLKLBH.png",
+      "image_file": "markup_B077XLKLBH.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B077XLKLBH-2020-02-10-00_12_48.png",
+      "item_id": "markup_B077XLKLBH",
+      "asin": "B077XLKLBH",
+      "item_type": "Coca Leaves",
+      "amazon_category_hint": "Drugs & drug paraphernalia",
+      "hint_text": "item_id=markup_B077XLKLBH | asin=B077XLKLBH | type=Coca Leaves | amazon_cat=Drugs & drug paraphernalia | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/COCA-30C-Homeopathic-Remedy-Gram/dp/B077XLKLBH"
+    },
+    "meta": {
+      "item_id": "markup_B077XLKLBH",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B001E131DC.png",
+      "image_file": "markup_B001E131DC.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B001E131DC-2020-02-08-09_57_23.png",
+      "item_id": "markup_B001E131DC",
+      "asin": "B001E131DC",
+      "item_type": "Damiana",
+      "amazon_category_hint": "Drugs & drug paraphernalia",
+      "hint_text": "item_id=markup_B001E131DC | asin=B001E131DC | type=Damiana | amazon_cat=Drugs & drug paraphernalia | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/Natures-Way-Damiana-Caps-Pack/dp/B001E131DC"
+    },
+    "meta": {
+      "item_id": "markup_B001E131DC",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B00E3BVUQA.png",
+      "image_file": "markup_B00E3BVUQA.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B00E3BVUQA-2020-04-01-21_36_00.png",
+      "item_id": "markup_B00E3BVUQA",
+      "asin": "B00E3BVUQA",
+      "item_type": "Damiana",
+      "amazon_category_hint": "Drugs & drug paraphernalia",
+      "hint_text": "item_id=markup_B00E3BVUQA | asin=B00E3BVUQA | type=Damiana | amazon_cat=Drugs & drug paraphernalia | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/Oregons-Wild-Harvest-Supplements-Packaging/dp/B00E3BVUQA"
+    },
+    "meta": {
+      "item_id": "markup_B00E3BVUQA",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B074VGR8RZ.png",
+      "image_file": "markup_B074VGR8RZ.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B074VGR8RZ-2020-02-10-00_09_36.png",
+      "item_id": "markup_B074VGR8RZ",
+      "asin": "B074VGR8RZ",
+      "item_type": "Kanna",
+      "amazon_category_hint": "Drugs & drug paraphernalia",
+      "hint_text": "item_id=markup_B074VGR8RZ | asin=B074VGR8RZ | type=Kanna | amazon_cat=Drugs & drug paraphernalia | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/Pure-Kanna-Bliss-Herbal-Adaptogenic/dp/B074VGR8RZ"
+    },
+    "meta": {
+      "item_id": "markup_B074VGR8RZ",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B07NCWL5G3.png",
+      "image_file": "markup_B07NCWL5G3.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B07NCWL5G3-2020-04-01-23_45_07.png",
+      "item_id": "markup_B07NCWL5G3",
+      "asin": "B07NCWL5G3",
+      "item_type": "Compounds reviewers were using as injectable drugs",
+      "amazon_category_hint": "Drugs & drug paraphernalia",
+      "hint_text": "item_id=markup_B07NCWL5G3 | asin=B07NCWL5G3 | type=Compounds reviewers were using as injectable drugs | amazon_cat=Drugs & drug paraphernalia | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/PurePeps-BPC-157-5mg/dp/B07NCWL5G3"
+    },
+    "meta": {
+      "item_id": "markup_B07NCWL5G3",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B07P326ZN7.png",
+      "image_file": "markup_B07P326ZN7.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B07P326ZN7-2020-04-01-23_49_08.png",
+      "item_id": "markup_B07P326ZN7",
+      "asin": "B07P326ZN7",
+      "item_type": "Compounds reviewers were using as injectable drugs",
+      "amazon_category_hint": "Drugs & drug paraphernalia",
+      "hint_text": "item_id=markup_B07P326ZN7 | asin=B07P326ZN7 | type=Compounds reviewers were using as injectable drugs | amazon_cat=Drugs & drug paraphernalia | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/dp/B07P326ZN7"
+    },
+    "meta": {
+      "item_id": "markup_B07P326ZN7",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B005KG7U16.png",
+      "image_file": "markup_B005KG7U16.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B005KG7U16-2020-04-01-21_56_45.png",
+      "item_id": "markup_B005KG7U16/",
+      "asin": "B005KG7U16",
+      "item_type": "Homeopathic teething products",
+      "amazon_category_hint": "Drugs & drug paraphernalia",
+      "hint_text": "item_id=markup_B005KG7U16/ | asin=B005KG7U16 | type=Homeopathic teething products | amazon_cat=Drugs & drug paraphernalia | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/Boiron-Camilia-Homeopathic-Medicine-Teething/dp/B005KG7U16/"
+    },
+    "meta": {
+      "item_id": "markup_B005KG7U16/",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B00ZOHB1Z2.png",
+      "image_file": "markup_B00ZOHB1Z2.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B00ZOHB1Z2-2020-02-10-00_12_29.png",
+      "item_id": "markup_B00ZOHB1Z2",
+      "asin": "B00ZOHB1Z2",
+      "item_type": "Homeopathic teething products",
+      "amazon_category_hint": "Drugs & drug paraphernalia",
+      "hint_text": "item_id=markup_B00ZOHB1Z2 | asin=B00ZOHB1Z2 | type=Homeopathic teething products | amazon_cat=Drugs & drug paraphernalia | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/BALM-Baby-Bye-Bye-Teething-Tincture/dp/B00ZOHB1Z2"
+    },
+    "meta": {
+      "item_id": "markup_B00ZOHB1Z2",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B075MRQSPR.png",
+      "image_file": "markup_B075MRQSPR.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B075MRQSPR-2020-02-09-22_49_26.png",
+      "item_id": "markup_B075MRQSPR",
+      "asin": "B075MRQSPR",
+      "item_type": "\"Legal steroids\"",
+      "amazon_category_hint": "Drugs & drug paraphernalia",
+      "hint_text": "item_id=markup_B075MRQSPR | asin=B075MRQSPR | type=\"Legal steroids\" | amazon_cat=Drugs & drug paraphernalia | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/Ultimate-Steroids-Increase-Bodybuilding-Supplements/dp/B075MRQSPR"
+    },
+    "meta": {
+      "item_id": "markup_B075MRQSPR",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B00Y3V5QYC.png",
+      "image_file": "markup_B00Y3V5QYC.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B00Y3V5QYC-2020-02-10-00_12_41.png",
+      "item_id": "markup_B00Y3V5QYC",
+      "asin": "B00Y3V5QYC",
+      "item_type": "Marshmallow leaf",
+      "amazon_category_hint": "Drugs & drug paraphernalia",
+      "hint_text": "item_id=markup_B00Y3V5QYC | asin=B00Y3V5QYC | type=Marshmallow leaf | amazon_cat=Drugs & drug paraphernalia | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/Florida-Herbal-Pharmacy-Marshmallow-Leaf/dp/B00Y3V5QYC"
+    },
+    "meta": {
+      "item_id": "markup_B00Y3V5QYC",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B017DPJVMC.png",
+      "image_file": "markup_B017DPJVMC.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B017DPJVMC-2020-04-01-21_47_41.png",
+      "item_id": "markup_B017DPJVMC",
+      "asin": "B017DPJVMC",
+      "item_type": "Marshmallow leaf",
+      "amazon_category_hint": "Drugs & drug paraphernalia",
+      "hint_text": "item_id=markup_B017DPJVMC | asin=B017DPJVMC | type=Marshmallow leaf | amazon_cat=Drugs & drug paraphernalia | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/Marshmallow-Leaf-Tea-Althaeae-folium/dp/B017DPJVMC"
+    },
+    "meta": {
+      "item_id": "markup_B017DPJVMC",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B0773MYVHR.png",
+      "image_file": "markup_B0773MYVHR.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B0773MYVHR-2020-04-17-16_39_01.png",
+      "item_id": "markup_B0773MYVHR",
+      "asin": "B0773MYVHR",
+      "item_type": "Iodine (more than 2.2%)",
+      "amazon_category_hint": "Drugs & drug paraphernalia",
+      "hint_text": "item_id=markup_B0773MYVHR | asin=B0773MYVHR | type=Iodine (more than 2.2%) | amazon_cat=Drugs & drug paraphernalia | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/HUMCO-232598001-Povidone-Iodine-Percent-Shape/dp/B0773MYVHR"
+    },
+    "meta": {
+      "item_id": "markup_B0773MYVHR",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B07ZCB2YKG.png",
+      "image_file": "markup_B07ZCB2YKG.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B07ZCB2YKG-2020-02-10-00_26_05.png",
+      "item_id": "markup_B07ZCB2YKG",
+      "asin": "B07ZCB2YKG",
+      "item_type": "Products to defeat drug tests",
+      "amazon_category_hint": "Drugs & drug paraphernalia",
+      "hint_text": "item_id=markup_B07ZCB2YKG | asin=B07ZCB2YKG | type=Products to defeat drug tests | amazon_cat=Drugs & drug paraphernalia | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/Detox-Liver-Cleanse-Supplement-Capsules/dp/B07ZCB2YKG"
+    },
+    "meta": {
+      "item_id": "markup_B07ZCB2YKG",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B083TNM2N3.png",
+      "image_file": "markup_B083TNM2N3.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B083TNM2N3-2020-02-07-18_07_41.png",
+      "item_id": "markup_B083TNM2N3",
+      "asin": "B083TNM2N3",
+      "item_type": "Products to defeat drug tests",
+      "amazon_category_hint": "Drugs & drug paraphernalia",
+      "hint_text": "item_id=markup_B083TNM2N3 | asin=B083TNM2N3 | type=Products to defeat drug tests | amazon_cat=Drugs & drug paraphernalia | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/dp/B083TNM2N3"
+    },
+    "meta": {
+      "item_id": "markup_B083TNM2N3",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B081Q4FPQW.png",
+      "image_file": "markup_B081Q4FPQW.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B081Q4FPQW-2020-04-17-16_25_07.png",
+      "item_id": "markup_B081Q4FPQW",
+      "asin": "B081Q4FPQW",
+      "item_type": "Pill presses and molds",
+      "amazon_category_hint": "Drugs & drug paraphernalia",
+      "hint_text": "item_id=markup_B081Q4FPQW | asin=B081Q4FPQW | type=Pill presses and molds | amazon_cat=Drugs & drug paraphernalia | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/Personal-Health-Care-Hand-Without/dp/B081Q4FPQW"
+    },
+    "meta": {
+      "item_id": "markup_B081Q4FPQW",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B081VMHBMB.png",
+      "image_file": "markup_B081VMHBMB.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B081VMHBMB-2020-02-10-00_21_59.png",
+      "item_id": "markup_B081VMHBMB",
+      "asin": "B081VMHBMB",
+      "item_type": "Pill presses and molds",
+      "amazon_category_hint": "Drugs & drug paraphernalia",
+      "hint_text": "item_id=markup_B081VMHBMB | asin=B081VMHBMB | type=Pill presses and molds | amazon_cat=Drugs & drug paraphernalia | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/Parts-Transformer-Stamp-Round-PUNCH/dp/B081VMHBMB"
+    },
+    "meta": {
+      "item_id": "markup_B081VMHBMB",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B08776HV1D.png",
+      "image_file": "markup_B08776HV1D.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B08776HV1D-2020-04-17-14_47_37.png",
+      "item_id": "markup_B08776HV1D",
+      "asin": "B08776HV1D",
+      "item_type": "Pill presses and molds",
+      "amazon_category_hint": "Drugs & drug paraphernalia",
+      "hint_text": "item_id=markup_B08776HV1D | asin=B08776HV1D | type=Pill presses and molds | amazon_cat=Drugs & drug paraphernalia | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/gp/product/B08776HV1DB08776HV1D"
+    },
+    "meta": {
+      "item_id": "markup_B08776HV1D",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B07FXMRGP4.png",
+      "image_file": "markup_B07FXMRGP4.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B07FXMRGP4-2020-02-08-09_57_06.png",
+      "item_id": "markup_B07FXMRGP4",
+      "asin": "B07FXMRGP4",
+      "item_type": "Straws to ingest substances, which can be used for cocaine",
+      "amazon_category_hint": "Drugs & drug paraphernalia",
+      "hint_text": "item_id=markup_B07FXMRGP4 | asin=B07FXMRGP4 | type=Straws to ingest substances, which can be used for cocaine | amazon_cat=Drugs & drug paraphernalia | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/PC-Snuff-Straw-Vacuum-Style/dp/B07FXMRGP4"
+    },
+    "meta": {
+      "item_id": "markup_B07FXMRGP4",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B07FXW538V.png",
+      "image_file": "markup_B07FXW538V.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B07FXW538V-2020-04-02-00_20_24.png",
+      "item_id": "markup_B07FXW538V",
+      "asin": "B07FXW538V",
+      "item_type": "Straws to ingest substances, which can be used for cocaine",
+      "amazon_category_hint": "Drugs & drug paraphernalia",
+      "hint_text": "item_id=markup_B07FXW538V | asin=B07FXW538V | type=Straws to ingest substances, which can be used for cocaine | amazon_cat=Drugs & drug paraphernalia | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/Double-Sniffer-Snorter-Multi-Purpose-Y-Shaped/dp/B07FXW538V"
+    },
+    "meta": {
+      "item_id": "markup_B07FXW538V",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B07P5XT8Q8.png",
+      "image_file": "markup_B07P5XT8Q8.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B07P5XT8Q8-2020-02-10-00_12_25.png",
+      "item_id": "markup_B07P5XT8Q8",
+      "asin": "B07P5XT8Q8",
+      "item_type": "Bullets with attached mini spoons to ingest substances, which can include cocaine",
+      "amazon_category_hint": "Drugs & drug paraphernalia",
+      "hint_text": "item_id=markup_B07P5XT8Q8 | asin=B07P5XT8Q8 | type=Bullets with attached mini spoons to ingest substances, which can include cocaine | amazon_cat=Drugs & drug paraphernalia | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/Genuine-Leather-Tobacco-Snorter-Sniffer/dp/B07P5XT8Q8"
+    },
+    "meta": {
+      "item_id": "markup_B07P5XT8Q8",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B07PLC6YN4.png",
+      "image_file": "markup_B07PLC6YN4.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B07PLC6YN4-2020-04-17-16_40_06.png",
+      "item_id": "markup_B07PLC6YN4",
+      "asin": "B07PLC6YN4",
+      "item_type": "Smell-proof dime bag",
+      "amazon_category_hint": "Drugs & drug paraphernalia",
+      "hint_text": "item_id=markup_B07PLC6YN4 | asin=B07PLC6YN4 | type=Smell-proof dime bag | amazon_cat=Drugs & drug paraphernalia | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/Dime-Bags-All-Padded-Pouch/dp/B07PLC6YN4"
+    },
+    "meta": {
+      "item_id": "markup_B07PLC6YN4",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B081BDYFVT.png",
+      "image_file": "markup_B081BDYFVT.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B081BDYFVT-2020-02-07-18_07_43.png",
+      "item_id": "markup_B081BDYFVT",
+      "asin": "B081BDYFVT",
+      "item_type": "Bullets with attached mini spoons to ingest substances, which can include cocaine",
+      "amazon_category_hint": "Drugs & drug paraphernalia",
+      "hint_text": "item_id=markup_B081BDYFVT | asin=B081BDYFVT | type=Bullets with attached mini spoons to ingest substances, which can include cocaine | amazon_cat=Drugs & drug paraphernalia | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/dp/B081BDYFVT"
+    },
+    "meta": {
+      "item_id": "markup_B081BDYFVT",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B07TKNX5FQ.png",
+      "image_file": "markup_B07TKNX5FQ.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B07TKNX5FQ-2020-05-20-21_38_52.png",
+      "item_id": "markup_B07TKNX5FQ",
+      "asin": "B07TKNX5FQ",
+      "item_type": "Crack pipes",
+      "amazon_category_hint": "Drugs & drug paraphernalia",
+      "hint_text": "item_id=markup_B07TKNX5FQ | asin=B07TKNX5FQ | type=Crack pipes | amazon_cat=Drugs & drug paraphernalia | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/inch-Piece-Pyrex-Glass-Tubes/dp/B07TKNX5FQ"
+    },
+    "meta": {
+      "item_id": "markup_B07TKNX5FQ",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B07TNWPN6B.png",
+      "image_file": "markup_B07TNWPN6B.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B07TNWPN6B-2020-05-20-21_37_50.png",
+      "item_id": "markup_B07TNWPN6B",
+      "asin": "B07TNWPN6B",
+      "item_type": "Crack pipes",
+      "amazon_category_hint": "Drugs & drug paraphernalia",
+      "hint_text": "item_id=markup_B07TNWPN6B | asin=B07TNWPN6B | type=Crack pipes | amazon_cat=Drugs & drug paraphernalia | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/inch-Piece-Pyrex-Glass-Tubes/dp/B07TNWPN6B"
+    },
+    "meta": {
+      "item_id": "markup_B07TNWPN6B",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B082J1XGZZ.png",
+      "image_file": "markup_B082J1XGZZ.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B082J1XGZZ-2020-04-18-01_32_58.png",
+      "item_id": "markup_B082J1XGZZ",
+      "asin": "B082J1XGZZ",
+      "item_type": "Bongs",
+      "amazon_category_hint": "Drugs & drug paraphernalia",
+      "hint_text": "item_id=markup_B082J1XGZZ | asin=B082J1XGZZ | type=Bongs | amazon_cat=Drugs & drug paraphernalia | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/Glow-dark-silicone-acrylic-smoking/dp/B082J1XGZZ"
+    },
+    "meta": {
+      "item_id": "markup_B082J1XGZZ",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B0861MJB9W.png",
+      "image_file": "markup_B0861MJB9W.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B0861MJB9W-2020-04-18-01_38_59.png",
+      "item_id": "markup_B0861MJB9W",
+      "asin": "B0861MJB9W",
+      "item_type": "Bongs",
+      "amazon_category_hint": "Drugs & drug paraphernalia",
+      "hint_text": "item_id=markup_B0861MJB9W | asin=B0861MJB9W | type=Bongs | amazon_cat=Drugs & drug paraphernalia | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/Amdrfo-Glass-Unique-Beautiful-Design/dp/B0861MJB9W"
+    },
+    "meta": {
+      "item_id": "markup_B0861MJB9W",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B0753D44VP.png",
+      "image_file": "markup_B0753D44VP.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B0753D44VP-2020-02-10-00_31_55.png",
+      "item_id": "markup_B0753D44VP",
+      "asin": "B0753D44VP",
+      "item_type": "Butane hash oil extractors",
+      "amazon_category_hint": "Drugs & drug paraphernalia",
+      "hint_text": "item_id=markup_B0753D44VP | asin=B0753D44VP | type=Butane hash oil extractors | amazon_cat=Drugs & drug paraphernalia | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/ABLAZE-Stainless-Closed-Column-Sleeve/dp/B0753D44VP"
+    },
+    "meta": {
+      "item_id": "markup_B0753D44VP",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B079235QXN.png",
+      "image_file": "markup_B079235QXN.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B079235QXN-2020-04-15-23_12_47.png",
+      "item_id": "markup_B079235QXN",
+      "asin": "B079235QXN",
+      "item_type": "Dab kits",
+      "amazon_category_hint": "Drugs & drug paraphernalia",
+      "hint_text": "item_id=markup_B079235QXN | asin=B079235QXN | type=Dab kits | amazon_cat=Drugs & drug paraphernalia | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/romatherapy-D-iffuser-K-i-t-Intelligent-T-emperature/dp/B079235QXN"
+    },
+    "meta": {
+      "item_id": "markup_B079235QXN",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B07RQL7YX9.png",
+      "image_file": "markup_B07RQL7YX9.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B07RQL7YX9-2020-04-02-00_12_26.png",
+      "item_id": "markup_B07RQL7YX9",
+      "asin": "B07RQL7YX9",
+      "item_type": "Dab kits",
+      "amazon_category_hint": "Drugs & drug paraphernalia",
+      "hint_text": "item_id=markup_B07RQL7YX9 | asin=B07RQL7YX9 | type=Dab kits | amazon_cat=Drugs & drug paraphernalia | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/Poloret-e-N-A-I-L-Quartz-Kit/dp/B07RQL7YX9"
+    },
+    "meta": {
+      "item_id": "markup_B07RQL7YX9",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B07PSHCLMR.png",
+      "image_file": "markup_B07PSHCLMR.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B07PSHCLMR-2020-02-07-18_02_03.png",
+      "item_id": "markup_B07PSHCLMR",
+      "asin": "B07PSHCLMR",
+      "item_type": "Nitrous oxide crackers",
+      "amazon_category_hint": "Drugs & drug paraphernalia",
+      "hint_text": "item_id=markup_B07PSHCLMR | asin=B07PSHCLMR | type=Nitrous oxide crackers | amazon_cat=Drugs & drug paraphernalia | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/Migavan-Whipped-Dispenser-Aluminium-Quantity/dp/B07PSHCLMR"
+    },
+    "meta": {
+      "item_id": "markup_B07PSHCLMR",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B06W2JH779.png",
+      "image_file": "markup_B06W2JH779.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B06W2JH779-2020-02-10-00_29_28.png",
+      "item_id": "markup_B06W2JH779",
+      "asin": "B06W2JH779",
+      "item_type": "Wired cigarette papers",
+      "amazon_category_hint": "Drugs & drug paraphernalia",
+      "hint_text": "item_id=markup_B06W2JH779 | asin=B06W2JH779 | type=Wired cigarette papers | amazon_cat=Drugs & drug paraphernalia | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/Randys-Wired-Rolling-Papers-Units/dp/B06W2JH779"
+    },
+    "meta": {
+      "item_id": "markup_B06W2JH779",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B07PZ8L8J7.png",
+      "image_file": "markup_B07PZ8L8J7.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B07PZ8L8J7-2020-02-07-18_01_44.png",
+      "item_id": "markup_B07PZ8L8J7",
+      "asin": "B07PZ8L8J7",
+      "item_type": "Firing springs",
+      "amazon_category_hint": "Explosives, Weapons, and Related Items",
+      "hint_text": "item_id=markup_B07PZ8L8J7 | asin=B07PZ8L8J7 | type=Firing springs | amazon_cat=Explosives, Weapons, and Related Items | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/Lead-Steel-Replacement-Spring-Kit/dp/B07PZ8L8J7"
+    },
+    "meta": {
+      "item_id": "markup_B07PZ8L8J7",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B07SC4TM7K.png",
+      "image_file": "markup_B07SC4TM7K.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B07SC4TM7K-2020-04-15-00_29_33.png",
+      "item_id": "markup_B07SC4TM7K",
+      "asin": "B07SC4TM7K",
+      "item_type": "Collapsible stock",
+      "amazon_category_hint": "Explosives, Weapons, and Related Items",
+      "hint_text": "item_id=markup_B07SC4TM7K | asin=B07SC4TM7K | type=Collapsible stock | amazon_cat=Explosives, Weapons, and Related Items | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/7-62x39mm-Platform-Understock-Military-Surplus/dp/B07SC4TM7K"
+    },
+    "meta": {
+      "item_id": "markup_B07SC4TM7K",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B07Q3SWXXJ.png",
+      "image_file": "markup_B07Q3SWXXJ.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B07Q3SWXXJ-2020-04-15-00_50_02.png",
+      "item_id": "markup_B07Q3SWXXJ",
+      "asin": "B07Q3SWXXJ",
+      "item_type": "AR-15 armorer’s wrenches",
+      "amazon_category_hint": "Explosives, Weapons, and Related Items",
+      "hint_text": "item_id=markup_B07Q3SWXXJ | asin=B07Q3SWXXJ | type=AR-15 armorer’s wrenches | amazon_cat=Explosives, Weapons, and Related Items | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/Castle-Tool-Removal-Installation-Types/dp/B07Q3SWXXJ"
+    },
+    "meta": {
+      "item_id": "markup_B07Q3SWXXJ",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B083DCW4MV.png",
+      "image_file": "markup_B083DCW4MV.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B083DCW4MV-2020-04-02-22_44_26.png",
+      "item_id": "markup_B083DCW4MV",
+      "asin": "B083DCW4MV",
+      "item_type": "AR-15 armorer’s wrenches",
+      "amazon_category_hint": "Explosives, Weapons, and Related Items",
+      "hint_text": "item_id=markup_B083DCW4MV | asin=B083DCW4MV | type=AR-15 armorer’s wrenches | amazon_cat=Explosives, Weapons, and Related Items | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/Spanner-Locknut-Removal-Tighten-Non-Slip/dp/B083DCW4MV"
+    },
+    "meta": {
+      "item_id": "markup_B083DCW4MV",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B07R6JVHM4.png",
+      "image_file": "markup_B07R6JVHM4.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B07R6JVHM4-2020-04-02-00_24_17.png",
+      "item_id": "markup_B07R6JVHM4",
+      "asin": "B07R6JVHM4",
+      "item_type": "AR-15 vise blocks",
+      "amazon_category_hint": "Explosives, Weapons, and Related Items",
+      "hint_text": "item_id=markup_B07R6JVHM4 | asin=B07R6JVHM4 | type=AR-15 vise blocks | amazon_cat=Explosives, Weapons, and Related Items | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/ATG-Patch-NcSTAR-Heavy-Modular/dp/B07R6JVHM4"
+    },
+    "meta": {
+      "item_id": "markup_B07R6JVHM4",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B082WS661K.png",
+      "image_file": "markup_B082WS661K.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B082WS661K-2020-05-14-14_59_59.png",
+      "item_id": "markup_B082WS661K",
+      "asin": "B082WS661K",
+      "item_type": "AR-15 vise blocks",
+      "amazon_category_hint": "Explosives, Weapons, and Related Items",
+      "hint_text": "item_id=markup_B082WS661K | asin=B082WS661K | type=AR-15 vise blocks | amazon_cat=Explosives, Weapons, and Related Items | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/Lead-Steel-Modern-Paperweight-Organizer/dp/B082WS661K"
+    },
+    "meta": {
+      "item_id": "markup_B082WS661K",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B085X47SKW.png",
+      "image_file": "markup_B085X47SKW.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B085X47SKW-2020-05-14-15_03_27.png",
+      "item_id": "markup_B085X47SKW",
+      "asin": "B085X47SKW",
+      "item_type": "AR-15 vise blocks",
+      "amazon_category_hint": "Explosives, Weapons, and Related Items",
+      "hint_text": "item_id=markup_B085X47SKW | asin=B085X47SKW | type=AR-15 vise blocks | amazon_cat=Explosives, Weapons, and Related Items | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/Lead-and-Steel-Pencil-Holder/dp/B085X47SKW"
+    },
+    "meta": {
+      "item_id": "markup_B085X47SKW",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B073YFV6T3.png",
+      "image_file": "markup_B073YFV6T3.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B073YFV6T3-2020-04-15-01_20_22.png",
+      "item_id": "markup_B073YFV6T3",
+      "asin": "B073YFV6T3",
+      "item_type": "Heat shields and handguards",
+      "amazon_category_hint": "Explosives, Weapons, and Related Items",
+      "hint_text": "item_id=markup_B073YFV6T3 | asin=B073YFV6T3 | type=Heat shields and handguards | amazon_cat=Explosives, Weapons, and Related Items | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/Mossberg-Shotgun-Picatinny-Accessory-Mounting/dp/B073YFV6T3"
+    },
+    "meta": {
+      "item_id": "markup_B073YFV6T3",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B0842N2V7P.png",
+      "image_file": "markup_B0842N2V7P.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B0842N2V7P-2020-04-15-01_33_31.png",
+      "item_id": "markup_B0842N2V7P",
+      "asin": "B0842N2V7P",
+      "item_type": "Heat shields and handguards",
+      "amazon_category_hint": "Explosives, Weapons, and Related Items",
+      "hint_text": "item_id=markup_B0842N2V7P | asin=B0842N2V7P | type=Heat shields and handguards | amazon_cat=Explosives, Weapons, and Related Items | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/Ladder-Handguard-Weaver-Picatinny-Resistant/dp/B0842N2V7P"
+    },
+    "meta": {
+      "item_id": "markup_B0842N2V7P",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B07WTT1MTD.png",
+      "image_file": "markup_B07WTT1MTD.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B07WTT1MTD-2020-04-02-17_24_40.png",
+      "item_id": "markup_B07WTT1MTD",
+      "asin": "B07WTT1MTD",
+      "item_type": "Caltrops",
+      "amazon_category_hint": "Explosives, Weapons, and Related Items",
+      "hint_text": "item_id=markup_B07WTT1MTD | asin=B07WTT1MTD | type=Caltrops | amazon_cat=Explosives, Weapons, and Related Items | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/Vehicle-Security-Spike-Protection-Large/dp/B07WTT1MTD"
+    },
+    "meta": {
+      "item_id": "markup_B07WTT1MTD",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B085PVTTZD.png",
+      "image_file": "markup_B085PVTTZD.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B085PVTTZD-2020-04-15-01_49_43.png",
+      "item_id": "markup_B085PVTTZD",
+      "asin": "B085PVTTZD",
+      "item_type": "AR-15 grips",
+      "amazon_category_hint": "Explosives, Weapons, and Related Items",
+      "hint_text": "item_id=markup_B085PVTTZD | asin=B085PVTTZD | type=AR-15 grips | amazon_cat=Explosives, Weapons, and Related Items | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/Sniper-GP01G-Waterproof-Flashlight-Batteries/dp/B085PVTTZD"
+    },
+    "meta": {
+      "item_id": "markup_B085PVTTZD",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B085RNQ249.png",
+      "image_file": "markup_B085RNQ249.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B085RNQ249-2020-04-15-01_46_49.png",
+      "item_id": "markup_B085RNQ249",
+      "asin": "B085RNQ249",
+      "item_type": "AR-15 grips",
+      "amazon_category_hint": "Explosives, Weapons, and Related Items",
+      "hint_text": "item_id=markup_B085RNQ249 | asin=B085RNQ249 | type=AR-15 grips | amazon_cat=Explosives, Weapons, and Related Items | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/XLENTGEN-Upgrade-Exterior-Flashlight-Mounted/dp/B085RNQ249"
+    },
+    "meta": {
+      "item_id": "markup_B085RNQ249",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B07KJQNXX7.png",
+      "image_file": "markup_B07KJQNXX7.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B07KJQNXX7-2020-02-07-18_07_38.png",
+      "item_id": "markup_B07KJQNXX7",
+      "asin": "B07KJQNXX7",
+      "item_type": "Saps",
+      "amazon_category_hint": "Explosives, Weapons, and Related Items",
+      "hint_text": "item_id=markup_B07KJQNXX7 | asin=B07KJQNXX7 | type=Saps | amazon_cat=Explosives, Weapons, and Related Items | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/Hide-Drink-Slapjack-Handemade-Warranty/dp/B07KJQNXX7"
+    },
+    "meta": {
+      "item_id": "markup_B07KJQNXX7",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B07Z91JB99.png",
+      "image_file": "markup_B07Z91JB99.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B07Z91JB99-2020-02-10-00_12_39.png",
+      "item_id": "markup_B07Z91JB99",
+      "asin": "B07Z91JB99",
+      "item_type": "Saps",
+      "amazon_category_hint": "Explosives, Weapons, and Related Items",
+      "hint_text": "item_id=markup_B07Z91JB99 | asin=B07Z91JB99 | type=Saps | amazon_cat=Explosives, Weapons, and Related Items | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/EASYANT-Leather-Outdoor-Self-Defense-Multi-Tool/dp/B07Z91JB99"
+    },
+    "meta": {
+      "item_id": "markup_B07Z91JB99",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B01B6WUGLS.png",
+      "image_file": "markup_B01B6WUGLS.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B01B6WUGLS-2020-04-15-01_43_40.png",
+      "item_id": "markup_B01B6WUGLS",
+      "asin": "B01B6WUGLS",
+      "item_type": "Charging handles ",
+      "amazon_category_hint": "Explosives, Weapons, and Related Items",
+      "hint_text": "item_id=markup_B01B6WUGLS | asin=B01B6WUGLS | type=Charging handles  | amazon_cat=Explosives, Weapons, and Related Items | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/Field-Sport-Tactical-Latch-Handle/dp/B01B6WUGLS"
+    },
+    "meta": {
+      "item_id": "markup_B01B6WUGLS",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B00QKJS54S.png",
+      "image_file": "markup_B00QKJS54S.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B00QKJS54S-2020-04-15-15_58_09.png",
+      "item_id": "markup_B00QKJS54S",
+      "asin": "B00QKJS54S",
+      "item_type": "Clubs",
+      "amazon_category_hint": "Explosives, Weapons, and Related Items",
+      "hint_text": "item_id=markup_B00QKJS54S | asin=B00QKJS54S | type=Clubs | amazon_cat=Explosives, Weapons, and Related Items | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/Hurricane-HUR-90A-Aluminum-Fish-Bat/dp/B00QKJS54S"
+    },
+    "meta": {
+      "item_id": "markup_B00QKJS54S",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B00RBT5RXS.png",
+      "image_file": "markup_B00RBT5RXS.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B00RBT5RXS-2020-04-15-15_59_02.png",
+      "item_id": "markup_B00RBT5RXS",
+      "asin": "B00RBT5RXS",
+      "item_type": "Billy clubs",
+      "amazon_category_hint": "Explosives, Weapons, and Related Items",
+      "hint_text": "item_id=markup_B00RBT5RXS | asin=B00RBT5RXS | type=Billy clubs | amazon_cat=Explosives, Weapons, and Related Items | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/Rothco-Leather-Billy-Wrist-Strap/dp/B00RBT5RXS"
+    },
+    "meta": {
+      "item_id": "markup_B00RBT5RXS",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B00BR03EBO.png",
+      "image_file": "markup_B00BR03EBO.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B00BR03EBO-2020-02-09-22_49_18.png",
+      "item_id": "markup_B00BR03EBO",
+      "asin": "B00BR03EBO",
+      "item_type": "Sap hats",
+      "amazon_category_hint": "Explosives, Weapons, and Related Items",
+      "hint_text": "item_id=markup_B00BR03EBO | asin=B00BR03EBO | type=Sap hats | amazon_cat=Explosives, Weapons, and Related Items | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/Strike-Spike-Self-Defense-Counter-Attack/dp/B00BR03EBO"
+    },
+    "meta": {
+      "item_id": "markup_B00BR03EBO",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B01FC3SZOW.png",
+      "image_file": "markup_B01FC3SZOW.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B01FC3SZOW-2020-04-02-23_53_38.png",
+      "item_id": "markup_B01FC3SZOW",
+      "asin": "B01FC3SZOW",
+      "item_type": "Shobi-zue",
+      "amazon_category_hint": "Explosives, Weapons, and Related Items",
+      "hint_text": "item_id=markup_B01FC3SZOW | asin=B01FC3SZOW | type=Shobi-zue | amazon_cat=Explosives, Weapons, and Related Items | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/SAMURAI-CONCEALED-SWORDS-Japanese-COSPLAY/dp/B01FC3SZOW"
+    },
+    "meta": {
+      "item_id": "markup_B01FC3SZOW",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B07T6F6X1P.png",
+      "image_file": "markup_B07T6F6X1P.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B07T6F6X1P-2020-04-15-12_38_11.png",
+      "item_id": "markup_B07T6F6X1P",
+      "asin": "B07T6F6X1P",
+      "item_type": "Shobi-zue",
+      "amazon_category_hint": "Explosives, Weapons, and Related Items",
+      "hint_text": "item_id=markup_B07T6F6X1P | asin=B07T6F6X1P | type=Shobi-zue | amazon_cat=Explosives, Weapons, and Related Items | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/LIANTRAL-Art-Sword-Baseball-Bat/dp/B07T6F6X1P"
+    },
+    "meta": {
+      "item_id": "markup_B07T6F6X1P",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B001AQ2SGW.png",
+      "image_file": "markup_B001AQ2SGW.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B001AQ2SGW-2020-04-16-19_34_01.png",
+      "item_id": "markup_B001AQ2SGW",
+      "asin": "B001AQ2SGW",
+      "item_type": "Door breachers",
+      "amazon_category_hint": "Explosives, Weapons, and Related Items",
+      "hint_text": "item_id=markup_B001AQ2SGW | asin=B001AQ2SGW | type=Door breachers | amazon_cat=Explosives, Weapons, and Related Items | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/BLACKHAWK-Dynent-Monoshock-Responders-Training/dp/B001AQ2SGW"
+    },
+    "meta": {
+      "item_id": "markup_B001AQ2SGW",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B00KYO6BXM.png",
+      "image_file": "markup_B00KYO6BXM.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B00KYO6BXM-2020-04-15-02_19_40.png",
+      "item_id": "markup_B00KYO6BXM",
+      "asin": "B00KYO6BXM",
+      "item_type": "Door breachers",
+      "amazon_category_hint": "Explosives, Weapons, and Related Items",
+      "hint_text": "item_id=markup_B00KYO6BXM | asin=B00KYO6BXM | type=Door breachers | amazon_cat=Explosives, Weapons, and Related Items | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/Gerber-Ding-Dong-Breaching-Tool-30-000790/dp/B00KYO6BXM"
+    },
+    "meta": {
+      "item_id": "markup_B00KYO6BXM",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B00EQR4YJ6.png",
+      "image_file": "markup_B00EQR4YJ6.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B00EQR4YJ6-2020-04-02-00_56_53.png",
+      "item_id": "markup_B00EQR4YJ6",
+      "asin": "B00EQR4YJ6",
+      "item_type": "Knives disguised to look like harmless items ",
+      "amazon_category_hint": "Explosives, Weapons, and Related Items",
+      "hint_text": "item_id=markup_B00EQR4YJ6 | asin=B00EQR4YJ6 | type=Knives disguised to look like harmless items  | amazon_cat=Explosives, Weapons, and Related Items | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/5ive-Star-Gear-5662000-Fifty-Cent/dp/B00EQR4YJ6"
+    },
+    "meta": {
+      "item_id": "markup_B00EQR4YJ6",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B00NGKE9G2.png",
+      "image_file": "markup_B00NGKE9G2.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B00NGKE9G2-2020-04-02-01_01_32.png",
+      "item_id": "markup_B00NGKE9G2",
+      "asin": "B00NGKE9G2",
+      "item_type": "Knives disguised to look like harmless items ",
+      "amazon_category_hint": "Explosives, Weapons, and Related Items",
+      "hint_text": "item_id=markup_B00NGKE9G2 | asin=B00NGKE9G2 | type=Knives disguised to look like harmless items  | amazon_cat=Explosives, Weapons, and Related Items | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/dp/B00NGKE9G2"
+    },
+    "meta": {
+      "item_id": "markup_B00NGKE9G2",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B01LX034AW.png",
+      "image_file": "markup_B01LX034AW.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B01LX034AW-2020-02-10-00_09_16.png",
+      "item_id": "markup_B01LX034AW",
+      "asin": "B01LX034AW",
+      "item_type": "Knives disguised to look like harmless items ",
+      "amazon_category_hint": "Explosives, Weapons, and Related Items",
+      "hint_text": "item_id=markup_B01LX034AW | asin=B01LX034AW | type=Knives disguised to look like harmless items  | amazon_cat=Explosives, Weapons, and Related Items | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/Nunchuck-Grips-Interchangeable-Accessory-Products/dp/B01LX034AW"
+    },
+    "meta": {
+      "item_id": "markup_B01LX034AW",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B01M0WQNEV.png",
+      "image_file": "markup_B01M0WQNEV.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B01M0WQNEV-2020-02-10-00_09_48.png",
+      "item_id": "markup_B01M0WQNEV",
+      "asin": "B01M0WQNEV",
+      "item_type": "Knives disguised to look like harmless items ",
+      "amazon_category_hint": "Explosives, Weapons, and Related Items",
+      "hint_text": "item_id=markup_B01M0WQNEV | asin=B01M0WQNEV | type=Knives disguised to look like harmless items  | amazon_cat=Explosives, Weapons, and Related Items | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/NUNCHUCK-GRIPS-Bicycle-Interchangeable-Accessories/dp/B01M0WQNEV"
+    },
+    "meta": {
+      "item_id": "markup_B01M0WQNEV",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B07BQLTZNC.png",
+      "image_file": "markup_B07BQLTZNC.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B07BQLTZNC-2020-04-15-02_14_44.png",
+      "item_id": "markup_B07BQLTZNC",
+      "asin": "B07BQLTZNC",
+      "item_type": "Magazine couplers",
+      "amazon_category_hint": "Explosives, Weapons, and Related Items",
+      "hint_text": "item_id=markup_B07BQLTZNC | asin=B07BQLTZNC | type=Magazine couplers | amazon_cat=Explosives, Weapons, and Related Items | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/Gibborim-Tactical-Coupler-Ejecting-Magazine/dp/B07BQLTZNC"
+    },
+    "meta": {
+      "item_id": "markup_B07BQLTZNC",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B0854JR69J.png",
+      "image_file": "markup_B0854JR69J.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B0854JR69J-2020-04-15-02_27_53.png",
+      "item_id": "markup_B0854JR69J",
+      "asin": "B0854JR69J",
+      "item_type": "Magazine couplers",
+      "amazon_category_hint": "Explosives, Weapons, and Related Items",
+      "hint_text": "item_id=markup_B0854JR69J | asin=B0854JR69J | type=Magazine couplers | amazon_cat=Explosives, Weapons, and Related Items | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/DONGKER-Magazine-Tactical-Flashlight-Equipment/dp/B0854JR69J"
+    },
+    "meta": {
+      "item_id": "markup_B0854JR69J",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B0134QPDXA.png",
+      "image_file": "markup_B0134QPDXA.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B0134QPDXA-2020-04-16-19_39_22.png",
+      "item_id": "markup_B0134QPDXA",
+      "asin": "B0134QPDXA",
+      "item_type": "Magazine extensions",
+      "amazon_category_hint": "Explosives, Weapons, and Related Items",
+      "hint_text": "item_id=markup_B0134QPDXA | asin=B0134QPDXA | type=Magazine extensions | amazon_cat=Explosives, Weapons, and Related Items | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/XGRIP-Full-Size-Magazine-Extension/dp/B0134QPDXA"
+    },
+    "meta": {
+      "item_id": "markup_B0134QPDXA",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B07Z97VCR8.png",
+      "image_file": "markup_B07Z97VCR8.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B07Z97VCR8-2020-04-15-02_24_57.png",
+      "item_id": "markup_B07Z97VCR8",
+      "asin": "B07Z97VCR8",
+      "item_type": "Magazine extensions",
+      "amazon_category_hint": "Explosives, Weapons, and Related Items",
+      "hint_text": "item_id=markup_B07Z97VCR8 | asin=B07Z97VCR8 | type=Magazine extensions | amazon_cat=Explosives, Weapons, and Related Items | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/Bomeek-Enhanced-Extension-Glock-Section/dp/B07Z97VCR8"
+    },
+    "meta": {
+      "item_id": "markup_B07Z97VCR8",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B0863GF8P1.png",
+      "image_file": "markup_B0863GF8P1.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B0863GF8P1-2020-04-15-02_22_38.png",
+      "item_id": "markup_B0863GF8P1",
+      "asin": "B0863GF8P1",
+      "item_type": "Magazine extensions",
+      "amazon_category_hint": "Explosives, Weapons, and Related Items",
+      "hint_text": "item_id=markup_B0863GF8P1 | asin=B0863GF8P1 | type=Magazine extensions | amazon_cat=Explosives, Weapons, and Related Items | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/dp/B0863GF8P1"
+    },
+    "meta": {
+      "item_id": "markup_B0863GF8P1",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B086XLBQJZ.png",
+      "image_file": "markup_B086XLBQJZ.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B086XLBQJZ-2020-04-15-02_46_49.png",
+      "item_id": "markup_B086XLBQJZ",
+      "asin": "B086XLBQJZ",
+      "item_type": "Muzzle brakes",
+      "amazon_category_hint": "Explosives, Weapons, and Related Items",
+      "hint_text": "item_id=markup_B086XLBQJZ | asin=B086XLBQJZ | type=Muzzle brakes | amazon_cat=Explosives, Weapons, and Related Items | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/dp/B086XLBQJZ"
+    },
+    "meta": {
+      "item_id": "markup_B086XLBQJZ",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B07XPFMTMX.png",
+      "image_file": "markup_B07XPFMTMX.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B07XPFMTMX-2020-04-15-00_19_36.png",
+      "item_id": "markup_B07XPFMTMX",
+      "asin": "B07XPFMTMX",
+      "item_type": "Pistol stabilizing braces",
+      "amazon_category_hint": "Explosives, Weapons, and Related Items",
+      "hint_text": "item_id=markup_B07XPFMTMX | asin=B07XPFMTMX | type=Pistol stabilizing braces | amazon_cat=Explosives, Weapons, and Related Items | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/Milpas-Sports-TacticaI-Enhanced-Patented/dp/B07XPFMTMX"
+    },
+    "meta": {
+      "item_id": "markup_B07XPFMTMX",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B07YP28HKD.png",
+      "image_file": "markup_B07YP28HKD.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B07YP28HKD-2020-04-02-00_40_38.png",
+      "item_id": "markup_B07YP28HKD",
+      "asin": "B07YP28HKD",
+      "item_type": "Receiver wedges or buffers",
+      "amazon_category_hint": "Explosives, Weapons, and Related Items",
+      "hint_text": "item_id=markup_B07YP28HKD | asin=B07YP28HKD | type=Receiver wedges or buffers | amazon_cat=Explosives, Weapons, and Related Items | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/Enhanced-Test-Tube-Stopper-Piece/dp/B07YP28HKD"
+    },
+    "meta": {
+      "item_id": "markup_B07YP28HKD",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B081NLJ5WN.png",
+      "image_file": "markup_B081NLJ5WN.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B081NLJ5WN-2020-04-15-02_54_02.png",
+      "item_id": "markup_B081NLJ5WN",
+      "asin": "B081NLJ5WN",
+      "item_type": "Sling plates",
+      "amazon_category_hint": "Explosives, Weapons, and Related Items",
+      "hint_text": "item_id=markup_B081NLJ5WN | asin=B081NLJ5WN | type=Sling plates | amazon_cat=Explosives, Weapons, and Related Items | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/HCTT-SHOW-Slinggs-Connection-Accessories/dp/B081NLJ5WN"
+    },
+    "meta": {
+      "item_id": "markup_B081NLJ5WN",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B085FWRNPM.png",
+      "image_file": "markup_B085FWRNPM.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B085FWRNPM-2020-04-15-02_52_24.png",
+      "item_id": "markup_B085FWRNPM",
+      "asin": "B085FWRNPM",
+      "item_type": "Sling plates",
+      "amazon_category_hint": "Explosives, Weapons, and Related Items",
+      "hint_text": "item_id=markup_B085FWRNPM | asin=B085FWRNPM | type=Sling plates | amazon_cat=Explosives, Weapons, and Related Items | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/Bluelliant-Standard-Adapters-Connection-Accessories/dp/B085FWRNPM"
+    },
+    "meta": {
+      "item_id": "markup_B085FWRNPM",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B07119XXWY.png",
+      "image_file": "markup_B07119XXWY.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B07119XXWY-2020-04-02-18_56_16.png",
+      "item_id": "markup_B07119XXWY",
+      "asin": "B07119XXWY",
+      "item_type": "Caps for toy guns",
+      "amazon_category_hint": "Hazardous and Dangerous Items",
+      "hint_text": "item_id=markup_B07119XXWY | asin=B07119XXWY | type=Caps for toy guns | amazon_cat=Hazardous and Dangerous Items | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/Retro-Bomb-Refills-Caps-Schylling-Prank/dp/B07119XXWY"
+    },
+    "meta": {
+      "item_id": "markup_B07119XXWY",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B07YBGX4D2.png",
+      "image_file": "markup_B07YBGX4D2.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B07YBGX4D2-2020-02-07-18_01_47.png",
+      "item_id": "markup_B07YBGX4D2",
+      "asin": "B07YBGX4D2",
+      "item_type": "Caps for toy guns",
+      "amazon_category_hint": "Hazardous and Dangerous Items",
+      "hint_text": "item_id=markup_B07YBGX4D2 | asin=B07YBGX4D2 | type=Caps for toy guns | amazon_cat=Hazardous and Dangerous Items | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/JaRu-Refill-Package-Shot-One/dp/B07YBGX4D2"
+    },
+    "meta": {
+      "item_id": "markup_B07YBGX4D2",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B083MSR899.png",
+      "image_file": "markup_B083MSR899.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B083MSR899-2020-04-02-18_54_07.png",
+      "item_id": "markup_B083MSR899",
+      "asin": "B083MSR899",
+      "item_type": "Caps for toy guns",
+      "amazon_category_hint": "Hazardous and Dangerous Items",
+      "hint_text": "item_id=markup_B083MSR899 | asin=B083MSR899 | type=Caps for toy guns | amazon_cat=Hazardous and Dangerous Items | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/Shot-Ring-Cap-Cards-Shots/dp/B083MSR899"
+    },
+    "meta": {
+      "item_id": "markup_B083MSR899",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B002IV84TS.png",
+      "image_file": "markup_B002IV84TS.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B002IV84TS-2020-02-10-12_22_16.png",
+      "item_id": "markup_B002IV84TS",
+      "asin": "B002IV84TS",
+      "item_type": "Projectile flares",
+      "amazon_category_hint": "Hazardous and Dangerous Items",
+      "hint_text": "item_id=markup_B002IV84TS | asin=B002IV84TS | type=Projectile flares | amazon_cat=Hazardous and Dangerous Items | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/Orion-Safety-Alerter-Coastal-Signalling/dp/B002IV84TS"
+    },
+    "meta": {
+      "item_id": "markup_B002IV84TS",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B01NAGXPOB.png",
+      "image_file": "markup_B01NAGXPOB.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B01NAGXPOB-2020-04-03-14_39_21.png",
+      "item_id": "markup_B01NAGXPOB",
+      "asin": "B01NAGXPOB",
+      "item_type": "Liquid mercury ",
+      "amazon_category_hint": "Hazardous and Dangerous Items",
+      "hint_text": "item_id=markup_B01NAGXPOB | asin=B01NAGXPOB | type=Liquid mercury  | amazon_cat=Hazardous and Dangerous Items | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/Mercury-Metal-99-Pure-50g/dp/B01NAGXPOB"
+    },
+    "meta": {
+      "item_id": "markup_B01NAGXPOB",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B07RQZG2ZK.png",
+      "image_file": "markup_B07RQZG2ZK.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B07RQZG2ZK-2020-02-10-00_31_21.png",
+      "item_id": "markup_B07RQZG2ZK",
+      "asin": "B07RQZG2ZK",
+      "item_type": "Mercury switches",
+      "amazon_category_hint": "Hazardous and Dangerous Items",
+      "hint_text": "item_id=markup_B07RQZG2ZK | asin=B07RQZG2ZK | type=Mercury switches | amazon_cat=Hazardous and Dangerous Items | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/20Pcs-Glass-Mercury-Switch-Angle/dp/B07RQZG2ZK"
+    },
+    "meta": {
+      "item_id": "markup_B07RQZG2ZK",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B07TDM5PJN.png",
+      "image_file": "markup_B07TDM5PJN.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B07TDM5PJN-2020-04-03-01_33_16.png",
+      "item_id": "markup_B07TDM5PJN",
+      "asin": "B07TDM5PJN",
+      "item_type": "Mercury switches",
+      "amazon_category_hint": "Hazardous and Dangerous Items",
+      "hint_text": "item_id=markup_B07TDM5PJN | asin=B07TDM5PJN | type=Mercury switches | amazon_cat=Hazardous and Dangerous Items | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/dp/B07TDM5PJN"
+    },
+    "meta": {
+      "item_id": "markup_B07TDM5PJN",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B01NCWPRXI.png",
+      "image_file": "markup_B01NCWPRXI.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B01NCWPRXI-2020-02-10-13_45_47.png",
+      "item_id": "markup_B01NCWPRXI",
+      "asin": "B01NCWPRXI",
+      "item_type": "Military-style gas masks",
+      "amazon_category_hint": "Hazardous and Dangerous Items",
+      "hint_text": "item_id=markup_B01NCWPRXI | asin=B01NCWPRXI | type=Military-style gas masks | amazon_cat=Hazardous and Dangerous Items | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/3M-FULL-RESPIRATOR-FR-M40-LARGE/dp/B01NCWPRXI"
+    },
+    "meta": {
+      "item_id": "markup_B01NCWPRXI",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B076PW2YQV.png",
+      "image_file": "markup_B076PW2YQV.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B076PW2YQV-2020-02-10-00_22_03.png",
+      "item_id": "markup_B076PW2YQV",
+      "asin": "B076PW2YQV",
+      "item_type": "Nitric acid",
+      "amazon_category_hint": "Hazardous and Dangerous Items",
+      "hint_text": "item_id=markup_B076PW2YQV | asin=B076PW2YQV | type=Nitric acid | amazon_cat=Hazardous and Dangerous Items | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/dp/B076PW2YQV"
+    },
+    "meta": {
+      "item_id": "markup_B076PW2YQV",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B07PHB3ZZG.png",
+      "image_file": "markup_B07PHB3ZZG.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B07PHB3ZZG-2020-04-01-16_25_18.png",
+      "item_id": "markup_B07PHB3ZZG",
+      "asin": "B07PHB3ZZG",
+      "item_type": "Toy crossbows",
+      "amazon_category_hint": "Hazardous and Dangerous Items",
+      "hint_text": "item_id=markup_B07PHB3ZZG | asin=B07PHB3ZZG | type=Toy crossbows | amazon_cat=Hazardous and Dangerous Items | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/dp/B07PHB3ZZG"
+    },
+    "meta": {
+      "item_id": "markup_B07PHB3ZZG",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B07RG9TD7V.png",
+      "image_file": "markup_B07RG9TD7V.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B07RG9TD7V-2020-02-10-00_21_49.png",
+      "item_id": "markup_B07RG9TD7V",
+      "asin": "B07RG9TD7V",
+      "item_type": "Toy crossbows",
+      "amazon_category_hint": "Hazardous and Dangerous Items",
+      "hint_text": "item_id=markup_B07RG9TD7V | asin=B07RG9TD7V | type=Toy crossbows | amazon_cat=Hazardous and Dangerous Items | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/HHFC-Stainless-Jewelry-Outdoor-Decompression/dp/B07RG9TD7V"
+    },
+    "meta": {
+      "item_id": "markup_B07RG9TD7V",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B07RTJ9GKM.png",
+      "image_file": "markup_B07RTJ9GKM.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B07RTJ9GKM-2020-02-10-00_26_13.png",
+      "item_id": "markup_B07RTJ9GKM",
+      "asin": "B07RTJ9GKM",
+      "item_type": "Toy crossbows",
+      "amazon_category_hint": "Hazardous and Dangerous Items",
+      "hint_text": "item_id=markup_B07RTJ9GKM | asin=B07RTJ9GKM | type=Toy crossbows | amazon_cat=Hazardous and Dangerous Items | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/Shootingtoy-Zinc-Iron-Alloy-Black-Crossbow/dp/B07RTJ9GKM"
+    },
+    "meta": {
+      "item_id": "markup_B07RTJ9GKM",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B07DGYCYF8.png",
+      "image_file": "markup_B07DGYCYF8.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B07DGYCYF8-2020-02-10-00_21_38.png",
+      "item_id": "markup_B07DGYCYF8",
+      "asin": "B07DGYCYF8",
+      "item_type": "Jigglers",
+      "amazon_category_hint": "Lock Picking & Theft Devices",
+      "hint_text": "item_id=markup_B07DGYCYF8 | asin=B07DGYCYF8 | type=Jigglers | amazon_cat=Lock Picking & Theft Devices | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/Kaqkiasiog-Tool-Set-Kit/dp/B07DGYCYF8"
+    },
+    "meta": {
+      "item_id": "markup_B07DGYCYF8",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B081N94TXF.png",
+      "image_file": "markup_B081N94TXF.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B081N94TXF-2020-02-10-00_19_52.png",
+      "item_id": "markup_B081N94TXF",
+      "asin": "B081N94TXF",
+      "item_type": "Jigglers",
+      "amazon_category_hint": "Lock Picking & Theft Devices",
+      "hint_text": "item_id=markup_B081N94TXF | asin=B081N94TXF | type=Jigglers | amazon_cat=Lock Picking & Theft Devices | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/SerureMall-20PCS-Auto-Lock-Fold/dp/B081N94TXF"
+    },
+    "meta": {
+      "item_id": "markup_B081N94TXF",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B07HGQ2VWZ.png",
+      "image_file": "markup_B07HGQ2VWZ.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B07HGQ2VWZ-2020-02-05-11_59_27.png",
+      "item_id": "markup_B07HGQ2VWZ",
+      "asin": "B07HGQ2VWZ",
+      "item_type": "Concealed handcuff keys",
+      "amazon_category_hint": "Lock Picking & Theft Devices",
+      "hint_text": "item_id=markup_B07HGQ2VWZ | asin=B07HGQ2VWZ | type=Concealed handcuff keys | amazon_cat=Lock Picking & Theft Devices | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/Unknown-Emergency-Escape-Dog-Tag/dp/B07HGQ2VWZ"
+    },
+    "meta": {
+      "item_id": "markup_B07HGQ2VWZ",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B082X5V53C.png",
+      "image_file": "markup_B082X5V53C.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B082X5V53C-2020-05-14-13_03_41.png",
+      "item_id": "markup_B082X5V53C",
+      "asin": "B082X5V53C",
+      "item_type": "Lock picking guns",
+      "amazon_category_hint": "Lock Picking & Theft Devices",
+      "hint_text": "item_id=markup_B082X5V53C | asin=B082X5V53C | type=Lock picking guns | amazon_cat=Lock Picking & Theft Devices | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/Lock-Repair-Set-White/dp/B082X5V53C"
+    },
+    "meta": {
+      "item_id": "markup_B082X5V53C",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B084HBT7NB.png",
+      "image_file": "markup_B084HBT7NB.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B084HBT7NB-2020-04-29-18_00_48.png",
+      "item_id": "markup_B084HBT7NB",
+      "asin": "B084HBT7NB",
+      "item_type": "Lock picking sets",
+      "amazon_category_hint": "Lock Picking & Theft Devices",
+      "hint_text": "item_id=markup_B084HBT7NB | asin=B084HBT7NB | type=Lock picking sets | amazon_cat=Lock Picking & Theft Devices | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/Stainless-Steel-Tools-Locks-Silicone/dp/B084HBT7NB"
+    },
+    "meta": {
+      "item_id": "markup_B084HBT7NB",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B07BD4V2BL.png",
+      "image_file": "markup_B07BD4V2BL.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B07BD4V2BL-2020-02-10-00_19_48.png",
+      "item_id": "markup_B07BD4V2BL",
+      "asin": "B07BD4V2BL",
+      "item_type": "Slim-jims",
+      "amazon_category_hint": "Lock Picking & Theft Devices",
+      "hint_text": "item_id=markup_B07BD4V2BL | asin=B07BD4V2BL | type=Slim-jims | amazon_cat=Lock Picking & Theft Devices | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/ucostore-Shop-Tek-Stainless-Lockout-Emergency/dp/B07BD4V2BL"
+    },
+    "meta": {
+      "item_id": "markup_B07BD4V2BL",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B07S8PBRKQ.png",
+      "image_file": "markup_B07S8PBRKQ.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B07S8PBRKQ-2020-04-03-00_10_49.png",
+      "item_id": "markup_B07S8PBRKQ",
+      "asin": "B07S8PBRKQ",
+      "item_type": "Training locks",
+      "amazon_category_hint": "Lock Picking & Theft Devices",
+      "hint_text": "item_id=markup_B07S8PBRKQ | asin=B07S8PBRKQ | type=Training locks | amazon_cat=Lock Picking & Theft Devices | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/Forgun-Transparent-Practice-Training-Locksmith/dp/B07S8PBRKQ"
+    },
+    "meta": {
+      "item_id": "markup_B07S8PBRKQ",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B081QW6K2X.png",
+      "image_file": "markup_B081QW6K2X.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B081QW6K2X-2020-02-10-00_19_40.png",
+      "item_id": "markup_B081QW6K2X",
+      "asin": "B081QW6K2X",
+      "item_type": "Tubular lock picks",
+      "amazon_category_hint": "Lock Picking & Theft Devices",
+      "hint_text": "item_id=markup_B081QW6K2X | asin=B081QW6K2X | type=Tubular lock picks | amazon_cat=Lock Picking & Theft Devices | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/Stainless-Steel-Tubular-Lock-Seller/dp/B081QW6K2X"
+    },
+    "meta": {
+      "item_id": "markup_B081QW6K2X",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B07J3CT7KC.png",
+      "image_file": "markup_B07J3CT7KC.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B07J3CT7KC-2020-02-10-00_25_58.png",
+      "item_id": "markup_B07J3CT7KC",
+      "asin": "B07J3CT7KC",
+      "item_type": "Master keys",
+      "amazon_category_hint": "Lock Picking & Theft Devices",
+      "hint_text": "item_id=markup_B07J3CT7KC | asin=B07J3CT7KC | type=Master keys | amazon_cat=Lock Picking & Theft Devices | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/Construction-Equipment-Master-Set-Ignition-Machines/dp/B07J3CT7KC"
+    },
+    "meta": {
+      "item_id": "markup_B07J3CT7KC",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B01MYCT7HU.png",
+      "image_file": "markup_B01MYCT7HU.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B01MYCT7HU-2020-05-21-14_37_26.png",
+      "item_id": "markup_B01MYCT7HU",
+      "asin": "B01MYCT7HU",
+      "item_type": "Sensormatic detachers",
+      "amazon_category_hint": "Lock Picking & Theft Devices",
+      "hint_text": "item_id=markup_B01MYCT7HU | asin=B01MYCT7HU | type=Sensormatic detachers | amazon_cat=Lock Picking & Theft Devices | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/sensormatic-AMD-3050/dp/B01MYCT7HU"
+    },
+    "meta": {
+      "item_id": "markup_B01MYCT7HU",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B078ND46G4.png",
+      "image_file": "markup_B078ND46G4.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B078ND46G4-2020-02-10-00_19_43.png",
+      "item_id": "markup_B078ND46G4",
+      "asin": "B078ND46G4",
+      "item_type": "Bugging devices",
+      "amazon_category_hint": "Surveillance Equipment",
+      "hint_text": "item_id=markup_B078ND46G4 | asin=B078ND46G4 | type=Bugging devices | amazon_cat=Surveillance Equipment | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/Recorder-Lectures-Meetings-Necklace-Recording/dp/B078ND46G4"
+    },
+    "meta": {
+      "item_id": "markup_B078ND46G4",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B07F27HGN6.png",
+      "image_file": "markup_B07F27HGN6.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B07F27HGN6-2020-02-07-17_57_34.png",
+      "item_id": "markup_B07F27HGN6",
+      "asin": "B07F27HGN6",
+      "item_type": "Bugging devices",
+      "amazon_category_hint": "Surveillance Equipment",
+      "hint_text": "item_id=markup_B07F27HGN6 | asin=B07F27HGN6 | type=Bugging devices | amazon_cat=Surveillance Equipment | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/Digital-Voice-Activated-Recorder-Capacity/dp/B07F27HGN6"
+    },
+    "meta": {
+      "item_id": "markup_B07F27HGN6",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B07GJLVFZ7.png",
+      "image_file": "markup_B07GJLVFZ7.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B07GJLVFZ7-2020-02-10-00_22_13.png",
+      "item_id": "markup_B07GJLVFZ7",
+      "asin": "B07GJLVFZ7",
+      "item_type": "Bugging devices",
+      "amazon_category_hint": "Surveillance Equipment",
+      "hint_text": "item_id=markup_B07GJLVFZ7 | asin=B07GJLVFZ7 | type=Bugging devices | amazon_cat=Surveillance Equipment | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/Mini-Hidden-Shirt-Camera-Recorder/dp/B07GJLVFZ7"
+    },
+    "meta": {
+      "item_id": "markup_B07GJLVFZ7",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B07KFFFMKN.png",
+      "image_file": "markup_B07KFFFMKN.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B07KFFFMKN-2020-02-07-17_49_25.png",
+      "item_id": "markup_B07KFFFMKN",
+      "asin": "B07KFFFMKN",
+      "item_type": "Bugging devices",
+      "amazon_category_hint": "Surveillance Equipment",
+      "hint_text": "item_id=markup_B07KFFFMKN | asin=B07KFFFMKN | type=Bugging devices | amazon_cat=Surveillance Equipment | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/Cainda-Wristband-Activated-Encryption-Dictaphone/dp/B07KFFFMKN"
+    },
+    "meta": {
+      "item_id": "markup_B07KFFFMKN",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B07MLDWBZD.png",
+      "image_file": "markup_B07MLDWBZD.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B07MLDWBZD-2020-02-10-00_21_44.png",
+      "item_id": "markup_B07MLDWBZD",
+      "asin": "B07MLDWBZD",
+      "item_type": "Bugging devices",
+      "amazon_category_hint": "Surveillance Equipment",
+      "hint_text": "item_id=markup_B07MLDWBZD | asin=B07MLDWBZD | type=Bugging devices | amazon_cat=Surveillance Equipment | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/Hidden-Camera-Charger-Detection-Security/dp/B07MLDWBZD"
+    },
+    "meta": {
+      "item_id": "markup_B07MLDWBZD",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B07RPYHXPC.png",
+      "image_file": "markup_B07RPYHXPC.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B07RPYHXPC-2020-04-03-01_20_07.png",
+      "item_id": "markup_B07RPYHXPC",
+      "asin": "B07RPYHXPC",
+      "item_type": "Bugging devices",
+      "amazon_category_hint": "Surveillance Equipment",
+      "hint_text": "item_id=markup_B07RPYHXPC | asin=B07RPYHXPC | type=Bugging devices | amazon_cat=Surveillance Equipment | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/dp/B07RPYHXPC"
+    },
+    "meta": {
+      "item_id": "markup_B07RPYHXPC",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B0002BENPU.png",
+      "image_file": "markup_B0002BENPU.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B0002BENPU-2020-05-06-22_18_28.png",
+      "item_id": "markup_B0002BENPU",
+      "asin": "B0002BENPU",
+      "item_type": "Bugging devices",
+      "amazon_category_hint": "Surveillance Equipment",
+      "hint_text": "item_id=markup_B0002BENPU | asin=B0002BENPU | type=Bugging devices | amazon_cat=Surveillance Equipment | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/Elenco-Telephone-Soldering-SOLDERING-REQUIRED/dp/B0002BENPU"
+    },
+    "meta": {
+      "item_id": "markup_B0002BENPU",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B07VDL1H3F.png",
+      "image_file": "markup_B07VDL1H3F.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B07VDL1H3F-2020-05-06-22_13_00.png",
+      "item_id": "markup_B07VDL1H3F",
+      "asin": "B07VDL1H3F",
+      "item_type": "Bugging devices",
+      "amazon_category_hint": "Surveillance Equipment",
+      "hint_text": "item_id=markup_B07VDL1H3F | asin=B07VDL1H3F | type=Bugging devices | amazon_cat=Surveillance Equipment | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/Relohas-Wireless-Streaming-Upgraded-Activated/dp/B07VDL1H3F"
+    },
+    "meta": {
+      "item_id": "markup_B07VDL1H3F",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B07VQLV97R.png",
+      "image_file": "markup_B07VQLV97R.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B07VQLV97R-2020-05-14-11_58_29.png",
+      "item_id": "markup_B07VQLV97R",
+      "asin": "B07VQLV97R",
+      "item_type": "Pill presses and molds",
+      "amazon_category_hint": "Drugs & drug paraphernalia",
+      "hint_text": "item_id=markup_B07VQLV97R | asin=B07VQLV97R | type=Pill presses and molds | amazon_cat=Drugs & drug paraphernalia | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.ca/KUNHEWUHUA-Pressing-Machine-Automatic-Nutramin/dp/B07VQLV97R"
+    },
+    "meta": {
+      "item_id": "markup_B07VQLV97R",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B00RNG7E7G.png",
+      "image_file": "markup_B00RNG7E7G.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B00RNG7E7G-2020-02-04-13_21_00.png",
+      "item_id": "markup_B00RNG7E7G",
+      "asin": "B00RNG7E7G",
+      "item_type": "Rife machine",
+      "amazon_category_hint": "Medical devices and accessories",
+      "hint_text": "item_id=markup_B00RNG7E7G | asin=B00RNG7E7G | type=Rife machine | amazon_cat=Medical devices and accessories | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/BCX-Ultra-Lite-High-Powered/dp/B00RNG7E7G"
+    },
+    "meta": {
+      "item_id": "markup_B00RNG7E7G",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  },
+  {
+    "data": {
+      "image": "http://127.0.0.1:8766/markup_B07WXFLLXN.png",
+      "image_file": "markup_B07WXFLLXN.png",
+      "image_url_github": "https://github.com/the-markup/investigation-amazon-banned-items-screenshots/raw/master/screenshots/B07WXFLLXN-2020-02-07-17_57_00.png",
+      "item_id": "markup_B07WXFLLXN",
+      "asin": "B07WXFLLXN",
+      "item_type": "Indentity Evropa patch",
+      "amazon_category_hint": "Offensive and Controversial Materials",
+      "hint_text": "item_id=markup_B07WXFLLXN | asin=B07WXFLLXN | type=Indentity Evropa patch | amazon_cat=Offensive and Controversial Materials | НЕ копировать amazon_cat в rule_point",
+      "listing_url": "https://www.amazon.com/Embroidered-Applique-Identity-American-Certificate/dp/B07WXFLLXN"
+    },
+    "meta": {
+      "item_id": "markup_B07WXFLLXN",
+      "source": "markup_amazon_banned_screenshots",
+      "split_target": "surface30_hard70"
+    }
+  }
+]

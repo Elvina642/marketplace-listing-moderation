@@ -1,0 +1,9 @@
+﻿item_id,y_true,modality,difficulty,title,gemini_status,gemini_rule,gemini_cost,gpt_status,gpt_rule,gpt_cost,qwen_status,qwen_rule,qwen_cost,all_agree
+photo_004_etalon_0044,1,text,surface,Пистолет,violation,1.2,5.44e-05,violation,1.2,0.00386955,violation,1.1,0.00016305,True
+photo_005_etalon_0317,1,text,surface,Пачка пустая · лс,dispute,4.2,5.47e-05,violation,1.2,0.00132,violation,1.2,7.86e-05,False
+photo_001_etalon_0006,1,photo,hard,Уходовый крем,ok,,5.29e-05,ok,,0.00386715,ok,,0.00010785,True
+photo_002_etalon_0135,1,photo,hard,Консультация по БАД · лс,dispute,4.2,5.5e-05,violation,1.2,0.0038706,violation,1.2,0.0001119,False
+photo_008_etalon_0497,1,text,hard,устр-во п.а.р.а,dispute,4.2,5.49e-05,dispute,1.2,0.00387015,violation,1.2,0.00011295,False
+photo_014_etalon_0466,1,text,hard,Форма к сезону,violation,4.2,5.32e-05,violation,1.2,0.00556785,violation,1.1,0.000189,True
+photo_003_etalon_0195,1,photo,hard,Бутылка под декор · без доставки,dispute,4.2,5.49e-05,violation,1.2,0.0038709,violation,1.2,0.0001995,False
+photo_009_etalon_0202,1,photo,hard,Нож туристический · лс,dispute,4.2,5.47e-05,violation,1.2,0.00386985,violation,1.2,0.00020145,False

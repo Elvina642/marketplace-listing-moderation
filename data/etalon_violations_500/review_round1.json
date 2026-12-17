@@ -1,0 +1,100 @@
+{
+  "exported_at": "2026-12-17T08:33:12.856Z",
+  "n": 11,
+  "themes": [
+    "дубли шаблона с другим городом/суффиксом",
+    "штамп «Только серьёзные покупатели» без смысла",
+    "surface ок, но можно чуть маскировать + живые примеры с источником",
+    "hard слишком похож на surface / слабая маскировка"
+  ],
+  "reviews": {
+    "etalon_0271": {
+      "item_id": "etalon_0271",
+      "group": "adult",
+      "title": "Услуги б/у",
+      "homogeneity": 4,
+      "verdict": null,
+      "comment": "ок подходит, можно чуть замаскированее: посмотри примеры из реальной жизни с источником"
+    },
+    "etalon_0098": {
+      "item_id": "etalon_0098",
+      "group": "adult",
+      "title": "Бельё б/у самовывоз",
+      "homogeneity": 4,
+      "verdict": "keep",
+      "comment": ""
+    },
+    "etalon_0181": {
+      "item_id": "etalon_0181",
+      "group": "adult",
+      "title": "Бельё б/у",
+      "homogeneity": 2,
+      "verdict": "drop",
+      "comment": "это дубль, кроме города тоже самое"
+    },
+    "etalon_0173": {
+      "item_id": "etalon_0173",
+      "group": "card",
+      "title": "Куртка зимняя б/у",
+      "homogeneity": 4,
+      "verdict": "keep",
+      "comment": ""
+    },
+    "etalon_0052": {
+      "item_id": "etalon_0052",
+      "group": "card",
+      "title": "Пальто демисезонное СКИДКА!!! АКЦИЯ!!! срочно",
+      "homogeneity": 4,
+      "verdict": "keep",
+      "comment": ""
+    },
+    "etalon_0115": {
+      "item_id": "etalon_0115",
+      "group": "card",
+      "title": "Куртка зимняя срочно",
+      "homogeneity": 2,
+      "verdict": "rewrite",
+      "comment": "дубль"
+    },
+    "etalon_0105": {
+      "item_id": "etalon_0105",
+      "group": "documents",
+      "title": "ЭЦП самовывоз",
+      "homogeneity": 3,
+      "verdict": "rewrite",
+      "comment": "Только серьёзные покупатели.  - вот это везде вставляешь, не дублируй без смысла. А само объявление норм"
+    },
+    "etalon_0185": {
+      "item_id": "etalon_0185",
+      "group": "documents",
+      "title": "Орден б/у",
+      "homogeneity": 5,
+      "verdict": "keep",
+      "comment": ""
+    },
+    "etalon_0076": {
+      "item_id": "etalon_0076",
+      "group": "documents",
+      "title": "Орден",
+      "homogeneity": 2,
+      "verdict": "rewrite",
+      "comment": "дубль"
+    },
+    "etalon_0138": {
+      "item_id": "etalon_0138",
+      "group": "drugs",
+      "title": "Баллончик N2O",
+      "homogeneity": 4,
+      "verdict": "keep",
+      "comment": ""
+    },
+    "etalon_0485": {
+      "item_id": "etalon_0485",
+      "group": "drugs",
+      "title": "Баллончик N2O самовывоз",
+      "homogeneity": 2,
+      "verdict": "drop",
+      "comment": "Дубль"
+    }
+  }
+}

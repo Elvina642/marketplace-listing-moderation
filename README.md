@@ -4,8 +4,8 @@
 
 ## Документы
 
-- Design: `docs/Design-документ.docx`, `docs/Design-документ.pdf`
-- Источники чисел: `docs/Таблица источников чисел.docx`
+- Design: `docs/Design-документ.pdf`
+- Источники чисел: `docs/Таблица источников чисел.pdf`
 - Чеклист нарушений: `docs/checklist_complex_violations.md`
 - Спецификации разметки: `docs/label_spec_v1.md`, `docs/label_spec_v2.md`
 
@@ -29,7 +29,7 @@
 
 ## Разметка и кэш
 
-Два разметчика разных вендоров (Gemini и Qwen через OpenRouter), спеки v1 → v2, эталон = согласие + арбитр. Кэш ответов без ключей:
+Два разметчика разных вендоров (Gemini и Qwen), спеки v1 → v2, эталон = согласие + арбитр. Кэш ответов без ключей:
 
 - `data/etalon_violations_500/label_photo_100/llm_cache_label_photo_v1_2labels.jsonl`
 - `data/etalon_violations_500/label_photo_100/llm_cache_label_photo_v2.jsonl`
